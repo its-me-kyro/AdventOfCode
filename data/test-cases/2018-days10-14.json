@@ -1,0 +1,297 @@
+[
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 1,
+    "input": "position=<9,1> velocity=<0,2>\nposition=<7,0> velocity=<-1,0>\nposition=<3,-2> velocity=<-1,1>\nposition=<6,10> velocity=<-2,-1>\nposition=<2,-4> velocity=<2,2>\nposition=<-6,10> velocity=<2,-2>\nposition=<1,8> velocity=<1,-1>\nposition=<1,7> velocity=<1,0>\nposition=<-3,11> velocity=<1,-2>\nposition=<7,6> velocity=<-1,-1>\nposition=<-2,3> velocity=<1,0>\nposition=<-4,3> velocity=<2,0>\nposition=<10,-3> velocity=<-1,1>\nposition=<5,11> velocity=<1,-2>\nposition=<4,7> velocity=<0,-1>\nposition=<8,-2> velocity=<0,1>\nposition=<15,0> velocity=<-2,0>\nposition=<1,6> velocity=<1,0>\nposition=<8,9> velocity=<0,-1>\nposition=<3,3> velocity=<-1,1>\nposition=<0,5> velocity=<0,-1>\nposition=<-2,2> velocity=<2,0>\nposition=<5,-2> velocity=<1,2>\nposition=<1,4> velocity=<2,1>\nposition=<-2,7> velocity=<2,-2>\nposition=<3,6> velocity=<-1,-1>\nposition=<5,0> velocity=<1,0>\nposition=<-6,0> velocity=<2,0>\nposition=<5,9> velocity=<1,-2>\nposition=<14,7> velocity=<-2,0>\nposition=<-3,6> velocity=<2,-1>",
+    "expected": "HI",
+    "label": "Official moving points, read rather than manually interpreted"
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 1,
+    "input": "position=<2,1234> velocity=<0,-1>\nposition=<3,-1234> velocity=<0,1>\nposition=<1,-1233> velocity=<0,1>\nposition=<4,1235> velocity=<0,-1>\nposition=<0,1236> velocity=<0,-1>\nposition=<5,-1232> velocity=<0,1>\nposition=<0,1237> velocity=<0,-1>\nposition=<5,-1231> velocity=<0,1>\nposition=<0,1238> velocity=<0,-1>\nposition=<5,-1230> velocity=<0,1>\nposition=<0,1239> velocity=<0,-1>\nposition=<1,-1229> velocity=<0,1>\nposition=<2,1239> velocity=<0,-1>\nposition=<3,-1229> velocity=<0,1>\nposition=<4,1239> velocity=<0,-1>\nposition=<5,-1229> velocity=<0,1>\nposition=<0,1240> velocity=<0,-1>\nposition=<5,-1228> velocity=<0,1>\nposition=<0,1241> velocity=<0,-1>\nposition=<5,-1227> velocity=<0,1>\nposition=<0,1242> velocity=<0,-1>\nposition=<5,-1226> velocity=<0,1>\nposition=<0,1243> velocity=<0,-1>\nposition=<5,-1225> velocity=<0,1>\nposition=<8,1234> velocity=<0,-1>\nposition=<9,-1234> velocity=<0,1>\nposition=<10,1234> velocity=<0,-1>\nposition=<11,-1234> velocity=<0,1>\nposition=<12,1234> velocity=<0,-1>\nposition=<8,1235> velocity=<0,-1>\nposition=<13,-1233> velocity=<0,1>\nposition=<8,1236> velocity=<0,-1>\nposition=<13,-1232> velocity=<0,1>\nposition=<8,1237> velocity=<0,-1>\nposition=<13,-1231> velocity=<0,1>\nposition=<8,1238> velocity=<0,-1>\nposition=<9,-1230> velocity=<0,1>\nposition=<10,1238> velocity=<0,-1>\nposition=<11,-1230> velocity=<0,1>\nposition=<12,1238> velocity=<0,-1>\nposition=<8,1239> velocity=<0,-1>\nposition=<13,-1229> velocity=<0,1>\nposition=<8,1240> velocity=<0,-1>\nposition=<13,-1228> velocity=<0,1>\nposition=<8,1241> velocity=<0,-1>\nposition=<13,-1227> velocity=<0,1>\nposition=<8,1242> velocity=<0,-1>\nposition=<13,-1226> velocity=<0,1>\nposition=<8,1243> velocity=<0,-1>\nposition=<9,-1225> velocity=<0,1>\nposition=<10,1243> velocity=<0,-1>\nposition=<11,-1225> velocity=<0,1>\nposition=<12,1243> velocity=<0,-1>\nposition=<17,-1234> velocity=<0,1>\nposition=<18,1234> velocity=<0,-1>\nposition=<19,-1234> velocity=<0,1>\nposition=<20,1234> velocity=<0,-1>\nposition=<16,1235> velocity=<0,-1>\nposition=<21,-1233> velocity=<0,1>\nposition=<16,1236> velocity=<0,-1>\nposition=<16,1237> velocity=<0,-1>\nposition=<16,1238> velocity=<0,-1>\nposition=<16,1239> velocity=<0,-1>\nposition=<16,1240> velocity=<0,-1>\nposition=<16,1241> velocity=<0,-1>\nposition=<16,1242> velocity=<0,-1>\nposition=<21,-1226> velocity=<0,1>\nposition=<17,-1225> velocity=<0,1>\nposition=<18,1243> velocity=<0,-1>\nposition=<19,-1225> velocity=<0,1>\nposition=<20,1243> velocity=<0,-1>\nposition=<24,1234> velocity=<0,-1>\nposition=<25,-1234> velocity=<0,1>\nposition=<26,1234> velocity=<0,-1>\nposition=<27,-1234> velocity=<0,1>\nposition=<28,1234> velocity=<0,-1>\nposition=<29,-1234> velocity=<0,1>\nposition=<24,1235> velocity=<0,-1>\nposition=<24,1236> velocity=<0,-1>\nposition=<24,1237> velocity=<0,-1>\nposition=<24,1238> velocity=<0,-1>\nposition=<25,-1230> velocity=<0,1>\nposition=<26,1238> velocity=<0,-1>\nposition=<27,-1230> velocity=<0,1>\nposition=<28,1238> velocity=<0,-1>\nposition=<24,1239> velocity=<0,-1>\nposition=<24,1240> velocity=<0,-1>\nposition=<24,1241> velocity=<0,-1>\nposition=<24,1242> velocity=<0,-1>\nposition=<24,1243> velocity=<0,-1>\nposition=<25,-1225> velocity=<0,1>\nposition=<26,1243> velocity=<0,-1>\nposition=<27,-1225> velocity=<0,1>\nposition=<28,1243> velocity=<0,-1>\nposition=<29,-1225> velocity=<0,1>\nposition=<32,1234> velocity=<0,-1>\nposition=<33,-1234> velocity=<0,1>\nposition=<34,1234> velocity=<0,-1>\nposition=<35,-1234> velocity=<0,1>\nposition=<36,1234> velocity=<0,-1>\nposition=<37,-1234> velocity=<0,1>\nposition=<32,1235> velocity=<0,-1>\nposition=<32,1236> velocity=<0,-1>\nposition=<32,1237> velocity=<0,-1>\nposition=<32,1238> velocity=<0,-1>\nposition=<33,-1230> velocity=<0,1>\nposition=<34,1238> velocity=<0,-1>\nposition=<35,-1230> velocity=<0,1>\nposition=<36,1238> velocity=<0,-1>\nposition=<32,1239> velocity=<0,-1>\nposition=<32,1240> velocity=<0,-1>\nposition=<32,1241> velocity=<0,-1>\nposition=<32,1242> velocity=<0,-1>\nposition=<32,1243> velocity=<0,-1>\nposition=<41,-1234> velocity=<0,1>\nposition=<42,1234> velocity=<0,-1>\nposition=<43,-1234> velocity=<0,1>\nposition=<44,1234> velocity=<0,-1>\nposition=<40,1235> velocity=<0,-1>\nposition=<45,-1233> velocity=<0,1>\nposition=<40,1236> velocity=<0,-1>\nposition=<40,1237> velocity=<0,-1>\nposition=<40,1238> velocity=<0,-1>\nposition=<40,1239> velocity=<0,-1>\nposition=<43,-1229> velocity=<0,1>\nposition=<44,1239> velocity=<0,-1>\nposition=<45,-1229> velocity=<0,1>\nposition=<40,1240> velocity=<0,-1>\nposition=<45,-1228> velocity=<0,1>\nposition=<40,1241> velocity=<0,-1>\nposition=<45,-1227> velocity=<0,1>\nposition=<40,1242> velocity=<0,-1>\nposition=<44,1242> velocity=<0,-1>\nposition=<45,-1226> velocity=<0,1>\nposition=<41,-1225> velocity=<0,1>\nposition=<42,1243> velocity=<0,-1>\nposition=<43,-1225> velocity=<0,1>\nposition=<45,-1225> velocity=<0,1>\nposition=<48,1234> velocity=<0,-1>\nposition=<53,-1234> velocity=<0,1>\nposition=<48,1235> velocity=<0,-1>\nposition=<53,-1233> velocity=<0,1>\nposition=<48,1236> velocity=<0,-1>\nposition=<53,-1232> velocity=<0,1>\nposition=<48,1237> velocity=<0,-1>\nposition=<53,-1231> velocity=<0,1>\nposition=<48,1238> velocity=<0,-1>\nposition=<49,-1230> velocity=<0,1>\nposition=<50,1238> velocity=<0,-1>\nposition=<51,-1230> velocity=<0,1>\nposition=<52,1238> velocity=<0,-1>\nposition=<53,-1230> velocity=<0,1>\nposition=<48,1239> velocity=<0,-1>\nposition=<53,-1229> velocity=<0,1>\nposition=<48,1240> velocity=<0,-1>\nposition=<53,-1228> velocity=<0,1>\nposition=<48,1241> velocity=<0,-1>\nposition=<53,-1227> velocity=<0,1>\nposition=<48,1242> velocity=<0,-1>\nposition=<53,-1226> velocity=<0,1>\nposition=<48,1243> velocity=<0,-1>\nposition=<53,-1225> velocity=<0,1>\nposition=<59,-1234> velocity=<0,1>\nposition=<60,1234> velocity=<0,-1>\nposition=<61,-1234> velocity=<0,1>\nposition=<60,1235> velocity=<0,-1>\nposition=<60,1236> velocity=<0,-1>\nposition=<60,1237> velocity=<0,-1>\nposition=<60,1238> velocity=<0,-1>\nposition=<60,1239> velocity=<0,-1>\nposition=<60,1240> velocity=<0,-1>\nposition=<56,1241> velocity=<0,-1>\nposition=<60,1241> velocity=<0,-1>\nposition=<56,1242> velocity=<0,-1>\nposition=<60,1242> velocity=<0,-1>\nposition=<57,-1225> velocity=<0,1>\nposition=<58,1243> velocity=<0,-1>\nposition=<59,-1225> velocity=<0,1>\nposition=<64,1234> velocity=<0,-1>\nposition=<69,-1234> velocity=<0,1>\nposition=<64,1235> velocity=<0,-1>\nposition=<68,1235> velocity=<0,-1>\nposition=<64,1236> velocity=<0,-1>\nposition=<67,-1232> velocity=<0,1>\nposition=<64,1237> velocity=<0,-1>\nposition=<66,1237> velocity=<0,-1>\nposition=<64,1238> velocity=<0,-1>\nposition=<65,-1230> velocity=<0,1>\nposition=<64,1239> velocity=<0,-1>\nposition=<65,-1229> velocity=<0,1>\nposition=<64,1240> velocity=<0,-1>\nposition=<66,1240> velocity=<0,-1>\nposition=<64,1241> velocity=<0,-1>\nposition=<67,-1227> velocity=<0,1>\nposition=<64,1242> velocity=<0,-1>\nposition=<68,1242> velocity=<0,-1>\nposition=<64,1243> velocity=<0,-1>\nposition=<69,-1225> velocity=<0,1>\nposition=<72,1234> velocity=<0,-1>\nposition=<72,1235> velocity=<0,-1>\nposition=<72,1236> velocity=<0,-1>\nposition=<72,1237> velocity=<0,-1>\nposition=<72,1238> velocity=<0,-1>\nposition=<72,1239> velocity=<0,-1>\nposition=<72,1240> velocity=<0,-1>\nposition=<72,1241> velocity=<0,-1>\nposition=<72,1242> velocity=<0,-1>\nposition=<72,1243> velocity=<0,-1>\nposition=<73,-1225> velocity=<0,1>\nposition=<74,1243> velocity=<0,-1>\nposition=<75,-1225> velocity=<0,1>\nposition=<76,1243> velocity=<0,-1>\nposition=<77,-1225> velocity=<0,1>\nposition=<80,1234> velocity=<0,-1>\nposition=<85,-1234> velocity=<0,1>\nposition=<80,1235> velocity=<0,-1>\nposition=<81,-1233> velocity=<0,1>\nposition=<85,-1233> velocity=<0,1>\nposition=<80,1236> velocity=<0,-1>\nposition=<81,-1232> velocity=<0,1>\nposition=<85,-1232> velocity=<0,1>\nposition=<80,1237> velocity=<0,-1>\nposition=<82,1237> velocity=<0,-1>\nposition=<85,-1231> velocity=<0,1>\nposition=<80,1238> velocity=<0,-1>\nposition=<82,1238> velocity=<0,-1>\nposition=<85,-1230> velocity=<0,1>\nposition=<80,1239> velocity=<0,-1>\nposition=<83,-1229> velocity=<0,1>\nposition=<85,-1229> velocity=<0,1>\nposition=<80,1240> velocity=<0,-1>\nposition=<83,-1228> velocity=<0,1>\nposition=<85,-1228> velocity=<0,1>\nposition=<80,1241> velocity=<0,-1>\nposition=<84,1241> velocity=<0,-1>\nposition=<85,-1227> velocity=<0,1>\nposition=<80,1242> velocity=<0,-1>\nposition=<84,1242> velocity=<0,-1>\nposition=<85,-1226> velocity=<0,1>\nposition=<80,1243> velocity=<0,-1>\nposition=<85,-1225> velocity=<0,1>\nposition=<88,1234> velocity=<0,-1>\nposition=<89,-1234> velocity=<0,1>\nposition=<90,1234> velocity=<0,-1>\nposition=<91,-1234> velocity=<0,1>\nposition=<92,1234> velocity=<0,-1>\nposition=<88,1235> velocity=<0,-1>\nposition=<93,-1233> velocity=<0,1>\nposition=<88,1236> velocity=<0,-1>\nposition=<93,-1232> velocity=<0,1>\nposition=<88,1237> velocity=<0,-1>\nposition=<93,-1231> velocity=<0,1>\nposition=<88,1238> velocity=<0,-1>\nposition=<89,-1230> velocity=<0,1>\nposition=<90,1238> velocity=<0,-1>\nposition=<91,-1230> velocity=<0,1>\nposition=<92,1238> velocity=<0,-1>\nposition=<88,1239> velocity=<0,-1>\nposition=<88,1240> velocity=<0,-1>\nposition=<88,1241> velocity=<0,-1>\nposition=<88,1242> velocity=<0,-1>\nposition=<88,1243> velocity=<0,-1>\nposition=<96,1234> velocity=<0,-1>\nposition=<97,-1234> velocity=<0,1>\nposition=<98,1234> velocity=<0,-1>\nposition=<99,-1234> velocity=<0,1>\nposition=<100,1234> velocity=<0,-1>\nposition=<96,1235> velocity=<0,-1>\nposition=<101,-1233> velocity=<0,1>\nposition=<96,1236> velocity=<0,-1>\nposition=<101,-1232> velocity=<0,1>\nposition=<96,1237> velocity=<0,-1>\nposition=<101,-1231> velocity=<0,1>\nposition=<96,1238> velocity=<0,-1>\nposition=<97,-1230> velocity=<0,1>\nposition=<98,1238> velocity=<0,-1>\nposition=<99,-1230> velocity=<0,1>\nposition=<100,1238> velocity=<0,-1>\nposition=<96,1239> velocity=<0,-1>\nposition=<99,-1229> velocity=<0,1>\nposition=<96,1240> velocity=<0,-1>\nposition=<100,1240> velocity=<0,-1>\nposition=<96,1241> velocity=<0,-1>\nposition=<100,1241> velocity=<0,-1>\nposition=<96,1242> velocity=<0,-1>\nposition=<101,-1226> velocity=<0,1>\nposition=<96,1243> velocity=<0,-1>\nposition=<101,-1225> velocity=<0,1>\nposition=<104,1234> velocity=<0,-1>\nposition=<109,-1234> velocity=<0,1>\nposition=<104,1235> velocity=<0,-1>\nposition=<109,-1233> velocity=<0,1>\nposition=<105,-1232> velocity=<0,1>\nposition=<108,1236> velocity=<0,-1>\nposition=<105,-1231> velocity=<0,1>\nposition=<108,1237> velocity=<0,-1>\nposition=<106,1238> velocity=<0,-1>\nposition=<107,-1230> velocity=<0,1>\nposition=<106,1239> velocity=<0,-1>\nposition=<107,-1229> velocity=<0,1>\nposition=<105,-1228> velocity=<0,1>\nposition=<108,1240> velocity=<0,-1>\nposition=<105,-1227> velocity=<0,1>\nposition=<108,1241> velocity=<0,-1>\nposition=<104,1242> velocity=<0,-1>\nposition=<109,-1226> velocity=<0,1>\nposition=<104,1243> velocity=<0,-1>\nposition=<109,-1225> velocity=<0,1>\nposition=<112,1234> velocity=<0,-1>\nposition=<113,-1234> velocity=<0,1>\nposition=<114,1234> velocity=<0,-1>\nposition=<115,-1234> velocity=<0,1>\nposition=<116,1234> velocity=<0,-1>\nposition=<117,-1234> velocity=<0,1>\nposition=<117,-1233> velocity=<0,1>\nposition=<117,-1232> velocity=<0,1>\nposition=<116,1237> velocity=<0,-1>\nposition=<115,-1230> velocity=<0,1>\nposition=<114,1239> velocity=<0,-1>\nposition=<113,-1228> velocity=<0,1>\nposition=<112,1241> velocity=<0,-1>\nposition=<112,1242> velocity=<0,-1>\nposition=<112,1243> velocity=<0,-1>\nposition=<113,-1225> velocity=<0,1>\nposition=<114,1243> velocity=<0,-1>\nposition=<115,-1225> velocity=<0,1>\nposition=<116,1243> velocity=<0,-1>\nposition=<117,-1225> velocity=<0,1>",
+    "expected": "ABCEFGHJKLNPRXZ",
+    "label": "Independent synthetic 10-row display; checks all fifteen supported glyphs"
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 1,
+    "input": "position=<-1,0> velocity=<0,0>\nposition=<1,1> velocity=<0,0>",
+    "expected": "#..\n..#",
+    "label": "Independent exact raster diagnostic",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 2,
+    "input": "position=<9,1> velocity=<0,2>\nposition=<7,0> velocity=<-1,0>\nposition=<3,-2> velocity=<-1,1>\nposition=<6,10> velocity=<-2,-1>\nposition=<2,-4> velocity=<2,2>\nposition=<-6,10> velocity=<2,-2>\nposition=<1,8> velocity=<1,-1>\nposition=<1,7> velocity=<1,0>\nposition=<-3,11> velocity=<1,-2>\nposition=<7,6> velocity=<-1,-1>\nposition=<-2,3> velocity=<1,0>\nposition=<-4,3> velocity=<2,0>\nposition=<10,-3> velocity=<-1,1>\nposition=<5,11> velocity=<1,-2>\nposition=<4,7> velocity=<0,-1>\nposition=<8,-2> velocity=<0,1>\nposition=<15,0> velocity=<-2,0>\nposition=<1,6> velocity=<1,0>\nposition=<8,9> velocity=<0,-1>\nposition=<3,3> velocity=<-1,1>\nposition=<0,5> velocity=<0,-1>\nposition=<-2,2> velocity=<2,0>\nposition=<5,-2> velocity=<1,2>\nposition=<1,4> velocity=<2,1>\nposition=<-2,7> velocity=<2,-2>\nposition=<3,6> velocity=<-1,-1>\nposition=<5,0> velocity=<1,0>\nposition=<-6,0> velocity=<2,0>\nposition=<5,9> velocity=<1,-2>\nposition=<14,7> velocity=<-2,0>\nposition=<-3,6> velocity=<2,-1>",
+    "expected": "3",
+    "label": "Official moving points, known convergence time"
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 2,
+    "input": "position=<2,1234> velocity=<0,-1>\nposition=<3,-1234> velocity=<0,1>\nposition=<1,-1233> velocity=<0,1>\nposition=<4,1235> velocity=<0,-1>\nposition=<0,1236> velocity=<0,-1>\nposition=<5,-1232> velocity=<0,1>\nposition=<0,1237> velocity=<0,-1>\nposition=<5,-1231> velocity=<0,1>\nposition=<0,1238> velocity=<0,-1>\nposition=<5,-1230> velocity=<0,1>\nposition=<0,1239> velocity=<0,-1>\nposition=<1,-1229> velocity=<0,1>\nposition=<2,1239> velocity=<0,-1>\nposition=<3,-1229> velocity=<0,1>\nposition=<4,1239> velocity=<0,-1>\nposition=<5,-1229> velocity=<0,1>\nposition=<0,1240> velocity=<0,-1>\nposition=<5,-1228> velocity=<0,1>\nposition=<0,1241> velocity=<0,-1>\nposition=<5,-1227> velocity=<0,1>\nposition=<0,1242> velocity=<0,-1>\nposition=<5,-1226> velocity=<0,1>\nposition=<0,1243> velocity=<0,-1>\nposition=<5,-1225> velocity=<0,1>\nposition=<8,1234> velocity=<0,-1>\nposition=<9,-1234> velocity=<0,1>\nposition=<10,1234> velocity=<0,-1>\nposition=<11,-1234> velocity=<0,1>\nposition=<12,1234> velocity=<0,-1>\nposition=<8,1235> velocity=<0,-1>\nposition=<13,-1233> velocity=<0,1>\nposition=<8,1236> velocity=<0,-1>\nposition=<13,-1232> velocity=<0,1>\nposition=<8,1237> velocity=<0,-1>\nposition=<13,-1231> velocity=<0,1>\nposition=<8,1238> velocity=<0,-1>\nposition=<9,-1230> velocity=<0,1>\nposition=<10,1238> velocity=<0,-1>\nposition=<11,-1230> velocity=<0,1>\nposition=<12,1238> velocity=<0,-1>\nposition=<8,1239> velocity=<0,-1>\nposition=<13,-1229> velocity=<0,1>\nposition=<8,1240> velocity=<0,-1>\nposition=<13,-1228> velocity=<0,1>\nposition=<8,1241> velocity=<0,-1>\nposition=<13,-1227> velocity=<0,1>\nposition=<8,1242> velocity=<0,-1>\nposition=<13,-1226> velocity=<0,1>\nposition=<8,1243> velocity=<0,-1>\nposition=<9,-1225> velocity=<0,1>\nposition=<10,1243> velocity=<0,-1>\nposition=<11,-1225> velocity=<0,1>\nposition=<12,1243> velocity=<0,-1>\nposition=<17,-1234> velocity=<0,1>\nposition=<18,1234> velocity=<0,-1>\nposition=<19,-1234> velocity=<0,1>\nposition=<20,1234> velocity=<0,-1>\nposition=<16,1235> velocity=<0,-1>\nposition=<21,-1233> velocity=<0,1>\nposition=<16,1236> velocity=<0,-1>\nposition=<16,1237> velocity=<0,-1>\nposition=<16,1238> velocity=<0,-1>\nposition=<16,1239> velocity=<0,-1>\nposition=<16,1240> velocity=<0,-1>\nposition=<16,1241> velocity=<0,-1>\nposition=<16,1242> velocity=<0,-1>\nposition=<21,-1226> velocity=<0,1>\nposition=<17,-1225> velocity=<0,1>\nposition=<18,1243> velocity=<0,-1>\nposition=<19,-1225> velocity=<0,1>\nposition=<20,1243> velocity=<0,-1>\nposition=<24,1234> velocity=<0,-1>\nposition=<25,-1234> velocity=<0,1>\nposition=<26,1234> velocity=<0,-1>\nposition=<27,-1234> velocity=<0,1>\nposition=<28,1234> velocity=<0,-1>\nposition=<29,-1234> velocity=<0,1>\nposition=<24,1235> velocity=<0,-1>\nposition=<24,1236> velocity=<0,-1>\nposition=<24,1237> velocity=<0,-1>\nposition=<24,1238> velocity=<0,-1>\nposition=<25,-1230> velocity=<0,1>\nposition=<26,1238> velocity=<0,-1>\nposition=<27,-1230> velocity=<0,1>\nposition=<28,1238> velocity=<0,-1>\nposition=<24,1239> velocity=<0,-1>\nposition=<24,1240> velocity=<0,-1>\nposition=<24,1241> velocity=<0,-1>\nposition=<24,1242> velocity=<0,-1>\nposition=<24,1243> velocity=<0,-1>\nposition=<25,-1225> velocity=<0,1>\nposition=<26,1243> velocity=<0,-1>\nposition=<27,-1225> velocity=<0,1>\nposition=<28,1243> velocity=<0,-1>\nposition=<29,-1225> velocity=<0,1>\nposition=<32,1234> velocity=<0,-1>\nposition=<33,-1234> velocity=<0,1>\nposition=<34,1234> velocity=<0,-1>\nposition=<35,-1234> velocity=<0,1>\nposition=<36,1234> velocity=<0,-1>\nposition=<37,-1234> velocity=<0,1>\nposition=<32,1235> velocity=<0,-1>\nposition=<32,1236> velocity=<0,-1>\nposition=<32,1237> velocity=<0,-1>\nposition=<32,1238> velocity=<0,-1>\nposition=<33,-1230> velocity=<0,1>\nposition=<34,1238> velocity=<0,-1>\nposition=<35,-1230> velocity=<0,1>\nposition=<36,1238> velocity=<0,-1>\nposition=<32,1239> velocity=<0,-1>\nposition=<32,1240> velocity=<0,-1>\nposition=<32,1241> velocity=<0,-1>\nposition=<32,1242> velocity=<0,-1>\nposition=<32,1243> velocity=<0,-1>\nposition=<41,-1234> velocity=<0,1>\nposition=<42,1234> velocity=<0,-1>\nposition=<43,-1234> velocity=<0,1>\nposition=<44,1234> velocity=<0,-1>\nposition=<40,1235> velocity=<0,-1>\nposition=<45,-1233> velocity=<0,1>\nposition=<40,1236> velocity=<0,-1>\nposition=<40,1237> velocity=<0,-1>\nposition=<40,1238> velocity=<0,-1>\nposition=<40,1239> velocity=<0,-1>\nposition=<43,-1229> velocity=<0,1>\nposition=<44,1239> velocity=<0,-1>\nposition=<45,-1229> velocity=<0,1>\nposition=<40,1240> velocity=<0,-1>\nposition=<45,-1228> velocity=<0,1>\nposition=<40,1241> velocity=<0,-1>\nposition=<45,-1227> velocity=<0,1>\nposition=<40,1242> velocity=<0,-1>\nposition=<44,1242> velocity=<0,-1>\nposition=<45,-1226> velocity=<0,1>\nposition=<41,-1225> velocity=<0,1>\nposition=<42,1243> velocity=<0,-1>\nposition=<43,-1225> velocity=<0,1>\nposition=<45,-1225> velocity=<0,1>\nposition=<48,1234> velocity=<0,-1>\nposition=<53,-1234> velocity=<0,1>\nposition=<48,1235> velocity=<0,-1>\nposition=<53,-1233> velocity=<0,1>\nposition=<48,1236> velocity=<0,-1>\nposition=<53,-1232> velocity=<0,1>\nposition=<48,1237> velocity=<0,-1>\nposition=<53,-1231> velocity=<0,1>\nposition=<48,1238> velocity=<0,-1>\nposition=<49,-1230> velocity=<0,1>\nposition=<50,1238> velocity=<0,-1>\nposition=<51,-1230> velocity=<0,1>\nposition=<52,1238> velocity=<0,-1>\nposition=<53,-1230> velocity=<0,1>\nposition=<48,1239> velocity=<0,-1>\nposition=<53,-1229> velocity=<0,1>\nposition=<48,1240> velocity=<0,-1>\nposition=<53,-1228> velocity=<0,1>\nposition=<48,1241> velocity=<0,-1>\nposition=<53,-1227> velocity=<0,1>\nposition=<48,1242> velocity=<0,-1>\nposition=<53,-1226> velocity=<0,1>\nposition=<48,1243> velocity=<0,-1>\nposition=<53,-1225> velocity=<0,1>\nposition=<59,-1234> velocity=<0,1>\nposition=<60,1234> velocity=<0,-1>\nposition=<61,-1234> velocity=<0,1>\nposition=<60,1235> velocity=<0,-1>\nposition=<60,1236> velocity=<0,-1>\nposition=<60,1237> velocity=<0,-1>\nposition=<60,1238> velocity=<0,-1>\nposition=<60,1239> velocity=<0,-1>\nposition=<60,1240> velocity=<0,-1>\nposition=<56,1241> velocity=<0,-1>\nposition=<60,1241> velocity=<0,-1>\nposition=<56,1242> velocity=<0,-1>\nposition=<60,1242> velocity=<0,-1>\nposition=<57,-1225> velocity=<0,1>\nposition=<58,1243> velocity=<0,-1>\nposition=<59,-1225> velocity=<0,1>\nposition=<64,1234> velocity=<0,-1>\nposition=<69,-1234> velocity=<0,1>\nposition=<64,1235> velocity=<0,-1>\nposition=<68,1235> velocity=<0,-1>\nposition=<64,1236> velocity=<0,-1>\nposition=<67,-1232> velocity=<0,1>\nposition=<64,1237> velocity=<0,-1>\nposition=<66,1237> velocity=<0,-1>\nposition=<64,1238> velocity=<0,-1>\nposition=<65,-1230> velocity=<0,1>\nposition=<64,1239> velocity=<0,-1>\nposition=<65,-1229> velocity=<0,1>\nposition=<64,1240> velocity=<0,-1>\nposition=<66,1240> velocity=<0,-1>\nposition=<64,1241> velocity=<0,-1>\nposition=<67,-1227> velocity=<0,1>\nposition=<64,1242> velocity=<0,-1>\nposition=<68,1242> velocity=<0,-1>\nposition=<64,1243> velocity=<0,-1>\nposition=<69,-1225> velocity=<0,1>\nposition=<72,1234> velocity=<0,-1>\nposition=<72,1235> velocity=<0,-1>\nposition=<72,1236> velocity=<0,-1>\nposition=<72,1237> velocity=<0,-1>\nposition=<72,1238> velocity=<0,-1>\nposition=<72,1239> velocity=<0,-1>\nposition=<72,1240> velocity=<0,-1>\nposition=<72,1241> velocity=<0,-1>\nposition=<72,1242> velocity=<0,-1>\nposition=<72,1243> velocity=<0,-1>\nposition=<73,-1225> velocity=<0,1>\nposition=<74,1243> velocity=<0,-1>\nposition=<75,-1225> velocity=<0,1>\nposition=<76,1243> velocity=<0,-1>\nposition=<77,-1225> velocity=<0,1>\nposition=<80,1234> velocity=<0,-1>\nposition=<85,-1234> velocity=<0,1>\nposition=<80,1235> velocity=<0,-1>\nposition=<81,-1233> velocity=<0,1>\nposition=<85,-1233> velocity=<0,1>\nposition=<80,1236> velocity=<0,-1>\nposition=<81,-1232> velocity=<0,1>\nposition=<85,-1232> velocity=<0,1>\nposition=<80,1237> velocity=<0,-1>\nposition=<82,1237> velocity=<0,-1>\nposition=<85,-1231> velocity=<0,1>\nposition=<80,1238> velocity=<0,-1>\nposition=<82,1238> velocity=<0,-1>\nposition=<85,-1230> velocity=<0,1>\nposition=<80,1239> velocity=<0,-1>\nposition=<83,-1229> velocity=<0,1>\nposition=<85,-1229> velocity=<0,1>\nposition=<80,1240> velocity=<0,-1>\nposition=<83,-1228> velocity=<0,1>\nposition=<85,-1228> velocity=<0,1>\nposition=<80,1241> velocity=<0,-1>\nposition=<84,1241> velocity=<0,-1>\nposition=<85,-1227> velocity=<0,1>\nposition=<80,1242> velocity=<0,-1>\nposition=<84,1242> velocity=<0,-1>\nposition=<85,-1226> velocity=<0,1>\nposition=<80,1243> velocity=<0,-1>\nposition=<85,-1225> velocity=<0,1>\nposition=<88,1234> velocity=<0,-1>\nposition=<89,-1234> velocity=<0,1>\nposition=<90,1234> velocity=<0,-1>\nposition=<91,-1234> velocity=<0,1>\nposition=<92,1234> velocity=<0,-1>\nposition=<88,1235> velocity=<0,-1>\nposition=<93,-1233> velocity=<0,1>\nposition=<88,1236> velocity=<0,-1>\nposition=<93,-1232> velocity=<0,1>\nposition=<88,1237> velocity=<0,-1>\nposition=<93,-1231> velocity=<0,1>\nposition=<88,1238> velocity=<0,-1>\nposition=<89,-1230> velocity=<0,1>\nposition=<90,1238> velocity=<0,-1>\nposition=<91,-1230> velocity=<0,1>\nposition=<92,1238> velocity=<0,-1>\nposition=<88,1239> velocity=<0,-1>\nposition=<88,1240> velocity=<0,-1>\nposition=<88,1241> velocity=<0,-1>\nposition=<88,1242> velocity=<0,-1>\nposition=<88,1243> velocity=<0,-1>\nposition=<96,1234> velocity=<0,-1>\nposition=<97,-1234> velocity=<0,1>\nposition=<98,1234> velocity=<0,-1>\nposition=<99,-1234> velocity=<0,1>\nposition=<100,1234> velocity=<0,-1>\nposition=<96,1235> velocity=<0,-1>\nposition=<101,-1233> velocity=<0,1>\nposition=<96,1236> velocity=<0,-1>\nposition=<101,-1232> velocity=<0,1>\nposition=<96,1237> velocity=<0,-1>\nposition=<101,-1231> velocity=<0,1>\nposition=<96,1238> velocity=<0,-1>\nposition=<97,-1230> velocity=<0,1>\nposition=<98,1238> velocity=<0,-1>\nposition=<99,-1230> velocity=<0,1>\nposition=<100,1238> velocity=<0,-1>\nposition=<96,1239> velocity=<0,-1>\nposition=<99,-1229> velocity=<0,1>\nposition=<96,1240> velocity=<0,-1>\nposition=<100,1240> velocity=<0,-1>\nposition=<96,1241> velocity=<0,-1>\nposition=<100,1241> velocity=<0,-1>\nposition=<96,1242> velocity=<0,-1>\nposition=<101,-1226> velocity=<0,1>\nposition=<96,1243> velocity=<0,-1>\nposition=<101,-1225> velocity=<0,1>\nposition=<104,1234> velocity=<0,-1>\nposition=<109,-1234> velocity=<0,1>\nposition=<104,1235> velocity=<0,-1>\nposition=<109,-1233> velocity=<0,1>\nposition=<105,-1232> velocity=<0,1>\nposition=<108,1236> velocity=<0,-1>\nposition=<105,-1231> velocity=<0,1>\nposition=<108,1237> velocity=<0,-1>\nposition=<106,1238> velocity=<0,-1>\nposition=<107,-1230> velocity=<0,1>\nposition=<106,1239> velocity=<0,-1>\nposition=<107,-1229> velocity=<0,1>\nposition=<105,-1228> velocity=<0,1>\nposition=<108,1240> velocity=<0,-1>\nposition=<105,-1227> velocity=<0,1>\nposition=<108,1241> velocity=<0,-1>\nposition=<104,1242> velocity=<0,-1>\nposition=<109,-1226> velocity=<0,1>\nposition=<104,1243> velocity=<0,-1>\nposition=<109,-1225> velocity=<0,1>\nposition=<112,1234> velocity=<0,-1>\nposition=<113,-1234> velocity=<0,1>\nposition=<114,1234> velocity=<0,-1>\nposition=<115,-1234> velocity=<0,1>\nposition=<116,1234> velocity=<0,-1>\nposition=<117,-1234> velocity=<0,1>\nposition=<117,-1233> velocity=<0,1>\nposition=<117,-1232> velocity=<0,1>\nposition=<116,1237> velocity=<0,-1>\nposition=<115,-1230> velocity=<0,1>\nposition=<114,1239> velocity=<0,-1>\nposition=<113,-1228> velocity=<0,1>\nposition=<112,1241> velocity=<0,-1>\nposition=<112,1242> velocity=<0,-1>\nposition=<112,1243> velocity=<0,-1>\nposition=<113,-1225> velocity=<0,1>\nposition=<114,1243> velocity=<0,-1>\nposition=<115,-1225> velocity=<0,1>\nposition=<116,1243> velocity=<0,-1>\nposition=<117,-1225> velocity=<0,1>",
+    "expected": "1234",
+    "label": "Independent construction converges at 1234, with exact expansion on either side"
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 2,
+    "input": "position=<10,-5> velocity=<0,0>\nposition=<10,-5> velocity=<0,0>",
+    "expected": "0",
+    "label": "Constant area tie uses earliest integer"
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "part": 2,
+    "input": "position=<-29,-34> velocity=<2,0>\nposition=<-2,-11> velocity=<2,-1>\nposition=<-4,11> velocity=<2,2>\nposition=<25,12> velocity=<0,-1>",
+    "expected": "14",
+    "label": "Independent exhaustive check with false early local optimum"
+  },
+  {
+    "year": 2018,
+    "day": 11,
+    "part": 1,
+    "input": "18",
+    "expected": "33,45",
+    "label": "Official power-grid example"
+  },
+  {
+    "year": 2018,
+    "day": 11,
+    "part": 1,
+    "input": "42",
+    "expected": "21,61",
+    "label": "Official power-grid example"
+  },
+  {
+    "year": 2018,
+    "day": 11,
+    "part": 2,
+    "input": "18",
+    "expected": "90,269,16",
+    "label": "Official power-grid example"
+  },
+  {
+    "year": 2018,
+    "day": 11,
+    "part": 2,
+    "input": "42",
+    "expected": "232,251,12",
+    "label": "Official power-grid example"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 1,
+    "input": "initial state: #..#.#..##......###...###\n\n...## => #\n..#.. => #\n.#... => #\n.#.#. => #\n.#.## => #\n.##.. => #\n.#### => #\n#.#.# => #\n#.### => #\n##.#. => #\n##.## => #\n###.. => #\n###.# => #\n####. => #",
+    "expected": "325",
+    "label": "Official initial state and plant notes"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 1,
+    "input": "initial state: #\n\n.#... => #",
+    "expected": "20",
+    "label": "Independent one-position right drift each generation"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 1,
+    "input": "initial state: #...#\n\n..### => #",
+    "expected": "0",
+    "label": "Independent extinction"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 2,
+    "input": "initial state: #\n\n.#... => #",
+    "expected": "50000000000",
+    "label": "Independent one-position right drift for the full horizon"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 2,
+    "input": "initial state: #...#\n\n..### => #",
+    "expected": "0",
+    "label": "Independent extinction"
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "part": 2,
+    "input": "initial state: ###....\n\n...## => #\n..#.. => #\n.#... => #\n#..## => #\n##.## => #\n###.. => #",
+    "expected": "-246",
+    "label": "Independent 500-generation simulation with period > 1 and translation",
+    "args": [
+      "--generations",
+      "500"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 1,
+    "input": "/->-\\        \n|   |  /----\\\n| /-+--+-\\  |\n| | |  | v  |\n\\-+-/  \\-+--/\n  \\------/",
+    "expected": "7,3",
+    "label": "Official first-crash track sample"
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 1,
+    "input": "><><",
+    "expected": "1,0",
+    "label": "Independent first ordered collision"
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 2,
+    "input": "/>-<\\  \n|   |  \n| /<+-\\\n| | | v\n\\>+</ |\n  |   ^\n  \\<->/",
+    "expected": "6,4",
+    "label": "Published cart-survivor example"
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 2,
+    "input": "><>--",
+    "expected": "3,0",
+    "label": "Independent collision removes both, third cart advances"
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 2,
+    "input": "><><",
+    "expected": "none",
+    "label": "Independent collision pairs leave no surviving cart"
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "part": 2,
+    "input": ">--",
+    "expected": "0,0",
+    "label": "Independent only cart initially present"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 1,
+    "input": "9",
+    "expected": "5158916779",
+    "label": "Chocolate-chart output sequence fixture"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 1,
+    "input": "5",
+    "expected": "0124515891",
+    "label": "Chocolate-chart output sequence fixture"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 1,
+    "input": "18",
+    "expected": "9251071085",
+    "label": "Chocolate-chart output sequence fixture"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 1,
+    "input": "2018",
+    "expected": "5941429882",
+    "label": "Chocolate-chart output sequence fixture"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 1,
+    "input": "0",
+    "expected": "3710101245",
+    "label": "Chocolate-chart output sequence fixture"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "51589",
+    "expected": "9",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "01245",
+    "expected": "5",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "92510",
+    "expected": "18",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "59414",
+    "expected": "2018",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "37",
+    "expected": "0",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "7",
+    "expected": "1",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "10",
+    "expected": "2",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "part": 2,
+    "input": "101",
+    "expected": "2",
+    "label": "Chocolate-chart first match incl. leading zeros/initial scores"
+  }
+]

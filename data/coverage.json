@@ -1,0 +1,98 @@
+{
+  "2015": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 153,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2016": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 147,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2017": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 147,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2018": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 147,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2019": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 153,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2020": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 150,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2021": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 150,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2022": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 150,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2023": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 150,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2024": {
+    "days": 25,
+    "computationalParts": 49,
+    "codeParts": 49,
+    "codeFiles": 153,
+    "threeLanguageParts": 49,
+    "verifiedThreeLanguageParts": 49
+  },
+  "2025": {
+    "days": 12,
+    "computationalParts": 23,
+    "codeParts": 23,
+    "codeFiles": 69,
+    "threeLanguageParts": 23,
+    "verifiedThreeLanguageParts": 23
+  },
+  "2026": {
+    "days": 4,
+    "computationalParts": 8,
+    "codeParts": 8,
+    "codeFiles": 24,
+    "threeLanguageParts": 8,
+    "verifiedThreeLanguageParts": 8
+  }
+}

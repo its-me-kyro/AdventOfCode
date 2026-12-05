@@ -1,0 +1,53 @@
+name: Watch for new puzzles
+
+on:
+  schedule:
+    # Once a day in December, 17 minutes after the usual 05:00 UTC unlock.
+    - cron: '17 5 * 12 *'
+  workflow_dispatch:
+    inputs:
+      year:
+        description: 'Event year (blank = current year)'
+        required: false
+        type: string
+      create_issues:
+        description: 'Create issues (leave off to preview)'
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: cce-puzzle-watch-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: >-
+      ${{ github.ref_name == github.event.repository.default_branch &&
+          (github.event_name == 'workflow_dispatch' ||
+           (!github.event.repository.fork && vars.AOC_WATCH_ENABLED == 'true')) }}
+    name: Check the official calendar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # Always run trusted default-branch code, never a contributor branch.
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Find released puzzles missing from the archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WATCH_YEAR: ${{ inputs.year }}
+          WATCH_APPLY: ${{ github.event_name == 'schedule' || inputs.create_issues }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          args=()
+          if [[ -n "$WATCH_YEAR" ]]; then args+=(--year "$WATCH_YEAR"); fi
+          if [[ "$WATCH_APPLY" == true ]]; then args+=(--apply); fi
+          python3 scripts/github-watch-puzzles.py --repo "$GITHUB_REPOSITORY" "${args[@]}"

@@ -1,0 +1,402 @@
+[
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 1,
+    "input": "1\n2\n-3\n3\n-2\n0\n4",
+    "expected": "3",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 2,
+    "input": "1\n2\n-3\n3\n-2\n0\n4",
+    "expected": "1623178306",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 1,
+    "input": "8\n-4\n8\n0\n-4\n9\n21\n-2\n7",
+    "expected": "3",
+    "label": "Independent deque oracle with duplicates and large signed movement"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 2,
+    "input": "8\n-4\n8\n0\n-4\n9\n21\n-2\n7",
+    "expected": "20289728825",
+    "label": "Independent deque oracle with duplicates and large signed movement"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 1,
+    "input": "0\n-2",
+    "expected": "0",
+    "label": "Two elements: offsets all return to zero"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 2,
+    "input": "0\n-2",
+    "expected": "0",
+    "label": "Two elements: offsets all return to zero"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 1,
+    "input": "4\n7\n0\n7\n-5\n6\n3\n4\n3\n2\n1",
+    "expected": "16",
+    "label": "Independent deque of eleven identities"
+  },
+  {
+    "year": 2022,
+    "day": 20,
+    "part": 2,
+    "input": "4\n7\n0\n7\n-5\n6\n3\n4\n3\n2\n1",
+    "expected": "8927480683",
+    "label": "Independent deque of eleven identities"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 1,
+    "input": "root: pppw + sjmn\ndbpl: 5\ncczh: sllz + lgvd\nzczc: 2\nptdq: humn - dvpt\ndvpt: 3\nlfqf: 4\nhumn: 5\nljgn: 2\nsjmn: drzm * dbpl\nsllz: 4\npppw: cczh / lfqf\nlgvd: ljgn * ptdq\ndrzm: hmdt - zczc\nhmdt: 32",
+    "expected": "152",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 2,
+    "input": "root: pppw + sjmn\ndbpl: 5\ncczh: sllz + lgvd\nzczc: 2\nptdq: humn - dvpt\ndvpt: 3\nlfqf: 4\nhumn: 5\nljgn: 2\nsjmn: drzm * dbpl\nsllz: 4\npppw: cczh / lfqf\nlgvd: ljgn * ptdq\ndrzm: hmdt - zczc\nhmdt: 32",
+    "expected": "301",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 1,
+    "input": "root: known - branch\nknown: -6\nbranch: sixty / sub\nsixty: 60\nsub: nfour - humn\nnfour: -4\nhumn: 1",
+    "expected": "6",
+    "label": "Custom right-side unknown under reversed subtraction and division"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 2,
+    "input": "root: known - branch\nknown: -6\nbranch: sixty / sub\nsixty: 60\nsub: nfour - humn\nnfour: -4\nhumn: 1",
+    "expected": "6",
+    "label": "Custom right-side unknown under reversed subtraction and division"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 1,
+    "input": "root: huge + abc\nhuge: 9007199254740995\nabc: humn + neg\nneg: -20\nhumn: 12",
+    "expected": "9007199254740987",
+    "label": "Custom exact integer arithmetic beyond JavaScript Number precision"
+  },
+  {
+    "year": 2022,
+    "day": 21,
+    "part": 2,
+    "input": "root: huge + abc\nhuge: 9007199254740995\nabc: humn + neg\nneg: -20\nhumn: 12",
+    "expected": "9007199254741015",
+    "label": "Custom exact integer arithmetic beyond JavaScript Number precision"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": "        ...#\n        .#..\n        #...\n        ....\n...#.......#\n........#...\n..#....#....\n..........#.\n        ...#....\n        .....#..\n        .#......\n        ......#.\n\n10R5L5R10L4R5L5",
+    "expected": "6032",
+    "label": "Published cube net and trajectory"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": "        ...#\n        .#..\n        #...\n        ....\n...#.......#\n........#...\n..#....#....\n..........#.\n        ...#....\n        .....#..\n        .#......\n        ......#.\n\n10R5L5R10L4R5L5",
+    "expected": "5031",
+    "label": "Published cube net and trajectory"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": " .\n...\n .\n .\n\n4",
+    "expected": "1008",
+    "label": "Open unit cube: full four-face eastward circuit"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": " .\n...\n .\n .\n\n4",
+    "expected": "1008",
+    "label": "Open unit cube: full four-face eastward circuit"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": " .\n...\n .\n .\n\n1",
+    "expected": "1008",
+    "label": "Unit cube upper face crosses to right arm and bends down"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": " .\n...\n .\n .\n\n1",
+    "expected": "2013",
+    "label": "Unit cube upper face crosses to right arm and bends down"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": " .\n..#\n .\n .\n\n1",
+    "expected": "1008",
+    "label": "A wall on the folded target preserves old tile and facing"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": " .\n..#\n .\n .\n\n1",
+    "expected": "1008",
+    "label": "A wall on the folded target preserves old tile and facing"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": "  ..\n  ..\n......\n......\n  ..\n  ..\n  ..\n  ..\n\n2",
+    "expected": "1012",
+    "label": "Size-two net: reversing offset across the seam"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": "  ..\n  ..\n......\n......\n  ..\n  ..\n  ..\n  ..\n\n2",
+    "expected": "3025",
+    "label": "Size-two net: reversing offset across the seam"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 1,
+    "input": "  .#\n  ..\n......\n......\n  ..\n  ..\n  ..\n  ..\n\n2",
+    "expected": "1012",
+    "label": "Wall before reaching the fold"
+  },
+  {
+    "year": 2022,
+    "day": 22,
+    "part": 2,
+    "input": "  .#\n  ..\n......\n......\n  ..\n  ..\n  ..\n  ..\n\n2",
+    "expected": "1012",
+    "label": "Wall before reaching the fold"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 1,
+    "input": "....#..\n..###.#\n#...#.#\n.#...##\n#.###..\n##.#.##\n.#..#..",
+    "expected": "110",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 2,
+    "input": "....#..\n..###.#\n#...#.#\n.#...##\n#.###..\n##.#.##\n.#..#..",
+    "expected": "20",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 1,
+    "input": "#",
+    "expected": "0",
+    "label": "One isolated elf ends on the first round"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 2,
+    "input": "#",
+    "expected": "1",
+    "label": "One isolated elf ends on the first round"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 1,
+    "input": "#.#",
+    "expected": "1",
+    "label": "Two already separated elves leave one empty rectangle cell"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 2,
+    "input": "#.#",
+    "expected": "1",
+    "label": "Two already separated elves leave one empty rectangle cell"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 1,
+    "input": "##",
+    "expected": "2",
+    "label": "Two adjacent elves separate after three moving rounds"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 2,
+    "input": "##",
+    "expected": "4",
+    "label": "Two adjacent elves separate after three moving rounds"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 1,
+    "input": ".....\n..##.\n..#..\n.....\n..##.\n.....",
+    "expected": "25",
+    "label": "Small published group finishes moving after three rounds"
+  },
+  {
+    "year": 2022,
+    "day": 23,
+    "part": 2,
+    "input": ".....\n..##.\n..#..\n.....\n..##.\n.....",
+    "expected": "4",
+    "label": "Small published group finishes moving after three rounds"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 1,
+    "input": "#.######\n#>>.<^<#\n#.<..<<#\n#>v.><>#\n#<^v^^>#\n######.#",
+    "expected": "18",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 2,
+    "input": "#.######\n#>>.<^<#\n#.<..<<#\n#>v.><>#\n#<^v^^>#\n######.#",
+    "expected": "54",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 1,
+    "input": "#.###\n#...#\n#...#\n###.#",
+    "expected": "5",
+    "label": "Empty valley: Manhattan shortest"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 2,
+    "input": "#.###\n#...#\n#...#\n###.#",
+    "expected": "15",
+    "label": "Empty valley: Manhattan shortest"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 1,
+    "input": "#.###\n#.<.#\n#..^#\n###.#",
+    "expected": "6",
+    "label": "Independent explicit weather simulation"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 2,
+    "input": "#.###\n#.<.#\n#..^#\n###.#",
+    "expected": "18",
+    "label": "Independent explicit weather simulation"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 1,
+    "input": "###.#\n#..<#\n#^..#\n#.###",
+    "expected": "6",
+    "label": "Upper and lower exits reversed"
+  },
+  {
+    "year": 2022,
+    "day": 24,
+    "part": 2,
+    "input": "###.#\n#..<#\n#^..#\n#.###",
+    "expected": "18",
+    "label": "Upper and lower exits reversed"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "1=-0-2\n12111\n2=0=\n21\n2=01\n111\n20012\n112\n1=-1=\n1-12\n12\n1=\n122",
+    "expected": "2=-1=0",
+    "label": "Official example"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "=\n=",
+    "expected": "-1",
+    "label": "Negative carry: -2 plus -2 gives -4"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "2\n=\n00",
+    "expected": "0",
+    "label": "Cancellation and canonical zero"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "2\n2",
+    "expected": "1-",
+    "label": "Positive carry: two plus two equals four"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222\n1",
+    "expected": "1========================================================================================================================",
+    "label": "Carry through 120 digits, no fixed-size decimal integer"
+  },
+  {
+    "year": 2022,
+    "day": 25,
+    "part": 1,
+    "input": "====================================================================================================\n-",
+    "expected": "-2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+    "label": "Negative carry through 100 digits"
+  }
+]

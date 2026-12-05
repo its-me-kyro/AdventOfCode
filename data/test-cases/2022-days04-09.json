@@ -1,0 +1,418 @@
+[
+  {
+    "year": 2022,
+    "day": 4,
+    "part": 1,
+    "input": "2-4,6-8\n2-3,4-5\n5-7,7-9\n2-8,3-7\n6-6,4-6\n2-6,4-8",
+    "expected": "2",
+    "label": "Official six-pair example"
+  },
+  {
+    "year": 2022,
+    "day": 4,
+    "part": 2,
+    "input": "2-4,6-8\n2-3,4-5\n5-7,7-9\n2-8,3-7\n6-6,4-6\n2-6,4-8",
+    "expected": "4",
+    "label": "Official six-pair example"
+  },
+  {
+    "year": 2022,
+    "day": 4,
+    "part": 1,
+    "input": "0-2,2-4\n1-1,1-1\n11-15,12-14\n3-3,4-4",
+    "expected": "2",
+    "label": "Equal, nested, touching, and disjoint endpoints"
+  },
+  {
+    "year": 2022,
+    "day": 4,
+    "part": 2,
+    "input": "0-2,2-4\n1-1,1-1\n11-15,12-14\n3-3,4-4",
+    "expected": "3",
+    "label": "Equal, nested, touching, and disjoint endpoints"
+  },
+  {
+    "year": 2022,
+    "day": 5,
+    "part": 1,
+    "input": "    [D]\n[N] [C]\n[Z] [M] [P]\n 1   2   3\n\nmove 1 from 2 to 1\nmove 3 from 1 to 3\nmove 2 from 2 to 1\nmove 1 from 1 to 2",
+    "expected": "CMZ",
+    "label": "Official three-stack example"
+  },
+  {
+    "year": 2022,
+    "day": 5,
+    "part": 2,
+    "input": "    [D]\n[N] [C]\n[Z] [M] [P]\n 1   2   3\n\nmove 1 from 2 to 1\nmove 3 from 1 to 3\nmove 2 from 2 to 1\nmove 1 from 1 to 2",
+    "expected": "MCD",
+    "label": "Official three-stack example"
+  },
+  {
+    "year": 2022,
+    "day": 5,
+    "part": 1,
+    "input": "[B]        \n[A] [C] [D]\n 1   10  14\n\nmove 2 from 1 to 10\nmove 1 from 10 to 14\nmove 1 from 14 to 14\nmove 0 from 14 to 10",
+    "expected": "BA",
+    "label": "Custom labels 1, 10, 14; empty stack plus self and no-op moves"
+  },
+  {
+    "year": 2022,
+    "day": 5,
+    "part": 2,
+    "input": "[B]        \n[A] [C] [D]\n 1   10  14\n\nmove 2 from 1 to 10\nmove 1 from 10 to 14\nmove 1 from 14 to 14\nmove 0 from 14 to 10",
+    "expected": "AB",
+    "label": "Custom labels 1, 10, 14; empty stack plus self and no-op moves"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
+    "expected": "7",
+    "label": "Official marker example 1"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
+    "expected": "19",
+    "label": "Official marker example 1"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "bvwbjplbgvbhsrlpgdmjqwftvncz",
+    "expected": "5",
+    "label": "Official marker example 2"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "bvwbjplbgvbhsrlpgdmjqwftvncz",
+    "expected": "23",
+    "label": "Official marker example 2"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "nppdvjthqldpwncqszvftbrmjlhg",
+    "expected": "6",
+    "label": "Official marker example 3"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "nppdvjthqldpwncqszvftbrmjlhg",
+    "expected": "23",
+    "label": "Official marker example 3"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "nznrnfrfntjfmvfwmzdfjlvtqnbhcprsg",
+    "expected": "10",
+    "label": "Official marker example 4"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "nznrnfrfntjfmvfwmzdfjlvtqnbhcprsg",
+    "expected": "29",
+    "label": "Official marker example 4"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "zcfzfwzzqfrljwzlrfnpqdbhtmscgvjw",
+    "expected": "11",
+    "label": "Official marker example 5"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "zcfzfwzzqfrljwzlrfnpqdbhtmscgvjw",
+    "expected": "26",
+    "label": "Official marker example 5"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "aaaaaaaaaaaaaaaa",
+    "expected": "-1",
+    "label": "Independent window check 6"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "aaaaaaaaaaaaaaaa",
+    "expected": "-1",
+    "label": "Independent window check 6"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "abcdefghijklmn",
+    "expected": "4",
+    "label": "Independent window check 7"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "abcdefghijklmn",
+    "expected": "14",
+    "label": "Independent window check 7"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 1,
+    "input": "abcaabcdefghijklmn",
+    "expected": "8",
+    "label": "Independent window check 8"
+  },
+  {
+    "year": 2022,
+    "day": 6,
+    "part": 2,
+    "input": "abcaabcdefghijklmn",
+    "expected": "18",
+    "label": "Independent window check 8"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 1,
+    "input": "$ cd /\n$ ls\ndir a\n14848514 b.txt\n8504156 c.dat\ndir d\n$ cd a\n$ ls\ndir e\n29116 f\n2557 g\n62596 h.lst\n$ cd e\n$ ls\n584 i\n$ cd ..\n$ cd ..\n$ cd d\n$ ls\n4060174 j\n8033020 d.log\n5626152 d.ext\n7214296 k",
+    "expected": "95437",
+    "label": "Official directory tree"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 2,
+    "input": "$ cd /\n$ ls\ndir a\n14848514 b.txt\n8504156 c.dat\ndir d\n$ cd a\n$ ls\ndir e\n29116 f\n2557 g\n62596 h.lst\n$ cd e\n$ ls\n584 i\n$ cd ..\n$ cd ..\n$ cd d\n$ ls\n4060174 j\n8033020 d.log\n5626152 d.ext\n7214296 k",
+    "expected": "24933642",
+    "label": "Official directory tree"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 1,
+    "input": "$ cd ..\n$ ls\ndir a\ndir b\ndir c\n39999990 big file\n$ ls\ndir a\n39999990 big file\n$ cd a\n$ ls\n8 same\n$ ls\n8 same\n$ cd /\n$ cd b\n$ ls\n10 same\n$ cd /\n$ cd c",
+    "expected": "18",
+    "label": "Repeat listings, disjoint equal names, empty dir and exact deletion target"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 2,
+    "input": "$ cd ..\n$ ls\ndir a\ndir b\ndir c\n39999990 big file\n$ ls\ndir a\n39999990 big file\n$ cd a\n$ ls\n8 same\n$ ls\n8 same\n$ cd /\n$ cd b\n$ ls\n10 same\n$ cd /\n$ cd c",
+    "expected": "8",
+    "label": "Repeat listings, disjoint equal names, empty dir and exact deletion target"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 1,
+    "input": "$ cd /\n$ ls\ndir a\n2 root\n$ cd a\n$ ls\n7 child",
+    "expected": "16",
+    "label": "Enough free space, no deletion required"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 2,
+    "input": "$ cd /\n$ ls\ndir a\n2 root\n$ cd a\n$ ls\n7 child",
+    "expected": "0",
+    "label": "Enough free space, no deletion required"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 1,
+    "input": "$ cd /\n$ ls\n40000000 f\ndir a\ndir b\n$ cd a\n100000 tiny\n$ cd /\n$ cd b\n100001 large",
+    "expected": "100000",
+    "label": "Part-one size limit inclusive; only root satisfies deletion"
+  },
+  {
+    "year": 2022,
+    "day": 7,
+    "part": 2,
+    "input": "$ cd /\n$ ls\n40000000 f\ndir a\ndir b\n$ cd a\n100000 tiny\n$ cd /\n$ cd b\n100001 large",
+    "expected": "40200001",
+    "label": "Part-one size limit inclusive; only root satisfies deletion"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "30373\n25512\n65332\n33549\n35390",
+    "expected": "21",
+    "label": "Official square tree grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "30373\n25512\n65332\n33549\n35390",
+    "expected": "8",
+    "label": "Official square tree grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "1\n4\n1\n1\n3\n4",
+    "expected": "6",
+    "label": "Independent ray-casting oracle on 1 by 6 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "1\n4\n1\n1\n3\n4",
+    "expected": "0",
+    "label": "Independent ray-casting oracle on 1 by 6 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "4310",
+    "expected": "4",
+    "label": "Independent ray-casting oracle on 4 by 1 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "4310",
+    "expected": "0",
+    "label": "Independent ray-casting oracle on 4 by 1 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "41232\n24341\n40444\n33044",
+    "expected": "18",
+    "label": "Independent ray-casting oracle on 5 by 4 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "41232\n24341\n40444\n33044",
+    "expected": "4",
+    "label": "Independent ray-casting oracle on 5 by 4 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "22431323\n22010221\n42221003",
+    "expected": "20",
+    "label": "Independent ray-casting oracle on 8 by 3 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "22431323\n22010221\n42221003",
+    "expected": "4",
+    "label": "Independent ray-casting oracle on 8 by 3 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 1,
+    "input": "004310\n220201\n422212\n033042\n220221\n442144\n311343",
+    "expected": "30",
+    "label": "Independent ray-casting oracle on 6 by 7 grid"
+  },
+  {
+    "year": 2022,
+    "day": 8,
+    "part": 2,
+    "input": "004310\n220201\n422212\n033042\n220221\n442144\n311343",
+    "expected": "24",
+    "label": "Independent ray-casting oracle on 6 by 7 grid"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 1,
+    "input": "R 4\nU 4\nL 3\nD 1\nR 4\nD 1\nL 5\nR 2",
+    "expected": "13",
+    "label": "Official short path"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 2,
+    "input": "R 4\nU 4\nL 3\nD 1\nR 4\nD 1\nL 5\nR 2",
+    "expected": "1",
+    "label": "Official short path"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 1,
+    "input": "R 5\nU 8\nL 8\nD 3\nR 17\nD 10\nL 25\nU 20",
+    "expected": "88",
+    "label": "Official longer path; Part 1 separately simulated"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 2,
+    "input": "R 5\nU 8\nL 8\nD 3\nR 17\nD 10\nL 25\nU 20",
+    "expected": "36",
+    "label": "Official longer path; Part 1 separately simulated"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 1,
+    "input": "R 0\nD 0",
+    "expected": "1",
+    "label": "Zero moves still count the starting tile"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 2,
+    "input": "R 0\nD 0",
+    "expected": "1",
+    "label": "Zero moves still count the starting tile"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 1,
+    "input": "R 20\nL 20",
+    "expected": "20",
+    "label": "Independent out-and-back straight-line positions"
+  },
+  {
+    "year": 2022,
+    "day": 9,
+    "part": 2,
+    "input": "R 20\nL 20",
+    "expected": "12",
+    "label": "Independent out-and-back straight-line positions"
+  }
+]

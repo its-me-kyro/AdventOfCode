@@ -1,0 +1,218 @@
+[
+  {
+    "year": 2015,
+    "day": 4,
+    "part": 1,
+    "input": "abcdef\n",
+    "expected": "609043",
+    "label": "challenge example: five zeroes"
+  },
+  {
+    "year": 2015,
+    "day": 4,
+    "part": 2,
+    "input": "abcdef\n",
+    "expected": "6742839",
+    "label": "challenge key cross-checked at six zeroes"
+  },
+  {
+    "year": 2015,
+    "day": 4,
+    "part": 1,
+    "input": "pqrstuv\n",
+    "expected": "1048970",
+    "label": "challenge example: five zeroes"
+  },
+  {
+    "year": 2015,
+    "day": 4,
+    "part": 2,
+    "input": "pqrstuv\n",
+    "expected": "5714438",
+    "label": "challenge key cross-checked at six zeroes"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 1,
+    "input": "11\n",
+    "expected": "2",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 2,
+    "input": "11\n",
+    "expected": "1",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 1,
+    "input": "70\n",
+    "expected": "4",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 2,
+    "input": "70\n",
+    "expected": "4",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 1,
+    "input": "71\n",
+    "expected": "6",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 2,
+    "input": "71\n",
+    "expected": "4",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 1,
+    "input": "1848\n",
+    "expected": "72",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 20,
+    "part": 2,
+    "input": "1848\n",
+    "expected": "72",
+    "label": "independent divisor enumeration"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 1,
+    "input": "Hit Points: 87\nDamage: 10\nArmor: 6\n",
+    "expected": "203",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 2,
+    "input": "Hit Points: 87\nDamage: 10\nArmor: 6\n",
+    "expected": "290",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 1,
+    "input": "Hit Points: 103\nDamage: 13\nArmor: 3\n",
+    "expected": "239",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 2,
+    "input": "Hit Points: 103\nDamage: 13\nArmor: 3\n",
+    "expected": "292",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 1,
+    "input": "Hit Points: 80\nDamage: 12\nArmor: 4\n",
+    "expected": "202",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 21,
+    "part": 2,
+    "input": "Hit Points: 80\nDamage: 12\nArmor: 4\n",
+    "expected": "290",
+    "label": "independent direct turn-by-turn fight over all legal loadouts"
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 1,
+    "input": "Hit Points: 13\nDamage: 8\n",
+    "expected": "226",
+    "label": "challenge example: minimum spell sequence",
+    "args": [
+      "10",
+      "250"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 1,
+    "input": "Hit Points: 14\nDamage: 8\n",
+    "expected": "641",
+    "label": "challenge example: minimum spell sequence",
+    "args": [
+      "10",
+      "250"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 1,
+    "input": "Hit Points: 8\nDamage: 2\n",
+    "expected": "106",
+    "label": "two missiles before a second boss attack",
+    "args": [
+      "4",
+      "500"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 2,
+    "input": "Hit Points: 8\nDamage: 2\n",
+    "expected": "199",
+    "label": "hard mode needs Drain, Drain, Magic Missile in this small state",
+    "args": [
+      "4",
+      "500"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 2,
+    "input": "Hit Points: 4\nDamage: 12\n",
+    "expected": "53",
+    "label": "one missile, after surviving starting penalty",
+    "args": [
+      "2",
+      "53"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 22,
+    "part": 2,
+    "input": "Hit Points: 4\nDamage: 12\n",
+    "expected": "-1",
+    "label": "starting penalty ends combat before casting",
+    "args": [
+      "1",
+      "53"
+    ]
+  }
+]

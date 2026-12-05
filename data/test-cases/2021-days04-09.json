@@ -1,0 +1,602 @@
+[
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 1,
+    "input": "7,4,9,5,11,17,23,2,0,14,21,24,10,16,13,6,15,25,12,22,18,20,8,19,3,26,1\n\n22 13 17 11 0\n8 2 23 4 24\n21 9 14 16 7\n6 10 3 18 5\n1 12 20 15 19\n\n3 15 0 2 22\n9 18 13 17 5\n19 8 7 25 23\n20 11 10 24 4\n14 21 16 12 6\n\n14 21 17 24 4\n10 16 15 9 19\n18 8 23 26 20\n22 11 13 6 5\n2 0 12 3 7",
+    "expected": "4512",
+    "label": "AoC example: three bingo boards"
+  },
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 2,
+    "input": "7,4,9,5,11,17,23,2,0,14,21,24,10,16,13,6,15,25,12,22,18,20,8,19,3,26,1\n\n22 13 17 11 0\n8 2 23 4 24\n21 9 14 16 7\n6 10 3 18 5\n1 12 20 15 19\n\n3 15 0 2 22\n9 18 13 17 5\n19 8 7 25 23\n20 11 10 24 4\n14 21 16 12 6\n\n14 21 17 24 4\n10 16 15 9 19\n18 8 23 26 20\n22 11 13 6 5\n2 0 12 3 7",
+    "expected": "1924",
+    "label": "AoC example: three bingo boards"
+  },
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 1,
+    "input": "1,2,3,4,5\n\n1 2 3 4 5\n6 7 8 9 10\n11 12 13 14 15\n16 17 18 19 20\n21 22 23 24 25\n\n1 2 3 4 5\n101 102 103 104 105\n106 107 108 109 110\n111 112 113 114 115\n116 117 118 119 120",
+    "expected": "1550",
+    "label": "Independent simultaneous win; board order breaks tie"
+  },
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 2,
+    "input": "1,2,3,4,5\n\n1 2 3 4 5\n6 7 8 9 10\n11 12 13 14 15\n16 17 18 19 20\n21 22 23 24 25\n\n1 2 3 4 5\n101 102 103 104 105\n106 107 108 109 110\n111 112 113 114 115\n116 117 118 119 120",
+    "expected": "11050",
+    "label": "Independent simultaneous win; board order breaks tie"
+  },
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 1,
+    "input": "1,2,3,4,5,9,10,11,12,13\n\n1 102 103 104 105\n106 2 108 109 110\n111 112 3 114 115\n116 117 118 4 120\n9 10 11 12 13\n\n301 302 1 304 305\n306 307 2 309 310\n311 312 3 314 315\n316 317 4 319 320\n321 322 5 324 325",
+    "expected": "31300",
+    "label": "Independent column win and no diagonal wins"
+  },
+  {
+    "year": 2021,
+    "day": 4,
+    "part": 2,
+    "input": "1,2,3,4,5,9,10,11,12,13\n\n1 102 103 104 105\n106 2 108 109 110\n111 112 3 114 115\n116 117 118 4 120\n9 10 11 12 13\n\n301 302 1 304 305\n306 307 2 309 310\n311 312 3 314 315\n316 317 4 319 320\n321 322 5 324 325",
+    "expected": "23010",
+    "label": "Independent column win and no diagonal wins"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "0,9 -> 5,9\n8,0 -> 0,8\n9,4 -> 3,4\n2,2 -> 2,1\n7,0 -> 7,4\n6,4 -> 2,0\n0,9 -> 2,9\n3,4 -> 1,4\n0,0 -> 8,8\n5,5 -> 8,2",
+    "expected": "5",
+    "label": "AoC example: ten segments"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "0,9 -> 5,9\n8,0 -> 0,8\n9,4 -> 3,4\n2,2 -> 2,1\n7,0 -> 7,4\n6,4 -> 2,0\n0,9 -> 2,9\n3,4 -> 1,4\n0,0 -> 8,8\n5,5 -> 8,2",
+    "expected": "12",
+    "label": "AoC example: ten segments"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "1,-2 -> -2,-2\n-2,-2 -> 1,1\n1,-2 -> 1,1\n0,0 -> 0,0\n-2,-2 -> -2,-2",
+    "expected": "2",
+    "label": "Independent reversed endpoints, negative coordinates and point segments"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "1,-2 -> -2,-2\n-2,-2 -> 1,1\n1,-2 -> 1,1\n0,0 -> 0,0\n-2,-2 -> -2,-2",
+    "expected": "4",
+    "label": "Independent reversed endpoints, negative coordinates and point segments"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "1,-1 -> -1,1\n-1,-1 -> 1,1\n0,-1 -> 0,1\n0,1 -> 0,-1",
+    "expected": "3",
+    "label": "Independent endpoint membership via bounding boxes and cross products"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "1,-1 -> -1,1\n-1,-1 -> 1,1\n0,-1 -> 0,1\n0,1 -> 0,-1",
+    "expected": "3",
+    "label": "Independent endpoint membership via bounding boxes and cross products"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "-1,0 -> 0,1\n-2,-4 -> -2,-4\n-4,-4 -> -4,-4\n-1,1 -> -1,0\n1,-1 -> -2,-4\n-2,0 -> -2,0\n-2,-1 -> 0,1\n2,-4 -> -1,-1\n0,3 -> 0,2\n-2,0 -> -2,-2",
+    "expected": "1",
+    "label": "Seeded custom segments, brute lattice oracle 1"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "-1,0 -> 0,1\n-2,-4 -> -2,-4\n-4,-4 -> -4,-4\n-1,1 -> -1,0\n1,-1 -> -2,-4\n-2,0 -> -2,0\n-2,-1 -> 0,1\n2,-4 -> -1,-1\n0,3 -> 0,2\n-2,0 -> -2,-2",
+    "expected": "6",
+    "label": "Seeded custom segments, brute lattice oracle 1"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "-3,3 -> -2,2\n-3,-4 -> -1,-2\n-3,-1 -> -3,-4\n0,1 -> -3,-2\n-1,0 -> -1,0\n-1,0 -> 2,0\n4,2 -> 4,0\n-1,4 -> -1,6\n0,3 -> 3,0\n-3,1 -> -3,2",
+    "expected": "1",
+    "label": "Seeded custom segments, brute lattice oracle 2"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "-3,3 -> -2,2\n-3,-4 -> -1,-2\n-3,-1 -> -3,-4\n0,1 -> -3,-2\n-1,0 -> -1,0\n-1,0 -> 2,0\n4,2 -> 4,0\n-1,4 -> -1,6\n0,3 -> 3,0\n-3,1 -> -3,2",
+    "expected": "3",
+    "label": "Seeded custom segments, brute lattice oracle 2"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 1,
+    "input": "-1,-3 -> -4,-6\n-4,-3 -> -4,-5\n-2,0 -> 1,3\n-3,4 -> 0,7\n3,-2 -> 3,-1\n4,4 -> 2,2\n-4,2 -> -3,2\n1,3 -> 1,3\n1,-1 -> 4,2\n-3,-2 -> -3,-3",
+    "expected": "0",
+    "label": "Seeded custom segments, brute lattice oracle 3"
+  },
+  {
+    "year": 2021,
+    "day": 5,
+    "part": 2,
+    "input": "-1,-3 -> -4,-6\n-4,-3 -> -4,-5\n-2,0 -> 1,3\n-3,4 -> 0,7\n3,-2 -> 3,-1\n4,4 -> 2,2\n-4,2 -> -3,2\n1,3 -> 1,3\n1,-1 -> 4,2\n-3,-2 -> -3,-3",
+    "expected": "1",
+    "label": "Seeded custom segments, brute lattice oracle 3"
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 1,
+    "input": "3,4,3,1,2",
+    "expected": "5934",
+    "label": "AoC example at 80 or 256 days"
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 2,
+    "input": "3,4,3,1,2",
+    "expected": "26984457539",
+    "label": "AoC example at 80 or 256 days"
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 1,
+    "input": "3,4,3,1,2",
+    "expected": "26",
+    "label": "AoC example at 18 days",
+    "args": [
+      "--days",
+      "18"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 2,
+    "input": "3,4,3,1,2",
+    "expected": "26",
+    "label": "AoC example at 18 days",
+    "args": [
+      "--days",
+      "18"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 1,
+    "input": "0,3,8",
+    "expected": "3",
+    "label": "Independent zero-day boundary",
+    "args": [
+      "--days",
+      "0"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 2,
+    "input": "0,3,8",
+    "expected": "3",
+    "label": "Independent zero-day boundary",
+    "args": [
+      "--days",
+      "0"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 1,
+    "input": "0,0,8",
+    "expected": "5",
+    "label": "Independent simultaneous births",
+    "args": [
+      "--days",
+      "1"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 2,
+    "input": "0,0,8",
+    "expected": "5",
+    "label": "Independent simultaneous births",
+    "args": [
+      "--days",
+      "1"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 1,
+    "input": "0,1,2",
+    "expected": "405938871462066842",
+    "label": "Independent family-tree oracle beyond JavaScript safe integer",
+    "args": [
+      "--days",
+      "450"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 6,
+    "part": 2,
+    "input": "0,1,2",
+    "expected": "405938871462066842",
+    "label": "Independent family-tree oracle beyond JavaScript safe integer",
+    "args": [
+      "--days",
+      "450"
+    ]
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "16,1,2,0,4,2,7,1,2,14",
+    "expected": "37",
+    "label": "AoC example: ten crab positions"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "16,1,2,0,4,2,7,1,2,14",
+    "expected": "168",
+    "label": "AoC example: ten crab positions"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "-14,-11,-11,-9,2,3",
+    "expected": "32",
+    "label": "Independent negative, skewed and repeated positions"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "-14,-11,-11,-9,2,3",
+    "expected": "151",
+    "label": "Independent negative, skewed and repeated positions"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "0,0,0,1",
+    "expected": "1",
+    "label": "Independent mean must use floor rather than ceil"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "0,0,0,1",
+    "expected": "1",
+    "label": "Independent mean must use floor rather than ceil"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "0,1,1,1",
+    "expected": "1",
+    "label": "Independent mean must use ceil rather than floor"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "0,1,1,1",
+    "expected": "1",
+    "label": "Independent mean must use ceil rather than floor"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "-100000000,100000000",
+    "expected": "200000000",
+    "label": "Independent symmetric exact arithmetic above 2^53 fuel"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "-100000000,100000000",
+    "expected": "10000000100000000",
+    "label": "Independent symmetric exact arithmetic above 2^53 fuel"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "7",
+    "expected": "0",
+    "label": "Independent singleton"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "7",
+    "expected": "0",
+    "label": "Independent singleton"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "4,-7,11,5",
+    "expected": "19",
+    "label": "Seeded exhaustive fuel oracle 1"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "4,-7,11,5",
+    "expected": "95",
+    "label": "Seeded exhaustive fuel oracle 1"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "-9,-8,12,13,-13",
+    "expected": "47",
+    "label": "Seeded exhaustive fuel oracle 2"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "-9,-8,12,13,-13",
+    "expected": "338",
+    "label": "Seeded exhaustive fuel oracle 2"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "-7,3,-7,-7,-9,-7",
+    "expected": "12",
+    "label": "Seeded exhaustive fuel oracle 3"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "-7,3,-7,-7,-9,-7",
+    "expected": "55",
+    "label": "Seeded exhaustive fuel oracle 3"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 1,
+    "input": "1,-14,12,-15,-7,14,-5",
+    "expected": "63",
+    "label": "Seeded exhaustive fuel oracle 4"
+  },
+  {
+    "year": 2021,
+    "day": 7,
+    "part": 2,
+    "input": "1,-14,12,-15,-7,14,-5",
+    "expected": "437",
+    "label": "Seeded exhaustive fuel oracle 4"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "acedgfb cdfbe gcdfa fbcad dab cefabd cdfgeb eafb cagedb ab | cdfeb fcadb cdfeb cdbaf",
+    "expected": "0",
+    "label": "AoC single-entry example: its four outputs all have five segments"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "acedgfb cdfbe gcdfa fbcad dab cefabd cdfgeb eafb cagedb ab | cdfeb fcadb cdfeb cdbaf",
+    "expected": "5353",
+    "label": "AoC single-entry example: its four outputs all have five segments"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "gcba gfedcba gfedca ecb cb fedba gedca gedcba edcba gfedcb | gfedcb cb fedba gfedcba",
+    "expected": "2",
+    "label": "Independent seeded bijective wiring 1"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "gcba gfedcba gfedca ecb cb fedba gedca gedcba edcba gfedcb | gfedcb cb fedba gfedcba",
+    "expected": "128",
+    "label": "Independent seeded bijective wiring 1"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "ga fedcba gfdcb gedcba geca gfedcba edcba gdcba gda gfedba | gedcba fedcba geca gda",
+    "expected": "2",
+    "label": "Independent seeded bijective wiring 2"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "ga fedcba gfdcb gedcba geca gfedcba edcba gdcba gda gfedba | gedcba fedcba geca gda",
+    "expected": "9647",
+    "label": "Independent seeded bijective wiring 2"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "fedca fcb fedcb gfedcba gedcb gfecba gfedcb fb gfdb gedcba | fedcb gedcb fedca gfecba",
+    "expected": "0",
+    "label": "Independent seeded bijective wiring 3"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "fedca fcb fedcb gfedcba gedcb gfecba gfedcb fb gfdb gedcba | fedcb gedcb fedca gfecba",
+    "expected": "3520",
+    "label": "Independent seeded bijective wiring 3"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "gfedca dca dc gfecba fedcba gfdba gedc gfedcba gfeca gfdca | gfedcba gfedcba gfedcba gfedcba",
+    "expected": "4",
+    "label": "Independent seeded bijective wiring 4"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "gfedca dca dc gfecba fedcba gfdba gedc gfedcba gfeca gfdca | gfedcba gfedcba gfedcba gfedcba",
+    "expected": "8888",
+    "label": "Independent seeded bijective wiring 4"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "gedcba gc gfeda edcba fedcba gca gfecba gfedcba gedca gdcb | gc gfecba gc gfecba",
+    "expected": "2",
+    "label": "Independent seeded bijective wiring 5"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "gedcba gc gfeda edcba fedcba gca gfecba gfedcba gedca gdcb | gc gfecba gc gfecba",
+    "expected": "1010",
+    "label": "Independent seeded bijective wiring 5"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 1,
+    "input": "gfecba gfedcba gfc gedcba gecba fcba gfecb gfedb fc gfedca | gfedca fc gfedcba gfedb\ngfedca da fecba fedba gdba gfedb gfedcb fda gfedcba gfedba | gfedba gfedcb fda gdba",
+    "expected": "4",
+    "label": "Independent two displays use different permutations"
+  },
+  {
+    "year": 2021,
+    "day": 8,
+    "part": 2,
+    "input": "gfecba gfedcba gfc gedcba gecba fcba gfecb gfedb fc gfedca | gfedca fc gfedcba gfedb\ngfedca da fecba fedba gdba gfedb gfedcb fda gfedcba gfedba | gfedba gfedcb fda gdba",
+    "expected": "9856",
+    "label": "Independent two displays use different permutations"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 1,
+    "input": "2199943210\n3987894921\n9856789892\n8767896789\n9899965678",
+    "expected": "15",
+    "label": "AoC example: five-row heightmap"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 2,
+    "input": "2199943210\n3987894921\n9856789892\n8767896789\n9899965678",
+    "expected": "1134",
+    "label": "AoC example: five-row heightmap"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 1,
+    "input": "012901290123901234",
+    "expected": "4",
+    "label": "Independent four one-dimensional basins, sizes 3, 3, 4 and 5"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 2,
+    "input": "012901290123901234",
+    "expected": "60",
+    "label": "Independent four one-dimensional basins, sizes 3, 3, 4 and 5"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 1,
+    "input": "090\n909\n090",
+    "expected": "5",
+    "label": "Independent diagonal cells are not orthogonally adjacent"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 2,
+    "input": "090\n909\n090",
+    "expected": "1",
+    "label": "Independent diagonal cells are not orthogonally adjacent"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 1,
+    "input": "019999\n129919\n999929\n079999",
+    "expected": "4",
+    "label": "Independent isolated basins; sizes 4, 2 and 2"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 2,
+    "input": "019999\n129919\n999929\n079999",
+    "expected": "16",
+    "label": "Independent isolated basins; sizes 4, 2 and 2"
+  },
+  {
+    "year": 2021,
+    "day": 9,
+    "part": 1,
+    "input": "9",
+    "expected": "10",
+    "label": "Independent one-cell heightmap with no neighbors"
+  }
+]

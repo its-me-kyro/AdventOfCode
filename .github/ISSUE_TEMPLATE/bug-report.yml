@@ -1,0 +1,27 @@
+name: Report an issue
+description: Report a website bug, wrong answer, missing credit, or documentation problem.
+title: '[Bug]: '
+body:
+  - type: markdown
+    attributes:
+      value: Please don't share personal puzzle inputs, session cookies, tokens, or full puzzle text.
+  - type: input
+    id: context
+    attributes:
+      label: Page, puzzle, language, or version
+      placeholder: '2026 Day 4 Part 2 / Python / v26.5.1'
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we reproduce it?
+      description: Use a small public example or an example you made yourself.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true

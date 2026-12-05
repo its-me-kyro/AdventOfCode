@@ -1,0 +1,19 @@
+constexpr int PART=1;
+#include <algorithm>
+#include <array>
+#include <fstream>
+#include <iostream>
+#include <stdexcept>
+#include <string>
+int main(){
+    std::ifstream in("input.txt"); if(!in) throw std::runtime_error("Missing input.txt");
+    std::string s;in>>s;
+    const long long n=PART==1?4:14;
+    std::array<long long,256> last;last.fill(-1);long long start=0;
+    for(long long i=0;i<static_cast<long long>(s.size());++i){
+        auto &p=last[static_cast<unsigned char>(s[i])];
+        start=std::max(start,p+1);p=i;
+        if(i-start+1==n){std::cout<<i+1<<'\n';return 0;}
+    }
+    std::cout<<"-1\n";
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 1,
+    "input": "aa bb cc dd ee\naa bb cc dd aa\naa bb cc dd aaa",
+    "expected": "2",
+    "label": "Public duplicate-word example"
+  },
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 2,
+    "input": "aa bb cc dd ee\naa bb cc dd aa\naa bb cc dd aaa",
+    "expected": "2",
+    "label": "Public duplicate-word example"
+  },
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 1,
+    "input": "abcde fghij\nabcde xyz ecdab\na ab abc abd abf abj\niiii oiii ooii oooi oooo\noiii ioii iioi iiio",
+    "expected": "5",
+    "label": "Public anagram example"
+  },
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 2,
+    "input": "abcde fghij\nabcde xyz ecdab\na ab abc abd abf abj\niiii oiii ooii oooi oooo\noiii ioii iioi iiio",
+    "expected": "3",
+    "label": "Public anagram example"
+  },
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 1,
+    "input": "star rats\nmoon  moon\n lone \n\nspace  pace ",
+    "expected": "3",
+    "label": "Custom spacing and anagram distinctions"
+  },
+  {
+    "year": 2017,
+    "day": 4,
+    "part": 2,
+    "input": "star rats\nmoon  moon\n lone \n\nspace  pace ",
+    "expected": "2",
+    "label": "Custom spacing and anagram distinctions"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 1,
+    "input": "0\n3\n0\n1\n-3",
+    "expected": "5",
+    "label": "Public jump example"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 2,
+    "input": "0\n3\n0\n1\n-3",
+    "expected": "10",
+    "label": "Public jump example"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 1,
+    "input": "-1",
+    "expected": "1",
+    "label": "Custom exit below the first instruction"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 2,
+    "input": "-1",
+    "expected": "1",
+    "label": "Custom exit below the first instruction"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 1,
+    "input": "0\n-1",
+    "expected": "4",
+    "label": "Custom zero jump followed by revisiting earlier cells"
+  },
+  {
+    "year": 2017,
+    "day": 5,
+    "part": 2,
+    "input": "0\n-1",
+    "expected": "4",
+    "label": "Custom zero jump followed by revisiting earlier cells"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 1,
+    "input": "0\t2\t7\t0",
+    "expected": "5",
+    "label": "Public redistribution example"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 2,
+    "input": "0\t2\t7\t0",
+    "expected": "4",
+    "label": "Public redistribution example"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 1,
+    "input": "1 1 0",
+    "expected": "5",
+    "label": "Custom lowest-index maximum tie"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 2,
+    "input": "1 1 0",
+    "expected": "5",
+    "label": "Custom lowest-index maximum tie"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 1,
+    "input": "17",
+    "expected": "1",
+    "label": "Custom single bank cycle"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 2,
+    "input": "17",
+    "expected": "1",
+    "label": "Custom single bank cycle"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 1,
+    "input": "0 0",
+    "expected": "1",
+    "label": "Custom all zero cycle"
+  },
+  {
+    "year": 2017,
+    "day": 6,
+    "part": 2,
+    "input": "0 0",
+    "expected": "1",
+    "label": "Custom all zero cycle"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 1,
+    "input": "pbga (66)\nxhth (57)\nebii (61)\nhavc (66)\nktlj (57)\nfwft (72) -> ktlj, cntj, xhth\nqoyq (66)\npadx (45) -> pbga, havc, qoyq\ntknk (41) -> ugml, padx, fwft\njptl (61)\nugml (68) -> gyxo, ebii, jptl\ngyxo (61)\ncntj (57)",
+    "expected": "tknk",
+    "label": "Public tower example"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 2,
+    "input": "pbga (66)\nxhth (57)\nebii (61)\nhavc (66)\nktlj (57)\nfwft (72) -> ktlj, cntj, xhth\nqoyq (66)\npadx (45) -> pbga, havc, qoyq\ntknk (41) -> ugml, padx, fwft\njptl (61)\nugml (68) -> gyxo, ebii, jptl\ngyxo (61)\ncntj (57)",
+    "expected": "60",
+    "label": "Public tower example"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 1,
+    "input": "root (1) -> a, b\na (2) -> c, d\nb (12)\nc (3)\nd (5)",
+    "expected": "root",
+    "label": "Two-child imbalance resolved by an ancestor constraint"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 2,
+    "input": "root (1) -> a, b\na (2) -> c, d\nb (12)\nc (3)\nd (5)",
+    "expected": "5",
+    "label": "Two-child imbalance resolved by an ancestor constraint"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 1,
+    "input": "root (1) -> a, b, c\na (7)\nb (7)\nc (4)",
+    "expected": "root",
+    "label": "Custom correction requires an increase"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 2,
+    "input": "root (1) -> a, b, c\na (7)\nb (7)\nc (4)",
+    "expected": "7",
+    "label": "Custom correction requires an increase"
+  },
+  {
+    "year": 2017,
+    "day": 7,
+    "part": 1,
+    "input": "solo (42)",
+    "expected": "solo",
+    "label": "Custom single-node tower"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 1,
+    "input": "b inc 5 if a > 1\na inc 1 if b < 5\nc dec -10 if a >= 1\nc inc -20 if c == 10",
+    "expected": "1",
+    "label": "Public register example"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 2,
+    "input": "b inc 5 if a > 1\na inc 1 if b < 5\nc dec -10 if a >= 1\nc inc -20 if c == 10",
+    "expected": "10",
+    "label": "Public register example"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 1,
+    "input": "a dec 1 if a == 0\na inc -3 if a != 0",
+    "expected": "-4",
+    "label": "All named registers end negative, starting maximum is zero"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 2,
+    "input": "a dec 1 if a == 0\na inc -3 if a != 0",
+    "expected": "0",
+    "label": "All named registers end negative, starting maximum is zero"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 1,
+    "input": "a inc 6 if a >= 0\nb dec -3 if a <= 6\na dec 2 if b != 4",
+    "expected": "4",
+    "label": "Custom inclusive predicates and signed updates"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 2,
+    "input": "a inc 6 if a >= 0\nb dec -3 if a <= 6\na dec 2 if b != 4",
+    "expected": "6",
+    "label": "Custom inclusive predicates and signed updates"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 1,
+    "input": "n inc 9 if m == -1",
+    "expected": "0",
+    "label": "Custom registers stay zero when a guard fails"
+  },
+  {
+    "year": 2017,
+    "day": 8,
+    "part": 2,
+    "input": "n inc 9 if m == -1",
+    "expected": "0",
+    "label": "Custom registers stay zero when a guard fails"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 1,
+    "input": "{{<ab>},{<ab>},{<ab>},{<ab>}}",
+    "expected": "9",
+    "label": "Public nested groups with garbage"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 2,
+    "input": "{{<ab>},{<ab>},{<ab>},{<ab>}}",
+    "expected": "8",
+    "label": "Public nested groups with garbage"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 1,
+    "input": "{{<a!>},{<a!>},{<a!>},{<ab>}}",
+    "expected": "3",
+    "label": "Public cancelled closing markers"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 2,
+    "input": "{{<a!>},{<a!>},{<a!>},{<ab>}}",
+    "expected": "17",
+    "label": "Public cancelled closing markers"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 1,
+    "input": "{{<!!>},{<!!>},{<!!>},{<!!>}}",
+    "expected": "9",
+    "label": "Public cancelled exclamation marks"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 2,
+    "input": "{{<!!>},{<!!>},{<!!>},{<!!>}}",
+    "expected": "0",
+    "label": "Public cancelled exclamation marks"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 1,
+    "input": "{<a !> b>,{{<>}},<x!!y>}",
+    "expected": "6",
+    "label": "Custom spaces, markers and depth"
+  },
+  {
+    "year": 2017,
+    "day": 9,
+    "part": 2,
+    "input": "{<a !> b>,{{<>}},<x!!y>}",
+    "expected": "6",
+    "label": "Custom spaces, markers and depth"
+  }
+]

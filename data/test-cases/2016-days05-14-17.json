@@ -1,0 +1,290 @@
+[
+  {
+    "year": 2016,
+    "day": 5,
+    "part": 1,
+    "input": "abc",
+    "expected": "18f47a30",
+    "label": "Official example with default five-zero prefix and eight characters"
+  },
+  {
+    "year": 2016,
+    "day": 5,
+    "part": 2,
+    "input": "abc",
+    "expected": "05ace8e3",
+    "label": "Public second-part example with default prefix and all positions"
+  },
+  {
+    "year": 2016,
+    "day": 14,
+    "part": 1,
+    "input": "abc",
+    "expected": "22728",
+    "label": "Official 64-key example with default lookahead and digest rounds"
+  },
+  {
+    "year": 2016,
+    "day": 14,
+    "part": 1,
+    "input": "independent-sample",
+    "expected": "38843",
+    "label": "Independent direct lookahead and custom search parameters",
+    "args": [
+      "--rounds",
+      "1",
+      "--lookahead",
+      "100",
+      "--keys",
+      "3"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 14,
+    "part": 2,
+    "input": "abc",
+    "expected": "22551",
+    "label": "Public stretched 64-key example using all default settings"
+  },
+  {
+    "year": 2016,
+    "day": 14,
+    "part": 2,
+    "input": "independent-sample",
+    "expected": "25321",
+    "label": "Independent direct lookahead and custom search parameters",
+    "args": [
+      "--rounds",
+      "5",
+      "--lookahead",
+      "100",
+      "--keys",
+      "3"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 1,
+    "input": "Disc #1 has 5 positions; at time=0, it is at position 4.\nDisc #2 has 2 positions; at time=0, it is at position 1.",
+    "expected": "5",
+    "label": "Official two-disc example input"
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 1,
+    "input": "Disc #1 has 6 positions; at time=0, it is at position 3.\nDisc #2 has 8 positions; at time=0, it is at position 0.",
+    "expected": "14",
+    "label": "Independent compatible non-coprime discs"
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 1,
+    "input": "Disc #1 has 3 positions; at time=2, it is at position 1.\nDisc #2 has 5 positions; at time=2, it is at position 2.",
+    "expected": "3",
+    "label": "Independent nonzero observation times"
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 2,
+    "input": "Disc #1 has 5 positions; at time=0, it is at position 4.\nDisc #2 has 2 positions; at time=0, it is at position 1.",
+    "expected": "85",
+    "label": "Official two-disc example input"
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 2,
+    "input": "Disc #1 has 6 positions; at time=0, it is at position 3.\nDisc #2 has 8 positions; at time=0, it is at position 0.",
+    "expected": "206",
+    "label": "Independent compatible non-coprime discs"
+  },
+  {
+    "year": 2016,
+    "day": 15,
+    "part": 2,
+    "input": "Disc #1 has 3 positions; at time=2, it is at position 1.\nDisc #2 has 5 positions; at time=2, it is at position 2.",
+    "expected": "63",
+    "label": "Independent nonzero observation times"
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 1,
+    "input": "10000",
+    "expected": "01100",
+    "label": "Official example seed/disk size",
+    "args": [
+      "--size",
+      "20"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 1,
+    "input": "101",
+    "expected": "101001001011010",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "15"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 1,
+    "input": "101011",
+    "expected": "0011001001000",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "26"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 1,
+    "input": "1",
+    "expected": "1",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "1"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 1,
+    "input": "10000",
+    "expected": "11010011110011010",
+    "label": "Independent explicit expansion at full default size"
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 2,
+    "input": "10000",
+    "expected": "01100",
+    "label": "Official example seed/disk size",
+    "args": [
+      "--size",
+      "20"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 2,
+    "input": "101",
+    "expected": "101001001011010",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "15"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 2,
+    "input": "101011",
+    "expected": "0011001001000",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "26"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 2,
+    "input": "1",
+    "expected": "1",
+    "label": "Independent explicit expansion",
+    "args": [
+      "--size",
+      "1"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 16,
+    "part": 2,
+    "input": "10000",
+    "expected": "10111110011110111",
+    "label": "Independent explicit expansion at full default size"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 1,
+    "input": "ihgpwlah",
+    "expected": "DDRRRD",
+    "label": "Official example input; shortest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 1,
+    "input": "kglvqrro",
+    "expected": "DDUDRLRRUDRD",
+    "label": "Official example input; shortest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 1,
+    "input": "ulqzkmiv",
+    "expected": "DRURDRUDDLLDLUURRDULRLDUUDDDRR",
+    "label": "Official example input; shortest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 1,
+    "input": "hijkl",
+    "expected": "no path",
+    "label": "Official example input; shortest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 2,
+    "input": "ihgpwlah",
+    "expected": "370",
+    "label": "Public example input; longest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 2,
+    "input": "kglvqrro",
+    "expected": "492",
+    "label": "Public example input; longest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 2,
+    "input": "ulqzkmiv",
+    "expected": "830",
+    "label": "Public example input; longest path"
+  },
+  {
+    "year": 2016,
+    "day": 17,
+    "part": 2,
+    "input": "hijkl",
+    "expected": "no path",
+    "label": "Public example input; longest path"
+  }
+]

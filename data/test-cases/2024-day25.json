@@ -1,0 +1,114 @@
+[
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "###\n#.#\n#.#\n#..\n...\n...\n...\n\n###\n.##\n...\n...\n...\n...\n...\n\n...\n...\n...\n.#.\n.#.\n###\n###\n\n...\n..#\n..#\n..#\n###\n###\n###",
+    "expected": "2",
+    "label": "Small lock/key set cross-checked by a literal bitmap overlay"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "##\n#.\n#.\n#.\n#.\n#.\n..\n\n##\n#.\n#.\n#.\n#.\n#.\n..\n\n..\n.#\n.#\n.#\n.#\n.#\n##\n\n..\n..\n..\n..\n..\n#.\n##",
+    "expected": "2",
+    "label": "Exactly touching pin sums and repeated physical schematics"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "##\n##\n..\n..",
+    "expected": "0",
+    "label": "No keys"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "..\n..\n##\n##",
+    "expected": "0",
+    "label": "No locks"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "##\n##\n..\n..\n\n##\n..\n..\n..\n\n##\n##\n#.\n..\n\n..\n..\n##\n##\n\n..\n.#\n##\n##",
+    "expected": "3",
+    "label": "Seeded bitmap overlay oracle case 1"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "###\n###\n###\n#.#\n...\n\n###\n.#.\n.#.\n.#.\n...\n\n###\n##.\n.#.\n.#.\n...\n\n###\n###\n#.#\n...\n...\n\n...\n...\n...\n.##\n###\n\n...\n#.#\n#.#\n###\n###\n\n...\n#..\n##.\n###\n###",
+    "expected": "1",
+    "label": "Seeded bitmap overlay oracle case 2"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "####\n####\n###.\n##..\n##..\n....\n\n####\n..#.\n..#.\n..#.\n..#.\n....\n\n####\n###.\n##..\n....\n....\n....\n\n####\n####\n..##\n..##\n...#\n....\n\n####\n##.#\n.#..\n.#..\n....\n....\n\n....\n....\n...#\n..##\n#.##\n####\n\n....\n....\n.#..\n.#..\n####\n####\n\n....\n.#..\n.#.#\n##.#\n##.#\n####\n\n....\n....\n....\n.##.\n###.\n####",
+    "expected": "4",
+    "label": "Seeded bitmap overlay oracle case 3"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "#####\n#####\n####.\n#..#.\n#....\n#....\n.....\n\n#####\n#.#.#\n#....\n.....\n.....\n.....\n.....\n\n#####\n#####\n#####\n#####\n.#.##\n...#.\n.....\n\n.....\n....#\n#...#\n#.#.#\n###.#\n#####\n#####\n\n.....\n#.#..\n#.#.#\n#.#.#\n#####\n#####\n#####\n\n.....\n....#\n....#\n....#\n....#\n#..##\n#####\n\n.....\n..#..\n..#..\n..#..\n..#.#\n#####\n#####\n\n.....\n...##\n#..##\n##.##\n##.##\n#####\n#####",
+    "expected": "0",
+    "label": "Seeded bitmap overlay oracle case 4"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "######\n##.#.#\n##...#\n......\n\n######\n####.#\n####..\n......\n\n######\n#.####\n#...#.\n......\n\n######\n#..##.\n...#..\n......\n\n......\n#.....\n##.##.\n######\n\n......\n.....#\n#...##\n######",
+    "expected": "1",
+    "label": "Seeded bitmap overlay oracle case 5"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "##\n.#\n.#\n.#\n..\n\n##\n##\n.#\n.#\n..\n\n##\n.#\n.#\n.#\n..\n\n##\n..\n..\n..\n..\n\n##\n##\n.#\n..\n..\n\n..\n#.\n#.\n#.\n##\n\n..\n..\n.#\n##\n##\n\n..\n..\n.#\n.#\n##",
+    "expected": "5",
+    "label": "Seeded bitmap overlay oracle case 6"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "###\n#.#\n#..\n#..\n...\n...\n\n###\n###\n##.\n##.\n...\n...\n\n###\n.#.\n.#.\n.#.\n...\n...\n\n...\n#..\n#..\n#..\n###\n###\n\n...\n...\n.#.\n.#.\n##.\n###\n\n...\n#.#\n#.#\n#.#\n#.#\n###\n\n...\n...\n#..\n#..\n###\n###",
+    "expected": "4",
+    "label": "Seeded bitmap overlay oracle case 7"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "####\n####\n####\n#.#.\n#.#.\n#...\n....\n\n####\n###.\n.#..\n.#..\n.#..\n.#..\n....\n\n####\n####\n####\n#.##\n#.#.\n#.#.\n....\n\n####\n#.##\n#.##\n....\n....\n....\n....\n\n....\n#...\n##..\n##..\n###.\n####\n####\n\n....\n....\n...#\n...#\n..##\n####\n####\n\n....\n....\n....\n..#.\n.##.\n.###\n####\n\n....\n.#..\n.#..\n##..\n####\n####\n####\n\n....\n###.\n###.\n###.\n####\n####\n####",
+    "expected": "2",
+    "label": "Seeded bitmap overlay oracle case 8"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "#####\n##.##\n##.##\n.....\n\n#####\n#..#.\n#..#.\n.....\n\n#####\n#.#.#\n#....\n.....\n\n#####\n#.###\n#....\n.....\n\n#####\n###..\n#....\n.....\n\n.....\n.#..#\n##.##\n#####\n\n.....\n#....\n##.#.\n#####",
+    "expected": "0",
+    "label": "Seeded bitmap overlay oracle case 9"
+  },
+  {
+    "year": 2024,
+    "day": 25,
+    "part": 1,
+    "input": "######\n.#.###\n....##\n....#.\n......\n\n######\n#.#.##\n....#.\n......\n......\n\n######\n#.#...\n#.....\n......\n......\n\n......\n.#....\n.#....\n.#.##.\n######\n\n......\n......\n#.#.##\n###.##\n######\n\n......\n.#....\n.#....\n#####.\n######",
+    "expected": "4",
+    "label": "Seeded bitmap overlay oracle case 10"
+  }
+]

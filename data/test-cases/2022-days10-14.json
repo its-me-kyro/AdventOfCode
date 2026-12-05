@@ -1,0 +1,615 @@
+[
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 1,
+    "input": "noop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop",
+    "expected": "720",
+    "label": "Stationary sprite, full default display"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "noop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop",
+    "expected": "###.....................................\n###.....................................\n###.....................................\n###.....................................\n###.....................................\n###.....................................",
+    "label": "Stationary sprite, full default display"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 1,
+    "input": "noop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\naddx 3\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\naddx -4\nnoop\nnoop\nnoop",
+    "expected": "260",
+    "label": "Register changes after the second cycle"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "noop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\naddx 3\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\naddx -4\nnoop\nnoop\nnoop",
+    "expected": "###.....................................\n...###.................",
+    "label": "Register changes after the second cycle"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 1,
+    "input": "addx 3\naddx -5\nnoop",
+    "expected": "0",
+    "label": "Short exact timing raster"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 3\naddx -5\nnoop",
+    "expected": "##.#.",
+    "label": "Short exact timing raster"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 1,
+    "input": "addx -20\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop",
+    "expected": "-13680",
+    "label": "Sprite leaves display"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx -20\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop\nnoop",
+    "expected": "##......................................\n........................................\n........................................\n........................................\n........................................\n........................................",
+    "label": "Sprite leaves display"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "B",
+    "label": "Full-size independently synthesized glyph B"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###.....................................\n#..#....................................\n###.....................................\n#..#....................................\n#..#....................................\n###.....................................",
+    "label": "Exact raster switch for B",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 8\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BA",
+    "label": "Full-size independently synthesized glyph BA"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 8\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###...##................................\n#..#.#..#...............................\n###..#..#...............................\n#..#.####...............................\n#..#.#..#...............................\n###..#..#...............................",
+    "label": "Exact raster switch for BA",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BE",
+    "label": "Full-size independently synthesized glyph BE"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###..####...............................\n#..#.#..................................\n###..###................................\n#..#.#..................................\n#..#.#..................................\n###..####...............................",
+    "label": "Exact raster switch for BE",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BH",
+    "label": "Full-size independently synthesized glyph BH"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###..#..#...............................\n#..#.#..#...............................\n###..####...............................\n#..#.#..#...............................\n#..#.#..#...............................\n###..#..#...............................",
+    "label": "Exact raster switch for BH",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 10\naddx -10\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 7\naddx -7\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BZ",
+    "label": "Full-size independently synthesized glyph BZ"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 0\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx -3\naddx 10\naddx -10\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx -6\naddx 7\naddx -7\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx 0\naddx 1\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###..####...............................\n#..#....#...............................\n###....#................................\n#..#..#.................................\n#..#.#..................................\n###..####...............................",
+    "label": "Exact raster switch for BZ",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 2\naddx -10\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BR",
+    "label": "Full-size independently synthesized glyph BR"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx 5\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx -8\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 2\naddx -10\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx -9\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###..###................................\n#..#.#..#...............................\n###..#..#...............................\n#..#.###................................\n#..#.#.#................................\n###..#..#...............................",
+    "label": "Exact raster switch for BR",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 8\naddx -8\naddx 12\naddx 2\naddx 4\naddx -18\naddx 19\naddx 3\naddx 2\naddx 4\naddx 0\naddx -28\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx -19\naddx 26\naddx 2\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx 3\naddx 1\naddx 5\naddx 0\naddx 1\naddx -19\naddx 23\naddx 5\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx 1\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx 5\naddx -24\naddx 28\naddx 0\naddx -28\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx 2\naddx -21\naddx 28\naddx 2\naddx -30\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx 3\naddx 2\naddx 4\naddx -18\naddx 19\naddx 3\naddx 2\naddx 4\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "BAEHZR",
+    "label": "Full-size independently synthesized glyph BAEHZR"
+  },
+  {
+    "year": 2022,
+    "day": 10,
+    "part": 2,
+    "input": "addx 0\naddx -3\naddx 8\naddx -8\naddx 12\naddx 2\naddx 4\naddx -18\naddx 19\naddx 3\naddx 2\naddx 4\naddx 0\naddx -28\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx -19\naddx 26\naddx 2\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx 3\naddx 1\naddx 5\naddx 0\naddx 1\naddx -19\naddx 23\naddx 5\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx 0\naddx 1\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx 5\naddx -24\naddx 28\naddx 0\naddx -28\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 1\naddx 5\naddx 2\naddx -8\naddx 9\naddx 2\naddx -11\naddx 18\naddx -18\naddx 19\naddx 2\naddx -21\naddx 28\naddx 2\naddx -30\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0\naddx 2\naddx 1\naddx 5\naddx -8\naddx 9\naddx 3\naddx 2\naddx 4\naddx -18\naddx 19\naddx 3\naddx 2\naddx 4\naddx -28\naddx 29\naddx -29\naddx 0\naddx 0\naddx 0\naddx 0\naddx 0",
+    "expected": "###...##..####.#..#.####.###............\n#..#.#..#.#....#..#....#.#..#...........\n###..#..#.###..####...#..#..#...........\n#..#.####.#....#..#..#...###............\n#..#.#..#.#....#..#.#....#.#............\n###..#..#.####.#..#.####.#..#...........",
+    "label": "Exact raster switch for BAEHZR",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 1,
+    "input": "Monkey 0:\n  Starting items: 79, 98\n  Operation: new = old * 19\n  Test: divisible by 23\n    If true: throw to monkey 2\n    If false: throw to monkey 3\n\nMonkey 1:\n  Starting items: 54, 65, 75, 74\n  Operation: new = old + 6\n  Test: divisible by 19\n    If true: throw to monkey 2\n    If false: throw to monkey 0\n\nMonkey 2:\n  Starting items: 79, 60, 97\n  Operation: new = old * old\n  Test: divisible by 13\n    If true: throw to monkey 1\n    If false: throw to monkey 3\n\nMonkey 3:\n  Starting items: 74\n  Operation: new = old + 3\n  Test: divisible by 17\n    If true: throw to monkey 0\n    If false: throw to monkey 1",
+    "expected": "10605",
+    "label": "Published full-duration example"
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 2,
+    "input": "Monkey 0:\n  Starting items: 79, 98\n  Operation: new = old * 19\n  Test: divisible by 23\n    If true: throw to monkey 2\n    If false: throw to monkey 3\n\nMonkey 1:\n  Starting items: 54, 65, 75, 74\n  Operation: new = old + 6\n  Test: divisible by 19\n    If true: throw to monkey 2\n    If false: throw to monkey 0\n\nMonkey 2:\n  Starting items: 79, 60, 97\n  Operation: new = old * old\n  Test: divisible by 13\n    If true: throw to monkey 1\n    If false: throw to monkey 3\n\nMonkey 3:\n  Starting items: 74\n  Operation: new = old + 3\n  Test: divisible by 17\n    If true: throw to monkey 0\n    If false: throw to monkey 1",
+    "expected": "2713310158",
+    "label": "Published full-duration example"
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 1,
+    "input": "Monkey 0:\n  Starting items: 3\n  Operation: new = old + 0\n  Test: divisible by 2\n    If true: throw to monkey 1\n    If false: throw to monkey 0\n\nMonkey 1:\n  Starting items: \n  Operation: new = old + 0\n  Test: divisible by 1\n    If true: throw to monkey 0\n    If false: throw to monkey 0",
+    "expected": "12",
+    "label": "Finite self-throw followed by another monkey",
+    "args": [
+      "--rounds",
+      "3"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 2,
+    "input": "Monkey 0:\n  Starting items: 3\n  Operation: new = old + 1\n  Test: divisible by 2\n    If true: throw to monkey 0\n    If false: throw to monkey 1\n\nMonkey 1:\n  Starting items: \n  Operation: new = old + 0\n  Test: divisible by 1\n    If true: throw to monkey 0\n    If false: throw to monkey 0",
+    "expected": "50",
+    "label": "Residue paths can inspect a self-thrown item in the same turn",
+    "args": [
+      "--rounds",
+      "5"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 1,
+    "input": "Monkey 9:\n  Starting items: 36028797018963971, 2\n  Operation: new = old * old\n  Test: divisible by 18446744073709551557\n    If true: throw to monkey 4\n    If false: throw to monkey 1\n\nMonkey 4:\n  Starting items: 3\n  Operation: new = old + 9999999999999999999\n  Test: divisible by 7\n    If true: throw to monkey 1\n    If false: throw to monkey 9\n\nMonkey 1:\n  Starting items: 7, 1000000000000000000001\n  Operation: new = old * 40000000000000000003\n  Test: divisible by 11\n    If true: throw to monkey 9\n    If false: throw to monkey 4",
+    "expected": "272",
+    "label": "Independent exact arithmetic, out-of-order IDs, modulus product beyond 64 bits",
+    "args": [
+      "--rounds",
+      "4"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 11,
+    "part": 2,
+    "input": "Monkey 9:\n  Starting items: 36028797018963971, 2\n  Operation: new = old * old\n  Test: divisible by 18446744073709551557\n    If true: throw to monkey 4\n    If false: throw to monkey 1\n\nMonkey 4:\n  Starting items: 3\n  Operation: new = old + 9999999999999999999\n  Test: divisible by 7\n    If true: throw to monkey 1\n    If false: throw to monkey 9\n\nMonkey 1:\n  Starting items: 7, 1000000000000000000001\n  Operation: new = old * 40000000000000000003\n  Test: divisible by 11\n    If true: throw to monkey 9\n    If false: throw to monkey 4",
+    "expected": "340",
+    "label": "Independent exact arithmetic, out-of-order IDs, modulus product beyond 64 bits",
+    "args": [
+      "--rounds",
+      "4"
+    ]
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 1,
+    "input": "Sabqponm\nabcryxxl\naccszExk\nacctuvwj\nabdefghi",
+    "expected": "31",
+    "label": "Published heightmap example"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 2,
+    "input": "Sabqponm\nabcryxxl\naccszExk\nacctuvwj\nabdefghi",
+    "expected": "29",
+    "label": "Published heightmap example"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 1,
+    "input": "SabcdefghijklmnopqrstuvwxyzE",
+    "expected": "27",
+    "label": "Independent linear ascending heightmap"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 2,
+    "input": "SabcdefghijklmnopqrstuvwxyzE",
+    "expected": "26",
+    "label": "Independent linear ascending heightmap"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 1,
+    "input": "SE",
+    "expected": "-1",
+    "label": "Unreachable high cell"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 2,
+    "input": "SE",
+    "expected": "-1",
+    "label": "Unreachable high cell"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 1,
+    "input": "SabcdefghijklmnopqrstuvwxyzE\naaaaazzzzaaaaaaaaaaabcdefghi\naaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "27",
+    "label": "Independent forward BFS from all candidate origins"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 2,
+    "input": "SabcdefghijklmnopqrstuvwxyzE\naaaaazzzzaaaaaaaaaaabcdefghi\naaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "26",
+    "label": "Independent forward BFS from all candidate origins"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 1,
+    "input": "SabcdefghijklmnopqrstuvwxyzzE\naaaaazzzzaaaaaaaaaaabcdefghij\naaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "28",
+    "label": "Independent forward BFS from all candidate origins"
+  },
+  {
+    "year": 2022,
+    "day": 12,
+    "part": 2,
+    "input": "SabcdefghijklmnopqrstuvwxyzzE\naaaaazzzzaaaaaaaaaaabcdefghij\naaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "27",
+    "label": "Independent forward BFS from all candidate origins"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 1,
+    "input": "[1,1,3,1,1]\n[1,1,5,1,1]\n\n[[1],[2,3,4]]\n[[1],4]\n\n[9]\n[[8,7,6]]\n\n[[4,4],4,4]\n[[4,4],4,4,4]\n\n[7,7,7,7]\n[7,7,7]\n\n[]\n[3]\n\n[[[]]]\n[[]]\n\n[1,[2,[3,[4,[5,6,7]]]],8,9]\n[1,[2,[3,[4,[5,6,0]]]],8,9]",
+    "expected": "13",
+    "label": "Published recursive packet example"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 2,
+    "input": "[1,1,3,1,1]\n[1,1,5,1,1]\n\n[[1],[2,3,4]]\n[[1],4]\n\n[9]\n[[8,7,6]]\n\n[[4,4],4,4]\n[[4,4],4,4,4]\n\n[7,7,7,7]\n[7,7,7]\n\n[]\n[3]\n\n[[[]]]\n[[]]\n\n[1,[2,[3,[4,[5,6,7]]]],8,9]\n[1,[2,[3,[4,[5,6,0]]]],8,9]",
+    "expected": "140",
+    "label": "Published recursive packet example"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 1,
+    "input": "[[2]]\n[2]\n\n[[6]]\n[6]",
+    "expected": "0",
+    "label": "Equivalent packets must not be mistaken for the marked dividers"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 2,
+    "input": "[[2]]\n[2]\n\n[[6]]\n[6]",
+    "expected": "18",
+    "label": "Equivalent packets must not be mistaken for the marked dividers"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 1,
+    "input": "[9007199254740992]\n[9007199254740993]\n\n[-9007199254740992]\n[-9007199254740993]",
+    "expected": "1",
+    "label": "Integer ordering beyond floating-point precision"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 2,
+    "input": "[9007199254740992]\n[9007199254740993]\n\n[-9007199254740992]\n[-9007199254740993]",
+    "expected": "12",
+    "label": "Integer ordering beyond floating-point precision"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 1,
+    "input": "[]\n[]",
+    "expected": "0",
+    "label": "Equal packets are not strictly ordered"
+  },
+  {
+    "year": 2022,
+    "day": 13,
+    "part": 2,
+    "input": "[]\n[]",
+    "expected": "12",
+    "label": "Equal packets are not strictly ordered"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "498,4 -> 498,6 -> 496,6\n503,4 -> 502,4 -> 502,9 -> 494,9",
+    "expected": "24",
+    "label": "Published cave example"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "498,4 -> 498,6 -> 496,6\n503,4 -> 502,4 -> 502,9 -> 494,9",
+    "expected": "93",
+    "label": "Published cave example"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "",
+    "expected": "0",
+    "label": "Empty abyss and two-row floor"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "",
+    "expected": "4",
+    "label": "Empty abyss and two-row floor"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "500,0",
+    "expected": "0",
+    "label": "Rock blocks source"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "500,0",
+    "expected": "0",
+    "label": "Rock blocks source"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "495,2\n495,4\n496,2\n496,4\n496,7\n497,4\n497,5\n498,4\n498,7\n499,1\n499,3\n499,4\n499,7\n500,8\n501,3\n501,4\n502,4\n502,5\n502,8\n503,5\n503,8\n504,4\n505,6\n505,8\n506,5",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 1"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "495,2\n495,4\n496,2\n496,4\n496,7\n497,4\n497,5\n498,4\n498,7\n499,1\n499,3\n499,4\n499,7\n500,8\n501,3\n501,4\n502,4\n502,5\n502,8\n503,5\n503,8\n504,4\n505,6\n505,8\n506,5",
+    "expected": "51",
+    "label": "Independent whole-grain simulation, seeded case 1"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,3\n495,6\n495,7\n496,2\n496,5\n497,1\n497,8\n498,1\n498,4\n498,7\n499,1\n499,4\n499,6\n499,7\n500,4\n502,2\n503,2\n503,3\n503,6\n504,7\n504,8\n505,7\n505,8\n506,3\n506,6",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 2"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,3\n495,6\n495,7\n496,2\n496,5\n497,1\n497,8\n498,1\n498,4\n498,7\n499,1\n499,4\n499,6\n499,7\n500,4\n502,2\n503,2\n503,3\n503,6\n504,7\n504,8\n505,7\n505,8\n506,3\n506,6",
+    "expected": "62",
+    "label": "Independent whole-grain simulation, seeded case 2"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,7\n494,8\n496,1\n496,7\n497,1\n497,3\n497,6\n497,7\n498,1\n498,4\n499,1\n499,6\n499,8\n500,4\n500,5\n501,2\n501,5\n502,1\n502,2\n502,3\n502,7\n503,7\n504,6\n505,3\n505,8\n506,1\n506,3\n506,8",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 3"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,7\n494,8\n496,1\n496,7\n497,1\n497,3\n497,6\n497,7\n498,1\n498,4\n499,1\n499,6\n499,8\n500,4\n500,5\n501,2\n501,5\n502,1\n502,2\n502,3\n502,7\n503,7\n504,6\n505,3\n505,8\n506,1\n506,3\n506,8",
+    "expected": "53",
+    "label": "Independent whole-grain simulation, seeded case 3"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "495,1\n495,7\n496,3\n496,4\n497,2\n497,4\n497,6\n498,1\n498,5\n498,8\n499,1\n499,6\n500,1\n500,2\n500,3\n500,4\n501,2\n501,3\n503,3\n503,5\n504,4\n504,7\n505,1\n505,3\n506,1\n506,2",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 4"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "495,1\n495,7\n496,3\n496,4\n497,2\n497,4\n497,6\n498,1\n498,5\n498,8\n499,1\n499,6\n500,1\n500,2\n500,3\n500,4\n501,2\n501,3\n503,3\n503,5\n504,4\n504,7\n505,1\n505,3\n506,1\n506,2",
+    "expected": "44",
+    "label": "Independent whole-grain simulation, seeded case 4"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,4\n495,1\n495,7\n496,2\n496,4\n496,5\n496,7\n497,1\n498,1\n498,3\n499,3\n499,5\n499,6\n500,6\n501,1\n501,6\n501,7\n503,5\n503,7\n504,4\n504,6\n505,3\n505,5\n506,3\n506,4\n506,6",
+    "expected": "1",
+    "label": "Independent whole-grain simulation, seeded case 5"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,4\n495,1\n495,7\n496,2\n496,4\n496,5\n496,7\n497,1\n498,1\n498,3\n499,3\n499,5\n499,6\n500,6\n501,1\n501,6\n501,7\n503,5\n503,7\n504,4\n504,6\n505,3\n505,5\n506,3\n506,4\n506,6",
+    "expected": "49",
+    "label": "Independent whole-grain simulation, seeded case 5"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,4\n494,5\n494,8\n495,2\n495,8\n496,5\n497,4\n497,7\n498,2\n498,4\n499,2\n500,2\n500,5\n501,4\n501,8\n502,1\n502,5\n503,4\n504,1\n504,2\n504,7\n505,4\n505,7\n506,4\n506,7",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 6"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,4\n494,5\n494,8\n495,2\n495,8\n496,5\n497,4\n497,7\n498,2\n498,4\n499,2\n500,2\n500,5\n501,4\n501,8\n502,1\n502,5\n503,4\n504,1\n504,2\n504,7\n505,4\n505,7\n506,4\n506,7",
+    "expected": "64",
+    "label": "Independent whole-grain simulation, seeded case 6"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,2\n495,2\n495,4\n496,3\n497,1\n497,3\n497,5\n497,7\n498,5\n498,6\n498,7\n499,7\n500,3\n500,8\n501,2\n501,6\n501,8\n502,2\n503,4\n503,5\n503,8\n504,7\n505,2\n505,5\n505,6\n505,8\n506,6",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 7"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,2\n495,2\n495,4\n496,3\n497,1\n497,3\n497,5\n497,7\n498,5\n498,6\n498,7\n499,7\n500,3\n500,8\n501,2\n501,6\n501,8\n502,2\n503,4\n503,5\n503,8\n504,7\n505,2\n505,5\n505,6\n505,8\n506,6",
+    "expected": "57",
+    "label": "Independent whole-grain simulation, seeded case 7"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,1\n494,7\n495,3\n496,2\n496,8\n497,1\n498,3\n498,4\n498,5\n500,1\n500,3\n500,4\n500,7\n500,8\n501,1\n501,4\n501,5\n502,4\n503,5\n503,7\n504,1\n504,3\n505,1\n505,3\n506,2\n506,3\n506,4\n506,7\n506,8",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 8"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,1\n494,7\n495,3\n496,2\n496,8\n497,1\n498,3\n498,4\n498,5\n500,1\n500,3\n500,4\n500,7\n500,8\n501,1\n501,4\n501,5\n502,4\n503,5\n503,7\n504,1\n504,3\n505,1\n505,3\n506,2\n506,3\n506,4\n506,7\n506,8",
+    "expected": "56",
+    "label": "Independent whole-grain simulation, seeded case 8"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,4\n494,5\n494,8\n495,1\n495,3\n496,3\n496,4\n497,1\n497,3\n497,7\n498,1\n498,2\n499,2\n499,4\n499,5\n499,8\n500,3\n500,5\n500,8\n501,6\n502,2\n503,5\n503,6\n504,6\n505,5\n506,6",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 9"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,4\n494,5\n494,8\n495,1\n495,3\n496,3\n496,4\n497,1\n497,3\n497,7\n498,1\n498,2\n499,2\n499,4\n499,5\n499,8\n500,3\n500,5\n500,8\n501,6\n502,2\n503,5\n503,6\n504,6\n505,5\n506,6",
+    "expected": "63",
+    "label": "Independent whole-grain simulation, seeded case 9"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 1,
+    "input": "494,2\n494,4\n494,6\n495,2\n495,8\n497,2\n498,1\n498,4\n498,5\n498,8\n500,6\n501,6\n502,2\n502,7\n502,8\n503,1\n503,2\n504,1\n504,6\n504,7\n504,8\n505,3\n505,4\n505,6\n506,3\n506,8",
+    "expected": "0",
+    "label": "Independent whole-grain simulation, seeded case 10"
+  },
+  {
+    "year": 2022,
+    "day": 14,
+    "part": 2,
+    "input": "494,2\n494,4\n494,6\n495,2\n495,8\n497,2\n498,1\n498,4\n498,5\n498,8\n500,6\n501,6\n502,2\n502,7\n502,8\n503,1\n503,2\n504,1\n504,6\n504,7\n504,8\n505,3\n505,4\n505,6\n506,3\n506,8",
+    "expected": "67",
+    "label": "Independent whole-grain simulation, seeded case 10"
+  }
+]

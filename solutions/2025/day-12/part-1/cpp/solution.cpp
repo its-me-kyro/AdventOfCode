@@ -1,0 +1,15 @@
+// 2025 Day 12 Part 1: Christmas Tree Farm
+// Original story: https://adventofcode.com/2025/day/12
+// Problem: Count regions that can pack requested quantities of polyomino presents.
+// Approach: Generate rotations/reflections and legal placements, solve nonoverlap packing by backtracking; use area bounds and sufficient block packing where valid.
+// Provenance: New AI-authored implementation; see validation notes
+// Version: 26.5.1
+
+#include <bits/stdc++.h>
+using namespace std;
+constexpr int PART = 1;
+using Shape=vector<pair<int,int>>;
+vector<Shape> orientations(const vector<string>&rows){Shape p;for(int y=0;y<(int)rows.size();y++)for(int x=0;x<(int)rows[y].size();x++)if(rows[y][x]=='#')p.emplace_back(x,y);set<Shape>out;for(int r=0;r<4;r++){for(int f:{1,-1}){Shape q;int a=INT_MAX,b=INT_MAX;for(auto [x,y]:p){q.emplace_back(f*x,y);a=min(a,f*x);b=min(b,y);}for(auto &[x,y]:q){x-=a;y-=b;}sort(q.begin(),q.end());out.insert(q);}for(auto &[x,y]:p){int z=x;x=-y;y=z;}}return {out.begin(),out.end()};}
+int main(){ifstream in("input.txt");string s;map<int,vector<string>>shapes;vector<tuple<int,int,vector<int>>>regions;int key=-1;while(getline(in,s)){if(!s.empty()&&s.back()=='\r')s.pop_back();if(s.empty())continue;auto c=s.find(':');if(c!=string::npos){auto x=s.find('x');if(x!=string::npos&&x<c){int w=stoi(s.substr(0,x)),h=stoi(s.substr(x+1,c-x-1));istringstream ss(s.substr(c+1));vector<int>v;int n;while(ss>>n)v.push_back(n);regions.emplace_back(w,h,v);}else key=stoi(s.substr(0,c));}else shapes[key].push_back(s);}map<int,vector<Shape>>orient;for(auto &[i,r]:shapes)orient[i]=orientations(r);
+auto fits=[&](int w,int h,const vector<int>&c){long long total=0,area=0;int bw=1,bh=1;for(int i=0;i<(int)c.size();i++)if(c[i]){total+=c[i];area+=(long long)c[i]*orient.at(i)[0].size();for(auto &o:orient.at(i))for(auto [x,y]:o){bw=max(bw,x+1);bh=max(bh,y+1);}}if(!total)return true;if(area>(long long)w*h)return false;if((long long)(w/bw)*(h/bh)>=total)return true;
+map<int,vector<vector<int>>>options;vector<int>types;for(int i=0;i<(int)c.size();i++)if(c[i]){set<vector<int>>uniq;for(auto &o:orient.at(i)){int mx=0,my=0;for(auto [x,y]:o){mx=max(mx,x);my=max(my,y);}for(int y=0;y<h-my;y++)for(int x=0;x<w-mx;x++){vector<int>cells;for(auto [a,b]:o)cells.push_back((y+b)*w+x+a);sort(cells.begin(),cells.end());uniq.insert(cells);}}if((int)uniq.size()<c[i])return false;options[i]={uniq.begin(),uniq.end()};types.push_back(i);}sort(types.begin(),types.end(),[&](int a,int b){return options[a].size()<options[b].size();});vector<char>used(w*h);function<bool(int,int,int)>search=[&](int k,int left,int start){if(k==(int)types.size())return true;if(!left)return search(k+1,k+1<(int)types.size()?c[types[k+1]]:0,0);auto &v=options[types[k]];for(int j=start;j<=(int)v.size()-left;j++){if(any_of(v[j].begin(),v[j].end(),[&](int z){return used[z];}))continue;for(int z:v[j])used[z]=1;if(search(k,left-1,j+1))return true;for(int z:v[j])used[z]=0;}return false;};return search(0,c[types[0]],0);};int ans=0;for(auto &[w,h,c]:regions)ans+=fits(w,h,c);cout<<ans<<'\n';}

@@ -1,0 +1,20 @@
+# Personalized inputs, local credentials, and tool caches.
+input.txt
+inputs.txt
+personal-input.txt
+.env
+.env.*
+*.pem
+*.key
+github-token.txt
+credentials.json
+secrets.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.exe
+*.class
+/dist/

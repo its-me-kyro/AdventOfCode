@@ -1,0 +1,364 @@
+[
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "#.###\n#v###\n#...#\n###.#\n###.#",
+    "expected": "6",
+    "label": "Independent tile-by-tile search, maze 1"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "#.###\n#v###\n#...#\n###.#\n###.#",
+    "expected": "6",
+    "label": "Independent tile-by-tile search, maze 1"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.##\n#...#\n#.#v#\n#...#\n##.##",
+    "expected": "6",
+    "label": "Independent tile-by-tile search, maze 2"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.##\n#...#\n#.#v#\n#...#\n##.##",
+    "expected": "6",
+    "label": "Independent tile-by-tile search, maze 2"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#....#\n#^#v.#\n#.<..#\n####.#",
+    "expected": "8",
+    "label": "Independent tile-by-tile search, maze 3"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#....#\n#^#v.#\n#.<..#\n####.#",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 3"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#.>..#\n#<v..#\n##.<.#\n#....#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 4"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#.>..#\n#<v..#\n##.<.#\n#....#\n###.##",
+    "expected": "14",
+    "label": "Independent tile-by-tile search, maze 4"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n##...#\n##v.<#\n#..v.#\n#.#.v#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 5"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n##...#\n##v.<#\n#..v.#\n#.#.v#\n###.##",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 5"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#v.>.#\n##..<#\n#.>..#\n#....#\n###.##",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 6"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#v.>.#\n##..<#\n#.>..#\n#....#\n###.##",
+    "expected": "14",
+    "label": "Independent tile-by-tile search, maze 6"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#<.^##\n#>..^#\n#....#\n#.>..#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 7"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#<.^##\n#>..^#\n#....#\n#.>..#\n###.##",
+    "expected": "14",
+    "label": "Independent tile-by-tile search, maze 7"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#<..##\n#<v..#\n#...v#\n#.#..#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 8"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#<..##\n#<v..#\n#...v#\n#.#..#\n###.##",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 8"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#....#\n#>>.##\n#...<#\n#.<v.#\n###.##",
+    "expected": "8",
+    "label": "Independent tile-by-tile search, maze 9"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#....#\n#>>.##\n#...<#\n#.<v.#\n###.##",
+    "expected": "14",
+    "label": "Independent tile-by-tile search, maze 9"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#....#\n#....#\n#^#v.#\n#^.v<#\n###.##",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 10"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#....#\n#....#\n#^#v.#\n#^.v<#\n###.##",
+    "expected": "14",
+    "label": "Independent tile-by-tile search, maze 10"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#^..v#\n##...#\n#...##\n#.^..#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 11"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#^..v#\n##...#\n#...##\n#.^..#\n###.##",
+    "expected": "12",
+    "label": "Independent tile-by-tile search, maze 11"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 1,
+    "input": "##.###\n#..#.#\n#...##\n##..^#\n#.^.v#\n###.##",
+    "expected": "8",
+    "label": "Independent tile-by-tile search, maze 12"
+  },
+  {
+    "year": 2023,
+    "day": 23,
+    "part": 2,
+    "input": "##.###\n#..#.#\n#...##\n##..^#\n#.^.v#\n###.##",
+    "expected": "10",
+    "label": "Independent tile-by-tile search, maze 12"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "3, -4, 3 @ 0, 2, 7\n-4, 1, -1 @ 3, 0, -2\n12, -5, 4 @ -3, 2, 0\n12, 8, 2 @ 1, 3, 0\n6, -2, 0 @ 2, 5, 1\n2, 3, 0 @ 0, 5, 2",
+    "expected": "4",
+    "label": "Vertical, fractional, parallel and past XY intersections checked with fractions",
+    "args": [
+      "--min",
+      "-5",
+      "--max",
+      "7"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "200000000000003, 199999999999996, 3 @ 0, 2, 7\n199999999999996, 200000000000001, -1 @ 3, 0, -2\n200000000000012, 199999999999995, 4 @ -3, 2, 0\n200000000000012, 200000000000008, 2 @ 1, 3, 0\n200000000000006, 199999999999998, 0 @ 2, 5, 1\n200000000000002, 200000000000003, 0 @ 0, 5, 2",
+    "expected": "5",
+    "label": "Vertical, fractional, parallel and past XY intersections checked with fractions"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "100000000000000000000000000000000003, 99999999999999999999999999999999996, 3 @ 0, 2, 7\n99999999999999999999999999999999996, 100000000000000000000000000000000001, -1 @ 3, 0, -2\n100000000000000000000000000000000012, 99999999999999999999999999999999995, 4 @ -3, 2, 0\n100000000000000000000000000000000012, 100000000000000000000000000000000008, 2 @ 1, 3, 0\n100000000000000000000000000000000006, 99999999999999999999999999999999998, 0 @ 2, 5, 1\n100000000000000000000000000000000002, 100000000000000000000000000000000003, 0 @ 0, 5, 2",
+    "expected": "5",
+    "label": "Vertical, fractional, parallel and past XY intersections checked with fractions",
+    "args": [
+      "--min",
+      "99999999999999999999999999999999990",
+      "--max",
+      "100000000000000000000000000000000010"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "-1, 12, 2 @ 4, 1, 1\n1, 3, 0 @ -3, 4, 7\n-5, -2, 0 @ -5, -3, -1\n-5, -7, 2 @ 7, 1, 4\n-6, 11, 9 @ 1, 1, -3\n-8, -3, -10 @ 1, 7, 4\n0, -6, 7 @ 1, 7, 1\n-5, -12, -7 @ 4, -3, 1\n3, -5, -7 @ 7, -3, 1",
+    "expected": "5",
+    "label": "Independent randomized fraction oracle",
+    "args": [
+      "--min",
+      "-17",
+      "--max",
+      "17"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "12, -8, -12 @ 7, 7, -1\n-2, -3, -9 @ -1, -3, -5\n-1, 10, 6 @ 7, 4, 4\n-9, -2, -2 @ 1, 7, -3\n-10, 1, 3 @ 4, 1, -3\n2, -12, -1 @ 7, -3, 1\n2, 3, -9 @ 4, -5, 4\n5, -3, -11 @ 1, 1, -5\n-5, 11, 7 @ 4, 7, -3",
+    "expected": "3",
+    "label": "Independent randomized fraction oracle",
+    "args": [
+      "--min",
+      "-17",
+      "--max",
+      "17"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "-3, -3, -12 @ -1, 1, -1\n-3, 11, 4 @ 7, 1, 4\n-3, 3, -10 @ 1, 4, -3\n7, 3, 10 @ 7, -5, -5\n-12, -9, 10 @ 7, 4, -5\n-1, 11, 8 @ -1, 4, -3\n-1, -2, 11 @ -5, -3, -5\n-1, 0, 8 @ -1, 1, -1\n8, 5, 9 @ 7, 1, 1",
+    "expected": "5",
+    "label": "Independent randomized fraction oracle",
+    "args": [
+      "--min",
+      "-17",
+      "--max",
+      "17"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "5, 1, -5 @ -5, 1, 7\n-4, 0, 6 @ 7, -1, -3\n2, 12, 12 @ 1, -1, -1\n-1, 12, 3 @ -3, 4, -5\n11, -3, 3 @ -1, 4, 4\n12, 7, 8 @ 1, 4, -1\n1, 7, -2 @ -5, -5, 4\n-11, -7, -1 @ -3, 7, -3\n11, -12, -5 @ 1, 7, -5",
+    "expected": "8",
+    "label": "Independent randomized fraction oracle",
+    "args": [
+      "--min",
+      "-17",
+      "--max",
+      "17"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 1,
+    "input": "3, 12, 5 @ 7, 7, 4\n8, -6, -7 @ -3, 1, 4\n-6, 0, -12 @ 4, -3, -1\n-9, -7, -8 @ 4, -5, 7\n0, -4, -11 @ -3, 1, 1\n12, 11, -11 @ -1, -1, -1\n12, 10, -6 @ -1, 1, -3\n-2, -2, -12 @ -3, -3, 1\n-3, 11, -2 @ 7, 7, 7",
+    "expected": "12",
+    "label": "Independent randomized fraction oracle",
+    "args": [
+      "--min",
+      "-17",
+      "--max",
+      "17"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 2,
+    "input": "23, -12, 20 @ 1, 2, -2\n22, -7, 17 @ 3, -2, 1\n52, -44, -9 @ -1, 3, 5\n-22, -54, 77 @ 7, 1, -3\n-97, -192, 12 @ 10, 7, 2\n113, -194, -36 @ 0, 5, 4\n-41, 172, 41 @ 6, -9, 1\n17, -2, 12 @ 4, -3, 2",
+    "expected": "27",
+    "label": "Constructed from a known rock and nonnegative collisions; duplicate or co-moving stones included"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 2,
+    "input": "199999999999976, -299999999999990, 1000000000000014 @ 1, 2, -2\n199999999999976, -299999999999990, 1000000000000014 @ 1, 2, -2\n199999999999976, -299999999999990, 1000000000000014 @ 1, 2, -2\n199999999999976, -299999999999990, 1000000000000014 @ 1, 2, -2\n199999999999930, -299999999999955, 1000000000000020 @ 3, -2, 1\n199999999999930, -299999999999972, 1000000000000000 @ -1, 3, 5\n199999999999766, -299999999999922, 1000000000000104 @ 7, 1, -3\n199999999999601, -300000000000000, 1000000000000057 @ 10, 7, 2\n199999999999736, -299999999999952, 1000000000000024 @ 0, 5, 4\n199999999999507, -299999999999536, 1000000000000116 @ 6, -9, 1",
+    "expected": "900000000000000",
+    "label": "Constructed from a known rock and nonnegative collisions; duplicate or co-moving stones included"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 2,
+    "input": "-24, -58, -32 @ 1, 2, -2\n-40, -50, -50 @ 3, -2, 1\n-20, -85, -86 @ -1, 3, 5\n-124, -89, -30 @ 7, 1, -3\n-229, -221, -125 @ 10, 7, 2\n-44, -218, -198 @ 0, 5, 4\n-223, 153, -146 @ 6, -9, 1\n-20, -50, -30 @ -1, -2, -3",
+    "expected": "-100",
+    "label": "Constructed from a known rock and nonnegative collisions; duplicate or co-moving stones included"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 2,
+    "input": "1000000000000000019999999999999998, -1999999999999999999999999999999996, 99999999999999999999999999999999998 @ 1, 2, -2\n1000000000000000019999999999999998, -1999999999999999999999999999999996, 99999999999999999999999999999999998 @ 1, 2, -2\n1000000000000000019999999999999998, -1999999999999999999999999999999996, 99999999999999999999999999999999998 @ 1, 2, -2\n1000000000000000019999999999999998, -1999999999999999999999999999999996, 99999999999999999999999999999999998 @ 1, 2, -2\n1000000000000000049999999999999985, -1999999999999999999999999999999970, 99999999999999999999999999999999980 @ 3, -2, 1\n1000000000000000070000000000000007, -1999999999999999999999999999999993, 99999999999999999999999999999999944 @ -1, 3, 5\n1000000000000000129999999999999909, -1999999999999999999999999999999961, 100000000000000000000000000000000000 @ 7, 1, -3\n1000000000000000189999999999999810, -2000000000000000000000000000000057, 99999999999999999999999999999999905 @ 10, 7, 2\n1000000000000000240000000000000000, -2000000000000000000000000000000024, 99999999999999999999999999999999832 @ 0, 5, 4\n1000000000000000289999999999999826, -1999999999999999999999999999999623, 99999999999999999999999999999999884 @ 6, -9, 1",
+    "expected": "99000000000000000000000000000000000",
+    "label": "Constructed from a known rock and nonnegative collisions; duplicate or co-moving stones included"
+  },
+  {
+    "year": 2023,
+    "day": 24,
+    "part": 2,
+    "input": "-1, -2, 9 @ 1, 2, -2\n-12, 15, 2 @ 3, -2, 1\n11, -15, -24 @ -1, 3, 5\n-84, -4, 62 @ 7, 1, -3\n-180, -121, -3 @ 10, 7, 2\n13, -110, -53 @ 0, 5, 4\n-159, 278, 26 @ 6, -9, 1",
+    "expected": "0",
+    "label": "Fractional rock position and velocity yield an integer position sum"
+  },
+  {
+    "year": 2023,
+    "day": 25,
+    "part": 1,
+    "input": "b4: \nb3: b4\nb2: b3 b4\nb1: b2 b3 b4\nb0: b1 b2 b3 b4\na4: \na3: a4\na2: a3 a4 b2\na1: a2 a3 a4 b1\na0: a1 a2 a3 a4 b0",
+    "expected": "25",
+    "label": "Two cliques with a three-wire cut verified by exhaustive partitioning"
+  },
+  {
+    "year": 2023,
+    "day": 25,
+    "part": 1,
+    "input": "b5: b0 b0 b1 b1 b2 b2 b3 b3 b4 b4 a3 a3\nb4: b0 b0 b1 b1 b2 b2 b3 b3 b5\nb3: b0 b0 b1 b1 b2 b2 b4 b5\nb2: b0 b0 b1 b1 b3 b4 b5 a0 a0\nb1: b0 b0 b2 b3 b4 b5 a0 a0\nb0: b1 b2 b3 b4 b5\na4: a0 a0 a1 a1 a2 a2 a3 a3\na3: a0 a0 a1 a1 a2 a2 a4 b5\na2: a0 a0 a1 a1 a3 a4\na1: a0 a0 a2 a3 a4\na0: a1 a2 a3 a4 b1 b2",
+    "expected": "30",
+    "label": "Two cliques with a three-wire cut verified by exhaustive partitioning"
+  },
+  {
+    "year": 2023,
+    "day": 25,
+    "part": 1,
+    "input": "b5: b0 b0 b1 b1 b2 b2 b3 b3 b4 b4\nb4: b0 b0 b1 b1 b2 b2 b3 b3 b5\nb3: b0 b0 b1 b1 b2 b2 b4 b5\nb2: b0 b0 b1 b1 b3 b4 b5 a5 a5\nb1: b0 b0 b2 b3 b4 b5 a5 a5\nb0: b1 b2 b3 b4 b5 a5 a5\na5: a0 a0 a1 a1 a2 a2 a3 a3 a4 a4 b0 b1 b2\na4: a0 a0 a1 a1 a2 a2 a3 a3 a5\na3: a0 a0 a1 a1 a2 a2 a4 a5\na2: a0 a0 a1 a1 a3 a4 a5\na1: a0 a0 a2 a3 a4 a5\na0: a1 a2 a3 a4 a5",
+    "expected": "36",
+    "label": "Two cliques with a three-wire cut verified by exhaustive partitioning"
+  }
+]

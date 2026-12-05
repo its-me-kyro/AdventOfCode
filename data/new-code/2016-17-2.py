@@ -1,0 +1,22 @@
+from collections import deque
+from hashlib import md5
+from pathlib import Path
+
+key = Path("input.txt").read_text().strip().encode()
+directions = ((0,-1,b"U"),(0,1,b"D"),(-1,0,b"L"),(1,0,b"R"))
+states = deque([(0,0,b"")])
+longest = None
+while states:
+    x,y,path = states.pop()
+    if (x,y) == (3,3):
+        if 2 == 1:
+            print(path.decode())
+            break
+        longest = max(longest or 0,len(path))
+        continue
+    for gate,(dx,dy,move) in zip(md5(key+path).hexdigest(),directions):
+        nx,ny = x+dx,y+dy
+        if gate in "bcdef" and 0 <= nx < 4 and 0 <= ny < 4:
+            states.append((nx,ny,path+move))
+else:
+    print(longest if longest is not None else "no path")

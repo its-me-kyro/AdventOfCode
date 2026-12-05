@@ -1,0 +1,548 @@
+[
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 1,
+    "input": "#####\n#S#E#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#...#\n#####",
+    "expected": "10",
+    "args": [],
+    "label": "Tall U-shaped track; 100-picosecond default"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 2,
+    "input": "#####\n#S#E#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#.#.#\n#...#\n#####",
+    "expected": "100",
+    "args": [],
+    "label": "Tall U-shaped track; 100-picosecond default"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 1,
+    "input": "#########\n#S#....E#\n#.#.#.#.#\n#.......#\n#########",
+    "expected": "1",
+    "args": [
+      "--saving",
+      "3"
+    ],
+    "label": "Branched racetrack with shortcut and off-route pockets"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 2,
+    "input": "#########\n#S#....E#\n#.#.#.#.#\n#.......#\n#########",
+    "expected": "5",
+    "args": [
+      "--saving",
+      "3"
+    ],
+    "label": "Branched racetrack with shortcut and off-route pockets"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 1,
+    "input": "S...\n....\n...E",
+    "expected": "0",
+    "args": [
+      "--saving",
+      "1"
+    ],
+    "label": "A fully open course has no positive-saving cheat"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 2,
+    "input": "S...\n....\n...E",
+    "expected": "0",
+    "args": [
+      "--saving",
+      "1"
+    ],
+    "label": "A fully open course has no positive-saving cheat"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 1,
+    "input": "##########\n#S....#..#\n##.##.#.E#\n#.....#..#\n#.##....##\n#........#\n##########",
+    "expected": "3",
+    "args": [
+      "--saving",
+      "2"
+    ],
+    "label": "Several ordinary routes around the same wall"
+  },
+  {
+    "year": 2024,
+    "day": 20,
+    "part": 2,
+    "input": "##########\n#S....#..#\n##.##.#.E#\n#.....#..#\n#.##....##\n#........#\n##########",
+    "expected": "58",
+    "args": [
+      "--saving",
+      "2"
+    ],
+    "label": "Several ordinary routes around the same wall"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 1,
+    "input": "029A\n980A\n179A\n456A\n379A",
+    "expected": "126384",
+    "args": [],
+    "label": "Published keypad code block with independently calculated 25-layer output"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 2,
+    "input": "029A\n980A\n179A\n456A\n379A",
+    "expected": "154115708116294",
+    "args": [],
+    "label": "Published keypad code block with independently calculated 25-layer output"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 1,
+    "input": "001A\n012A",
+    "expected": "130",
+    "args": [
+      "--layers",
+      "0"
+    ],
+    "label": "Independent BFS over all 1 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 2,
+    "input": "001A\n012A",
+    "expected": "130",
+    "args": [
+      "--layers",
+      "0"
+    ],
+    "label": "Independent BFS over all 1 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 1,
+    "input": "310A\n909A",
+    "expected": "38346",
+    "args": [
+      "--layers",
+      "1"
+    ],
+    "label": "Independent BFS over all 2 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 2,
+    "input": "310A\n909A",
+    "expected": "38346",
+    "args": [
+      "--layers",
+      "1"
+    ],
+    "label": "Independent BFS over all 2 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 1,
+    "input": "10A\n71A\n100A",
+    "expected": "11127",
+    "args": [
+      "--layers",
+      "2"
+    ],
+    "label": "Independent BFS over all 3 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 2,
+    "input": "10A\n71A\n100A",
+    "expected": "11127",
+    "args": [
+      "--layers",
+      "2"
+    ],
+    "label": "Independent BFS over all 3 keypad arm positions"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 1,
+    "input": "20A\n345A\n806A",
+    "expected": "85198",
+    "args": [],
+    "label": "Custom codes crossing each keypad gap, reference enumerated shortest paths"
+  },
+  {
+    "year": 2024,
+    "day": 21,
+    "part": 2,
+    "input": "20A\n345A\n806A",
+    "expected": "104483613372658",
+    "args": [],
+    "label": "Custom codes crossing each keypad gap, reference enumerated shortest paths"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 1,
+    "input": "1\n10\n100\n2024",
+    "expected": "37327623",
+    "args": [],
+    "label": "Public seed example, independently rechecked"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 2,
+    "input": "1\n2\n3\n2024",
+    "expected": "23",
+    "args": [],
+    "label": "Public seed example, independently rechecked"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 1,
+    "input": "123\n123\n99\n10",
+    "expected": "28881348",
+    "args": [
+      "--rounds",
+      "70"
+    ],
+    "label": "Repeat change sequences and separate duplicate buyers"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 2,
+    "input": "123\n123\n99\n10",
+    "expected": "18",
+    "args": [
+      "--rounds",
+      "70"
+    ],
+    "label": "Repeat change sequences and separate duplicate buyers"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 1,
+    "input": "4294967297\n100000000000000000000000000000000002\n73",
+    "expected": "23917750",
+    "args": [
+      "--rounds",
+      "40"
+    ],
+    "label": "High seed bits and independent initial price"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 2,
+    "input": "4294967297\n100000000000000000000000000000000002\n73",
+    "expected": "9",
+    "args": [
+      "--rounds",
+      "40"
+    ],
+    "label": "High seed bits and independent initial price"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 1,
+    "input": "4\n7\n19",
+    "expected": "22468938",
+    "args": [
+      "--rounds",
+      "3"
+    ],
+    "label": "No complete four-change purchase window"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 2,
+    "input": "4\n7\n19",
+    "expected": "0",
+    "args": [
+      "--rounds",
+      "3"
+    ],
+    "label": "No complete four-change purchase window"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 1,
+    "input": "0\n3",
+    "expected": "3",
+    "args": [
+      "--rounds",
+      "0"
+    ],
+    "label": "Zero-round input stays unchanged"
+  },
+  {
+    "year": 2024,
+    "day": 22,
+    "part": 2,
+    "input": "0\n3",
+    "expected": "0",
+    "args": [
+      "--rounds",
+      "0"
+    ],
+    "label": "Zero-round input stays unchanged"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "aa-ab\naa-ac\naa-ad\nab-ac\nab-ad\nac-ad\nta-tb\nta-tc\ntb-tc\naa-ta\nta-aa\naa-aa",
+    "expected": "1",
+    "args": [],
+    "label": "Disconnected cliques and duplicate/reversed edges"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "aa-ab\naa-ac\naa-ad\nab-ac\nab-ad\nac-ad\nta-tb\nta-tc\ntb-tc\naa-ta\nta-aa\naa-aa",
+    "expected": "aa,ab,ac,ad",
+    "args": [],
+    "label": "Disconnected cliques and duplicate/reversed edges"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "a-b\na-t\nb-t\na-c\na-t\nc-t",
+    "expected": "2",
+    "args": [],
+    "label": "Maximum clique tie selects the first sorted tuple"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "a-b\na-t\nb-t\na-c\na-t\nc-t",
+    "expected": "a,b,t",
+    "args": [],
+    "label": "Maximum clique tie selects the first sorted tuple"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "t-t\nz-z",
+    "expected": "0",
+    "args": [],
+    "label": "Singleton components and no qualifying triples"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "t-t\nz-z",
+    "expected": "t",
+    "args": [],
+    "label": "Singleton components and no qualifying triples"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x3\nx1-t4\nx3-t6",
+    "expected": "0",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 1"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x3\nx1-t4\nx3-t6",
+    "expected": "t4,x1",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 1"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-t5\nx1-x3\nx1-t4\nx1-t5\nx1-t6\nx2-t7\nx3-t4\nt4-t6\nt5-t6",
+    "expected": "3",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 2"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-t5\nx1-x3\nx1-t4\nx1-t5\nx1-t6\nx2-t7\nx3-t4\nt4-t6\nt5-t6",
+    "expected": "t4,t6,x1",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 2"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-t8\nx1-x2\nx1-t6\nx2-t4\nx3-t5\nx3-t7\nx3-t8\nt4-t7\nt5-t6\nt6-t7\nt6-t8",
+    "expected": "0",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 3"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-t8\nx1-x2\nx1-t6\nx2-t4\nx3-t5\nx3-t7\nx3-t8\nt4-t7\nt5-t6\nt6-t7\nt6-t8",
+    "expected": "t4,t7",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 3"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x2\nx1-x2\nx2-x3\nx3-t6\nt4-t5\nt4-t6\nt5-t6",
+    "expected": "1",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 4"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x2\nx1-x2\nx2-x3\nx3-t6\nt4-t5\nt4-t6\nt5-t6",
+    "expected": "t4,t5,t6",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 4"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-x2\nx1-x2\nx2-t4\nx2-t5\nx2-t6\nx2-t7\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t6\nt5-t7",
+    "expected": "6",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 5"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-x2\nx1-x2\nx2-t4\nx2-t5\nx2-t6\nx2-t7\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t6\nt5-t7",
+    "expected": "t4,t5,t6,x2",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 5"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-t4\nx0-t6\nx0-t7\nx0-t8\nx1-x2\nx1-t5\nx1-t7\nx1-t8\nx2-x3\nx2-t4\nx2-t6\nx2-t7\nx2-t8\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t7\nt5-t8\nt6-t8\nt7-t8",
+    "expected": "15",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 6"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-t4\nx0-t6\nx0-t7\nx0-t8\nx1-x2\nx1-t5\nx1-t7\nx1-t8\nx2-x3\nx2-t4\nx2-t6\nx2-t7\nx2-t8\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t7\nt5-t8\nt6-t8\nt7-t8",
+    "expected": "t4,t6,x2,x3",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 6"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x1\nx0-x2\nx0-x3\nx0-t5\nx1-x3\nx1-t4\nx1-t6\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t6",
+    "expected": "11",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 7"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x1\nx0-x2\nx0-x3\nx0-t5\nx1-x3\nx1-t4\nx1-t6\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx3-t4\nx3-t6\nt4-t5\nt4-t6\nt5-t6",
+    "expected": "t4,t5,t6,x2",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 7"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-x1\nx0-x3\nx0-t4\nx0-t5\nx0-t6\nx0-t7\nx1-x2\nx1-t4\nx2-t6\nx2-t7\nx3-t5\nx3-t6\nx3-t7\nt4-t5\nt4-t6\nt4-t7\nt5-t6\nt6-t7",
+    "expected": "14",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 8"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nx0-x1\nx0-x3\nx0-t4\nx0-t5\nx0-t6\nx0-t7\nx1-x2\nx1-t4\nx2-t6\nx2-t7\nx3-t5\nx3-t6\nx3-t7\nt4-t5\nt4-t6\nt4-t7\nt5-t6\nt6-t7",
+    "expected": "t4,t5,t6,x0",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 8"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-x1\nx0-t5\nx0-t6\nx0-t7\nx1-x2\nx1-t4\nx1-t5\nx1-t7\nx1-t8\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx2-t7\nx2-t8\nx3-t5\nx3-t6\nx3-t7\nx3-t8\nt4-t5\nt4-t6\nt4-t7\nt5-t6\nt5-t8\nt6-t7\nt6-t8\nt7-t8",
+    "expected": "33",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 9"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nt7-t7\nt8-t8\nx0-x1\nx0-t5\nx0-t6\nx0-t7\nx1-x2\nx1-t4\nx1-t5\nx1-t7\nx1-t8\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx2-t7\nx2-t8\nx3-t5\nx3-t6\nx3-t7\nx3-t8\nt4-t5\nt4-t6\nt4-t7\nt5-t6\nt5-t8\nt6-t7\nt6-t8\nt7-t8",
+    "expected": "t5,t6,t8,x2,x3",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 9"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 1,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x1\nx0-x2\nx0-x3\nx0-t4\nx0-t5\nx0-t6\nx1-x2\nx1-x3\nx1-t4\nx1-t5\nx1-t6\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx3-t4\nx3-t5\nt5-t6",
+    "expected": "18",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 10"
+  },
+  {
+    "year": 2024,
+    "day": 23,
+    "part": 2,
+    "input": "x0-x0\nx1-x1\nx2-x2\nx3-x3\nt4-t4\nt5-t5\nt6-t6\nx0-x1\nx0-x2\nx0-x3\nx0-t4\nx0-t5\nx0-t6\nx1-x2\nx1-x3\nx1-t4\nx1-t5\nx1-t6\nx2-x3\nx2-t4\nx2-t5\nx2-t6\nx3-t4\nx3-t5\nt5-t6",
+    "expected": "t4,x0,x1,x2,x3",
+    "args": [],
+    "label": "Seeded graph checked by exhaustive subset enumeration 10"
+  }
+]

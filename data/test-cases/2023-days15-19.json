@@ -1,0 +1,570 @@
+[
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 1,
+    "input": "rn=1,cm-,qp=3,cm=2,qp-,pc=4,ot=9,ab=5,pc-,pc=6,ot=7",
+    "expected": "1320",
+    "label": "Published initialization sequence"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 2,
+    "input": "rn=1,cm-,qp=3,cm=2,qp-,pc=4,ot=9,ab=5,pc-,pc=6,ot=7",
+    "expected": "145",
+    "label": "Published initialization sequence"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 1,
+    "input": "cm=3,rn=2,cm=11,rn-,rn=4",
+    "expected": "508",
+    "label": "Label collision, replacement in place, and re-add"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 2,
+    "input": "cm=3,rn=2,cm=11,rn-,rn=4",
+    "expected": "19",
+    "label": "Label collision, replacement in place, and re-add"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 1,
+    "input": "rn=0,cm=8,cm-,rn-,ab-",
+    "expected": "716",
+    "label": "Unmatched removals and empty final boxes"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 2,
+    "input": "rn=0,cm=8,cm-,rn-,ab-",
+    "expected": "0",
+    "label": "Unmatched removals and empty final boxes"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 1,
+    "input": "ab=123",
+    "expected": "118",
+    "label": "Multi-digit focal power"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 2,
+    "input": "ab=123",
+    "expected": "492",
+    "label": "Multi-digit focal power"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": ".|...\\....\n|.-.\\.....\n.....|-...\n........|.\n..........\n.........\\\n..../.\\\\..\n.-.-/..|..\n.|....-|.\\\n..//.|....",
+    "expected": "46",
+    "label": "Published beam layout"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": ".|...\\....\n|.-.\\.....\n.....|-...\n........|.\n..........\n.........\\\n..../.\\\\..\n.-.-/..|..\n.|....-|.\\\n..//.|....",
+    "expected": "51",
+    "label": "Published beam layout"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": "\\",
+    "expected": "1",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": "\\",
+    "expected": "1",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": ".-|/\\|",
+    "expected": "3",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": ".-|/\\|",
+    "expected": "3",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": ".|.\n-\\-\n.//",
+    "expected": "4",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": ".|.\n-\\-\n.//",
+    "expected": "5",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": "/\\\n\\/",
+    "expected": "1",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": "/\\\n\\/",
+    "expected": "1",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": "\\.-/\\\n\\-.-|\n\\\\/\\\\\n--/..",
+    "expected": "9",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": "\\.-/\\\n\\-.-|\n\\\\/\\\\\n--/..",
+    "expected": "11",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": "\\|-|-\n-|.\\|\n.../-\n.|/|-",
+    "expected": "6",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": "\\|-|-\n-|.\\|\n.../-\n.|/|-",
+    "expected": "12",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 1,
+    "input": "|--\\\\\n|-\\||\n-.-|/\n/--/.",
+    "expected": "14",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 16,
+    "part": 2,
+    "input": "|--\\\\\n|-\\||\n-.-|/\n/--/.",
+    "expected": "17",
+    "label": "Independent velocity-vector oracle"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "2413432311323\n3215453535623\n3255245654254\n3446585845452\n4546657867536\n1438598798454\n4457876987766\n3637877979653\n4654967986887\n4564679986453\n1224686865563\n2546548887735\n4322674655533",
+    "expected": "102",
+    "label": "Published heat map"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "2413432311323\n3215453535623\n3255245654254\n3446585845452\n4546657867536\n1438598798454\n4457876987766\n3637877979653\n4654967986887\n4564679986453\n1224686865563\n2546548887735\n4322674655533",
+    "expected": "94",
+    "label": "Published heat map"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "111111111111\n999999999991\n999999999991\n999999999991\n999999999991",
+    "expected": "71",
+    "label": "Published minimum-at-stop counterexample"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "8",
+    "expected": "0",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "8",
+    "expected": "0",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "1234",
+    "expected": "9",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "1234",
+    "expected": "-1",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "12345",
+    "expected": "-1",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "12345",
+    "expected": "14",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "11111\n99991",
+    "expected": "13",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "11111\n99991",
+    "expected": "-1",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "00000\n00000\n00000\n00000\n00000",
+    "expected": "0",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "00000\n00000\n00000\n00000\n00000",
+    "expected": "0",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "748050\n048518\n224390\n936070\n054389",
+    "expected": "27",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "748050\n048518\n224390\n936070\n054389",
+    "expected": "34",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "699804\n832929\n371627\n186206\n614335",
+    "expected": "30",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "699804\n832929\n371627\n186206\n614335",
+    "expected": "34",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 1,
+    "input": "635605\n866349\n792427\n003352\n608180",
+    "expected": "29",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 17,
+    "part": 2,
+    "input": "635605\n866349\n792427\n003352\n608180",
+    "expected": "37",
+    "label": "Independent whole-run edge relaxation"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 1,
+    "input": "R 6 (#70c710)\nD 5 (#0dc571)\nL 2 (#5713f0)\nD 2 (#d2c081)\nR 2 (#59c680)\nD 2 (#411b91)\nL 5 (#8ceee2)\nU 2 (#caa173)\nL 1 (#1b58a2)\nU 2 (#caa171)\nR 2 (#7807d2)\nU 3 (#a77fa3)\nL 2 (#015232)\nU 2 (#7a21e3)",
+    "expected": "62",
+    "label": "Published trench plan"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 2,
+    "input": "R 6 (#70c710)\nD 5 (#0dc571)\nL 2 (#5713f0)\nD 2 (#d2c081)\nR 2 (#59c680)\nD 2 (#411b91)\nL 5 (#8ceee2)\nU 2 (#caa173)\nL 1 (#1b58a2)\nU 2 (#caa171)\nR 2 (#7807d2)\nU 3 (#a77fa3)\nL 2 (#015232)\nU 2 (#7a21e3)",
+    "expected": "952408144115",
+    "label": "Published trench plan"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 1,
+    "input": "L 3 (#000040)\nD 2 (#000041)\nR 3 (#000042)\nU 2 (#000043)",
+    "expected": "12",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 2,
+    "input": "L 3 (#000040)\nD 2 (#000041)\nR 3 (#000042)\nU 2 (#000043)",
+    "expected": "25",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 1,
+    "input": "R 4 (#000060)\nD 2 (#000041)\nL 2 (#000062)\nD 3 (#000043)\nL 2 (#000000)\nU 5 (#000002)",
+    "expected": "24",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 2,
+    "input": "R 4 (#000060)\nD 2 (#000041)\nL 2 (#000062)\nD 3 (#000043)\nL 2 (#000000)\nU 5 (#000002)",
+    "expected": "35",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 1,
+    "input": "R 1 (#000040)\nD 1 (#000041)\nL 1 (#000042)\nU 1 (#000043)",
+    "expected": "4",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 2,
+    "input": "R 1 (#000040)\nD 1 (#000041)\nL 1 (#000042)\nU 1 (#000043)",
+    "expected": "25",
+    "label": "Independent lattice flood fill and separate encodings"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 1,
+    "input": "R 100000000000000000000001 (#152d02c7e14af68000010)\nU 1000000000000000007 (#de0b6b3a76400073)\nL 100000000000000000000001 (#152d02c7e14af68000012)\nD 1000000000000000007 (#de0b6b3a76400071)",
+    "expected": "100000000000000000800002000000000000000016",
+    "label": "Exact rectangle beyond 64-bit area; extended hexadecimal stress case"
+  },
+  {
+    "year": 2023,
+    "day": 18,
+    "part": 2,
+    "input": "R 100000000000000000000001 (#152d02c7e14af68000010)\nU 1000000000000000007 (#de0b6b3a76400073)\nL 100000000000000000000001 (#152d02c7e14af68000012)\nD 1000000000000000007 (#de0b6b3a76400071)",
+    "expected": "100000000000000000800002000000000000000016",
+    "label": "Exact rectangle beyond 64-bit area; extended hexadecimal stress case"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "px{a<2006:qkq,m>2090:A,rfg}\npv{a>1716:R,A}\nlnx{m>1548:A,A}\nrfg{s<537:gd,x>2440:R,A}\nqs{s>3448:A,lnx}\nqkq{x<1416:A,crn}\ncrn{x>2662:A,R}\nin{s<1351:px,qqz}\nqqz{s>2770:qs,m<1801:hdj,R}\ngd{a>3333:R,R}\nhdj{m>838:A,pv}\n\n{x=787,m=2655,a=1222,s=2876}\n{x=1679,m=44,a=2067,s=496}\n{x=2036,m=264,a=79,s=2244}\n{x=2461,m=1339,a=466,s=291}\n{x=2127,m=1623,a=2188,s=1013}",
+    "expected": "19114",
+    "label": "Published workflow example"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "px{a<2006:qkq,m>2090:A,rfg}\npv{a>1716:R,A}\nlnx{m>1548:A,A}\nrfg{s<537:gd,x>2440:R,A}\nqs{s>3448:A,lnx}\nqkq{x<1416:A,crn}\ncrn{x>2662:A,R}\nin{s<1351:px,qqz}\nqqz{s>2770:qs,m<1801:hdj,R}\ngd{a>3333:R,R}\nhdj{m>838:A,pv}\n\n{x=787,m=2655,a=1222,s=2876}\n{x=1679,m=44,a=2067,s=496}\n{x=2036,m=264,a=79,s=2244}\n{x=2461,m=1339,a=466,s=291}\n{x=2127,m=1623,a=2188,s=1013}",
+    "expected": "167409079868000",
+    "label": "Published workflow example"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "in{x<3:lo,x>4:hi,m>2:A,R}\nlo{a<2:A,s>4:A,R}\nhi{m<5:lo,R}\n\n{s=1,a=1,m=1,x=1}\n{s=2,a=1,m=1,x=1}\n{s=3,a=1,m=1,x=1}\n{s=4,a=1,m=1,x=1}\n{s=5,a=1,m=1,x=1}\n{s=1,a=2,m=1,x=1}\n{s=2,a=2,m=1,x=1}\n{s=3,a=2,m=1,x=1}\n{s=4,a=2,m=1,x=1}\n{s=5,a=2,m=1,x=1}\n{s=1,a=3,m=1,x=1}\n{s=2,a=3,m=1,x=1}\n{s=3,a=3,m=1,x=1}\n{s=4,a=3,m=1,x=1}\n{s=5,a=3,m=1,x=1}\n{s=1,a=4,m=1,x=1}\n{s=2,a=4,m=1,x=1}\n{s=3,a=4,m=1,x=1}\n{s=4,a=4,m=1,x=1}\n{s=5,a=4,m=1,x=1}\n{s=1,a=5,m=1,x=1}\n{s=2,a=5,m=1,x=1}\n{s=3,a=5,m=1,x=1}\n{s=4,a=5,m=1,x=1}\n{s=5,a=5,m=1,x=1}\n{s=1,a=1,m=2,x=1}\n{s=2,a=1,m=2,x=1}\n{s=3,a=1,m=2,x=1}\n{s=4,a=1,m=2,x=1}\n{s=5,a=1,m=2,x=1}\n{s=1,a=2,m=2,x=1}\n{s=2,a=2,m=2,x=1}\n{s=3,a=2,m=2,x=1}\n{s=4,a=2,m=2,x=1}\n{s=5,a=2,m=2,x=1}\n{s=1,a=3,m=2,x=1}\n{s=2,a=3,m=2,x=1}\n{s=3,a=3,m=2,x=1}\n{s=4,a=3,m=2,x=1}\n{s=5,a=3,m=2,x=1}\n{s=1,a=4,m=2,x=1}\n{s=2,a=4,m=2,x=1}\n{s=3,a=4,m=2,x=1}\n{s=4,a=4,m=2,x=1}\n{s=5,a=4,m=2,x=1}\n{s=1,a=5,m=2,x=1}\n{s=2,a=5,m=2,x=1}\n{s=3,a=5,m=2,x=1}\n{s=4,a=5,m=2,x=1}\n{s=5,a=5,m=2,x=1}\n{s=1,a=1,m=3,x=1}\n{s=2,a=1,m=3,x=1}\n{s=3,a=1,m=3,x=1}\n{s=4,a=1,m=3,x=1}\n{s=5,a=1,m=3,x=1}\n{s=1,a=2,m=3,x=1}\n{s=2,a=2,m=3,x=1}\n{s=3,a=2,m=3,x=1}\n{s=4,a=2,m=3,x=1}\n{s=5,a=2,m=3,x=1}\n{s=1,a=3,m=3,x=1}\n{s=2,a=3,m=3,x=1}\n{s=3,a=3,m=3,x=1}\n{s=4,a=3,m=3,x=1}\n{s=5,a=3,m=3,x=1}\n{s=1,a=4,m=3,x=1}\n{s=2,a=4,m=3,x=1}\n{s=3,a=4,m=3,x=1}\n{s=4,a=4,m=3,x=1}\n{s=5,a=4,m=3,x=1}\n{s=1,a=5,m=3,x=1}\n{s=2,a=5,m=3,x=1}\n{s=3,a=5,m=3,x=1}\n{s=4,a=5,m=3,x=1}\n{s=5,a=5,m=3,x=1}\n{s=1,a=1,m=4,x=1}\n{s=2,a=1,m=4,x=1}\n{s=3,a=1,m=4,x=1}\n{s=4,a=1,m=4,x=1}\n{s=5,a=1,m=4,x=1}\n{s=1,a=2,m=4,x=1}\n{s=2,a=2,m=4,x=1}\n{s=3,a=2,m=4,x=1}\n{s=4,a=2,m=4,x=1}\n{s=5,a=2,m=4,x=1}\n{s=1,a=3,m=4,x=1}\n{s=2,a=3,m=4,x=1}\n{s=3,a=3,m=4,x=1}\n{s=4,a=3,m=4,x=1}\n{s=5,a=3,m=4,x=1}\n{s=1,a=4,m=4,x=1}\n{s=2,a=4,m=4,x=1}\n{s=3,a=4,m=4,x=1}\n{s=4,a=4,m=4,x=1}\n{s=5,a=4,m=4,x=1}\n{s=1,a=5,m=4,x=1}\n{s=2,a=5,m=4,x=1}\n{s=3,a=5,m=4,x=1}\n{s=4,a=5,m=4,x=1}\n{s=5,a=5,m=4,x=1}\n{s=1,a=1,m=5,x=1}\n{s=2,a=1,m=5,x=1}\n{s=3,a=1,m=5,x=1}\n{s=4,a=1,m=5,x=1}\n{s=5,a=1,m=5,x=1}\n{s=1,a=2,m=5,x=1}\n{s=2,a=2,m=5,x=1}\n{s=3,a=2,m=5,x=1}\n{s=4,a=2,m=5,x=1}\n{s=5,a=2,m=5,x=1}\n{s=1,a=3,m=5,x=1}\n{s=2,a=3,m=5,x=1}\n{s=3,a=3,m=5,x=1}\n{s=4,a=3,m=5,x=1}\n{s=5,a=3,m=5,x=1}\n{s=1,a=4,m=5,x=1}\n{s=2,a=4,m=5,x=1}\n{s=3,a=4,m=5,x=1}\n{s=4,a=4,m=5,x=1}\n{s=5,a=4,m=5,x=1}\n{s=1,a=5,m=5,x=1}\n{s=2,a=5,m=5,x=1}\n{s=3,a=5,m=5,x=1}\n{s=4,a=5,m=5,x=1}\n{s=5,a=5,m=5,x=1}\n{s=1,a=1,m=1,x=2}\n{s=2,a=1,m=1,x=2}\n{s=3,a=1,m=1,x=2}\n{s=4,a=1,m=1,x=2}\n{s=5,a=1,m=1,x=2}\n{s=1,a=2,m=1,x=2}\n{s=2,a=2,m=1,x=2}\n{s=3,a=2,m=1,x=2}\n{s=4,a=2,m=1,x=2}\n{s=5,a=2,m=1,x=2}\n{s=1,a=3,m=1,x=2}\n{s=2,a=3,m=1,x=2}\n{s=3,a=3,m=1,x=2}\n{s=4,a=3,m=1,x=2}\n{s=5,a=3,m=1,x=2}\n{s=1,a=4,m=1,x=2}\n{s=2,a=4,m=1,x=2}\n{s=3,a=4,m=1,x=2}\n{s=4,a=4,m=1,x=2}\n{s=5,a=4,m=1,x=2}\n{s=1,a=5,m=1,x=2}\n{s=2,a=5,m=1,x=2}\n{s=3,a=5,m=1,x=2}\n{s=4,a=5,m=1,x=2}\n{s=5,a=5,m=1,x=2}\n{s=1,a=1,m=2,x=2}\n{s=2,a=1,m=2,x=2}\n{s=3,a=1,m=2,x=2}\n{s=4,a=1,m=2,x=2}\n{s=5,a=1,m=2,x=2}\n{s=1,a=2,m=2,x=2}\n{s=2,a=2,m=2,x=2}\n{s=3,a=2,m=2,x=2}\n{s=4,a=2,m=2,x=2}\n{s=5,a=2,m=2,x=2}\n{s=1,a=3,m=2,x=2}\n{s=2,a=3,m=2,x=2}\n{s=3,a=3,m=2,x=2}\n{s=4,a=3,m=2,x=2}\n{s=5,a=3,m=2,x=2}\n{s=1,a=4,m=2,x=2}\n{s=2,a=4,m=2,x=2}\n{s=3,a=4,m=2,x=2}\n{s=4,a=4,m=2,x=2}\n{s=5,a=4,m=2,x=2}\n{s=1,a=5,m=2,x=2}\n{s=2,a=5,m=2,x=2}\n{s=3,a=5,m=2,x=2}\n{s=4,a=5,m=2,x=2}\n{s=5,a=5,m=2,x=2}\n{s=1,a=1,m=3,x=2}\n{s=2,a=1,m=3,x=2}\n{s=3,a=1,m=3,x=2}\n{s=4,a=1,m=3,x=2}\n{s=5,a=1,m=3,x=2}\n{s=1,a=2,m=3,x=2}\n{s=2,a=2,m=3,x=2}\n{s=3,a=2,m=3,x=2}\n{s=4,a=2,m=3,x=2}\n{s=5,a=2,m=3,x=2}\n{s=1,a=3,m=3,x=2}\n{s=2,a=3,m=3,x=2}\n{s=3,a=3,m=3,x=2}\n{s=4,a=3,m=3,x=2}\n{s=5,a=3,m=3,x=2}\n{s=1,a=4,m=3,x=2}\n{s=2,a=4,m=3,x=2}\n{s=3,a=4,m=3,x=2}\n{s=4,a=4,m=3,x=2}\n{s=5,a=4,m=3,x=2}\n{s=1,a=5,m=3,x=2}\n{s=2,a=5,m=3,x=2}\n{s=3,a=5,m=3,x=2}\n{s=4,a=5,m=3,x=2}\n{s=5,a=5,m=3,x=2}\n{s=1,a=1,m=4,x=2}\n{s=2,a=1,m=4,x=2}\n{s=3,a=1,m=4,x=2}\n{s=4,a=1,m=4,x=2}\n{s=5,a=1,m=4,x=2}\n{s=1,a=2,m=4,x=2}\n{s=2,a=2,m=4,x=2}\n{s=3,a=2,m=4,x=2}\n{s=4,a=2,m=4,x=2}\n{s=5,a=2,m=4,x=2}\n{s=1,a=3,m=4,x=2}\n{s=2,a=3,m=4,x=2}\n{s=3,a=3,m=4,x=2}\n{s=4,a=3,m=4,x=2}\n{s=5,a=3,m=4,x=2}\n{s=1,a=4,m=4,x=2}\n{s=2,a=4,m=4,x=2}\n{s=3,a=4,m=4,x=2}\n{s=4,a=4,m=4,x=2}\n{s=5,a=4,m=4,x=2}\n{s=1,a=5,m=4,x=2}\n{s=2,a=5,m=4,x=2}\n{s=3,a=5,m=4,x=2}\n{s=4,a=5,m=4,x=2}\n{s=5,a=5,m=4,x=2}\n{s=1,a=1,m=5,x=2}\n{s=2,a=1,m=5,x=2}\n{s=3,a=1,m=5,x=2}\n{s=4,a=1,m=5,x=2}\n{s=5,a=1,m=5,x=2}\n{s=1,a=2,m=5,x=2}\n{s=2,a=2,m=5,x=2}\n{s=3,a=2,m=5,x=2}\n{s=4,a=2,m=5,x=2}\n{s=5,a=2,m=5,x=2}\n{s=1,a=3,m=5,x=2}\n{s=2,a=3,m=5,x=2}\n{s=3,a=3,m=5,x=2}\n{s=4,a=3,m=5,x=2}\n{s=5,a=3,m=5,x=2}\n{s=1,a=4,m=5,x=2}\n{s=2,a=4,m=5,x=2}\n{s=3,a=4,m=5,x=2}\n{s=4,a=4,m=5,x=2}\n{s=5,a=4,m=5,x=2}\n{s=1,a=5,m=5,x=2}\n{s=2,a=5,m=5,x=2}\n{s=3,a=5,m=5,x=2}\n{s=4,a=5,m=5,x=2}\n{s=5,a=5,m=5,x=2}\n{s=1,a=1,m=1,x=3}\n{s=2,a=1,m=1,x=3}\n{s=3,a=1,m=1,x=3}\n{s=4,a=1,m=1,x=3}\n{s=5,a=1,m=1,x=3}\n{s=1,a=2,m=1,x=3}\n{s=2,a=2,m=1,x=3}\n{s=3,a=2,m=1,x=3}\n{s=4,a=2,m=1,x=3}\n{s=5,a=2,m=1,x=3}\n{s=1,a=3,m=1,x=3}\n{s=2,a=3,m=1,x=3}\n{s=3,a=3,m=1,x=3}\n{s=4,a=3,m=1,x=3}\n{s=5,a=3,m=1,x=3}\n{s=1,a=4,m=1,x=3}\n{s=2,a=4,m=1,x=3}\n{s=3,a=4,m=1,x=3}\n{s=4,a=4,m=1,x=3}\n{s=5,a=4,m=1,x=3}\n{s=1,a=5,m=1,x=3}\n{s=2,a=5,m=1,x=3}\n{s=3,a=5,m=1,x=3}\n{s=4,a=5,m=1,x=3}\n{s=5,a=5,m=1,x=3}\n{s=1,a=1,m=2,x=3}\n{s=2,a=1,m=2,x=3}\n{s=3,a=1,m=2,x=3}\n{s=4,a=1,m=2,x=3}\n{s=5,a=1,m=2,x=3}\n{s=1,a=2,m=2,x=3}\n{s=2,a=2,m=2,x=3}\n{s=3,a=2,m=2,x=3}\n{s=4,a=2,m=2,x=3}\n{s=5,a=2,m=2,x=3}\n{s=1,a=3,m=2,x=3}\n{s=2,a=3,m=2,x=3}\n{s=3,a=3,m=2,x=3}\n{s=4,a=3,m=2,x=3}\n{s=5,a=3,m=2,x=3}\n{s=1,a=4,m=2,x=3}\n{s=2,a=4,m=2,x=3}\n{s=3,a=4,m=2,x=3}\n{s=4,a=4,m=2,x=3}\n{s=5,a=4,m=2,x=3}\n{s=1,a=5,m=2,x=3}\n{s=2,a=5,m=2,x=3}\n{s=3,a=5,m=2,x=3}\n{s=4,a=5,m=2,x=3}\n{s=5,a=5,m=2,x=3}\n{s=1,a=1,m=3,x=3}\n{s=2,a=1,m=3,x=3}\n{s=3,a=1,m=3,x=3}\n{s=4,a=1,m=3,x=3}\n{s=5,a=1,m=3,x=3}\n{s=1,a=2,m=3,x=3}\n{s=2,a=2,m=3,x=3}\n{s=3,a=2,m=3,x=3}\n{s=4,a=2,m=3,x=3}\n{s=5,a=2,m=3,x=3}\n{s=1,a=3,m=3,x=3}\n{s=2,a=3,m=3,x=3}\n{s=3,a=3,m=3,x=3}\n{s=4,a=3,m=3,x=3}\n{s=5,a=3,m=3,x=3}\n{s=1,a=4,m=3,x=3}\n{s=2,a=4,m=3,x=3}\n{s=3,a=4,m=3,x=3}\n{s=4,a=4,m=3,x=3}\n{s=5,a=4,m=3,x=3}\n{s=1,a=5,m=3,x=3}\n{s=2,a=5,m=3,x=3}\n{s=3,a=5,m=3,x=3}\n{s=4,a=5,m=3,x=3}\n{s=5,a=5,m=3,x=3}\n{s=1,a=1,m=4,x=3}\n{s=2,a=1,m=4,x=3}\n{s=3,a=1,m=4,x=3}\n{s=4,a=1,m=4,x=3}\n{s=5,a=1,m=4,x=3}\n{s=1,a=2,m=4,x=3}\n{s=2,a=2,m=4,x=3}\n{s=3,a=2,m=4,x=3}\n{s=4,a=2,m=4,x=3}\n{s=5,a=2,m=4,x=3}\n{s=1,a=3,m=4,x=3}\n{s=2,a=3,m=4,x=3}\n{s=3,a=3,m=4,x=3}\n{s=4,a=3,m=4,x=3}\n{s=5,a=3,m=4,x=3}\n{s=1,a=4,m=4,x=3}\n{s=2,a=4,m=4,x=3}\n{s=3,a=4,m=4,x=3}\n{s=4,a=4,m=4,x=3}\n{s=5,a=4,m=4,x=3}\n{s=1,a=5,m=4,x=3}\n{s=2,a=5,m=4,x=3}\n{s=3,a=5,m=4,x=3}\n{s=4,a=5,m=4,x=3}\n{s=5,a=5,m=4,x=3}\n{s=1,a=1,m=5,x=3}\n{s=2,a=1,m=5,x=3}\n{s=3,a=1,m=5,x=3}\n{s=4,a=1,m=5,x=3}\n{s=5,a=1,m=5,x=3}\n{s=1,a=2,m=5,x=3}\n{s=2,a=2,m=5,x=3}\n{s=3,a=2,m=5,x=3}\n{s=4,a=2,m=5,x=3}\n{s=5,a=2,m=5,x=3}\n{s=1,a=3,m=5,x=3}\n{s=2,a=3,m=5,x=3}\n{s=3,a=3,m=5,x=3}\n{s=4,a=3,m=5,x=3}\n{s=5,a=3,m=5,x=3}\n{s=1,a=4,m=5,x=3}\n{s=2,a=4,m=5,x=3}\n{s=3,a=4,m=5,x=3}\n{s=4,a=4,m=5,x=3}\n{s=5,a=4,m=5,x=3}\n{s=1,a=5,m=5,x=3}\n{s=2,a=5,m=5,x=3}\n{s=3,a=5,m=5,x=3}\n{s=4,a=5,m=5,x=3}\n{s=5,a=5,m=5,x=3}\n{s=1,a=1,m=1,x=4}\n{s=2,a=1,m=1,x=4}\n{s=3,a=1,m=1,x=4}\n{s=4,a=1,m=1,x=4}\n{s=5,a=1,m=1,x=4}\n{s=1,a=2,m=1,x=4}\n{s=2,a=2,m=1,x=4}\n{s=3,a=2,m=1,x=4}\n{s=4,a=2,m=1,x=4}\n{s=5,a=2,m=1,x=4}\n{s=1,a=3,m=1,x=4}\n{s=2,a=3,m=1,x=4}\n{s=3,a=3,m=1,x=4}\n{s=4,a=3,m=1,x=4}\n{s=5,a=3,m=1,x=4}\n{s=1,a=4,m=1,x=4}\n{s=2,a=4,m=1,x=4}\n{s=3,a=4,m=1,x=4}\n{s=4,a=4,m=1,x=4}\n{s=5,a=4,m=1,x=4}\n{s=1,a=5,m=1,x=4}\n{s=2,a=5,m=1,x=4}\n{s=3,a=5,m=1,x=4}\n{s=4,a=5,m=1,x=4}\n{s=5,a=5,m=1,x=4}\n{s=1,a=1,m=2,x=4}\n{s=2,a=1,m=2,x=4}\n{s=3,a=1,m=2,x=4}\n{s=4,a=1,m=2,x=4}\n{s=5,a=1,m=2,x=4}\n{s=1,a=2,m=2,x=4}\n{s=2,a=2,m=2,x=4}\n{s=3,a=2,m=2,x=4}\n{s=4,a=2,m=2,x=4}\n{s=5,a=2,m=2,x=4}\n{s=1,a=3,m=2,x=4}\n{s=2,a=3,m=2,x=4}\n{s=3,a=3,m=2,x=4}\n{s=4,a=3,m=2,x=4}\n{s=5,a=3,m=2,x=4}\n{s=1,a=4,m=2,x=4}\n{s=2,a=4,m=2,x=4}\n{s=3,a=4,m=2,x=4}\n{s=4,a=4,m=2,x=4}\n{s=5,a=4,m=2,x=4}\n{s=1,a=5,m=2,x=4}\n{s=2,a=5,m=2,x=4}\n{s=3,a=5,m=2,x=4}\n{s=4,a=5,m=2,x=4}\n{s=5,a=5,m=2,x=4}\n{s=1,a=1,m=3,x=4}\n{s=2,a=1,m=3,x=4}\n{s=3,a=1,m=3,x=4}\n{s=4,a=1,m=3,x=4}\n{s=5,a=1,m=3,x=4}\n{s=1,a=2,m=3,x=4}\n{s=2,a=2,m=3,x=4}\n{s=3,a=2,m=3,x=4}\n{s=4,a=2,m=3,x=4}\n{s=5,a=2,m=3,x=4}\n{s=1,a=3,m=3,x=4}\n{s=2,a=3,m=3,x=4}\n{s=3,a=3,m=3,x=4}\n{s=4,a=3,m=3,x=4}\n{s=5,a=3,m=3,x=4}\n{s=1,a=4,m=3,x=4}\n{s=2,a=4,m=3,x=4}\n{s=3,a=4,m=3,x=4}\n{s=4,a=4,m=3,x=4}\n{s=5,a=4,m=3,x=4}\n{s=1,a=5,m=3,x=4}\n{s=2,a=5,m=3,x=4}\n{s=3,a=5,m=3,x=4}\n{s=4,a=5,m=3,x=4}\n{s=5,a=5,m=3,x=4}\n{s=1,a=1,m=4,x=4}\n{s=2,a=1,m=4,x=4}\n{s=3,a=1,m=4,x=4}\n{s=4,a=1,m=4,x=4}\n{s=5,a=1,m=4,x=4}\n{s=1,a=2,m=4,x=4}\n{s=2,a=2,m=4,x=4}\n{s=3,a=2,m=4,x=4}\n{s=4,a=2,m=4,x=4}\n{s=5,a=2,m=4,x=4}\n{s=1,a=3,m=4,x=4}\n{s=2,a=3,m=4,x=4}\n{s=3,a=3,m=4,x=4}\n{s=4,a=3,m=4,x=4}\n{s=5,a=3,m=4,x=4}\n{s=1,a=4,m=4,x=4}\n{s=2,a=4,m=4,x=4}\n{s=3,a=4,m=4,x=4}\n{s=4,a=4,m=4,x=4}\n{s=5,a=4,m=4,x=4}\n{s=1,a=5,m=4,x=4}\n{s=2,a=5,m=4,x=4}\n{s=3,a=5,m=4,x=4}\n{s=4,a=5,m=4,x=4}\n{s=5,a=5,m=4,x=4}\n{s=1,a=1,m=5,x=4}\n{s=2,a=1,m=5,x=4}\n{s=3,a=1,m=5,x=4}\n{s=4,a=1,m=5,x=4}\n{s=5,a=1,m=5,x=4}\n{s=1,a=2,m=5,x=4}\n{s=2,a=2,m=5,x=4}\n{s=3,a=2,m=5,x=4}\n{s=4,a=2,m=5,x=4}\n{s=5,a=2,m=5,x=4}\n{s=1,a=3,m=5,x=4}\n{s=2,a=3,m=5,x=4}\n{s=3,a=3,m=5,x=4}\n{s=4,a=3,m=5,x=4}\n{s=5,a=3,m=5,x=4}\n{s=1,a=4,m=5,x=4}\n{s=2,a=4,m=5,x=4}\n{s=3,a=4,m=5,x=4}\n{s=4,a=4,m=5,x=4}\n{s=5,a=4,m=5,x=4}\n{s=1,a=5,m=5,x=4}\n{s=2,a=5,m=5,x=4}\n{s=3,a=5,m=5,x=4}\n{s=4,a=5,m=5,x=4}\n{s=5,a=5,m=5,x=4}\n{s=1,a=1,m=1,x=5}\n{s=2,a=1,m=1,x=5}\n{s=3,a=1,m=1,x=5}\n{s=4,a=1,m=1,x=5}\n{s=5,a=1,m=1,x=5}\n{s=1,a=2,m=1,x=5}\n{s=2,a=2,m=1,x=5}\n{s=3,a=2,m=1,x=5}\n{s=4,a=2,m=1,x=5}\n{s=5,a=2,m=1,x=5}\n{s=1,a=3,m=1,x=5}\n{s=2,a=3,m=1,x=5}\n{s=3,a=3,m=1,x=5}\n{s=4,a=3,m=1,x=5}\n{s=5,a=3,m=1,x=5}\n{s=1,a=4,m=1,x=5}\n{s=2,a=4,m=1,x=5}\n{s=3,a=4,m=1,x=5}\n{s=4,a=4,m=1,x=5}\n{s=5,a=4,m=1,x=5}\n{s=1,a=5,m=1,x=5}\n{s=2,a=5,m=1,x=5}\n{s=3,a=5,m=1,x=5}\n{s=4,a=5,m=1,x=5}\n{s=5,a=5,m=1,x=5}\n{s=1,a=1,m=2,x=5}\n{s=2,a=1,m=2,x=5}\n{s=3,a=1,m=2,x=5}\n{s=4,a=1,m=2,x=5}\n{s=5,a=1,m=2,x=5}\n{s=1,a=2,m=2,x=5}\n{s=2,a=2,m=2,x=5}\n{s=3,a=2,m=2,x=5}\n{s=4,a=2,m=2,x=5}\n{s=5,a=2,m=2,x=5}\n{s=1,a=3,m=2,x=5}\n{s=2,a=3,m=2,x=5}\n{s=3,a=3,m=2,x=5}\n{s=4,a=3,m=2,x=5}\n{s=5,a=3,m=2,x=5}\n{s=1,a=4,m=2,x=5}\n{s=2,a=4,m=2,x=5}\n{s=3,a=4,m=2,x=5}\n{s=4,a=4,m=2,x=5}\n{s=5,a=4,m=2,x=5}\n{s=1,a=5,m=2,x=5}\n{s=2,a=5,m=2,x=5}\n{s=3,a=5,m=2,x=5}\n{s=4,a=5,m=2,x=5}\n{s=5,a=5,m=2,x=5}\n{s=1,a=1,m=3,x=5}\n{s=2,a=1,m=3,x=5}\n{s=3,a=1,m=3,x=5}\n{s=4,a=1,m=3,x=5}\n{s=5,a=1,m=3,x=5}\n{s=1,a=2,m=3,x=5}\n{s=2,a=2,m=3,x=5}\n{s=3,a=2,m=3,x=5}\n{s=4,a=2,m=3,x=5}\n{s=5,a=2,m=3,x=5}\n{s=1,a=3,m=3,x=5}\n{s=2,a=3,m=3,x=5}\n{s=3,a=3,m=3,x=5}\n{s=4,a=3,m=3,x=5}\n{s=5,a=3,m=3,x=5}\n{s=1,a=4,m=3,x=5}\n{s=2,a=4,m=3,x=5}\n{s=3,a=4,m=3,x=5}\n{s=4,a=4,m=3,x=5}\n{s=5,a=4,m=3,x=5}\n{s=1,a=5,m=3,x=5}\n{s=2,a=5,m=3,x=5}\n{s=3,a=5,m=3,x=5}\n{s=4,a=5,m=3,x=5}\n{s=5,a=5,m=3,x=5}\n{s=1,a=1,m=4,x=5}\n{s=2,a=1,m=4,x=5}\n{s=3,a=1,m=4,x=5}\n{s=4,a=1,m=4,x=5}\n{s=5,a=1,m=4,x=5}\n{s=1,a=2,m=4,x=5}\n{s=2,a=2,m=4,x=5}\n{s=3,a=2,m=4,x=5}\n{s=4,a=2,m=4,x=5}\n{s=5,a=2,m=4,x=5}\n{s=1,a=3,m=4,x=5}\n{s=2,a=3,m=4,x=5}\n{s=3,a=3,m=4,x=5}\n{s=4,a=3,m=4,x=5}\n{s=5,a=3,m=4,x=5}\n{s=1,a=4,m=4,x=5}\n{s=2,a=4,m=4,x=5}\n{s=3,a=4,m=4,x=5}\n{s=4,a=4,m=4,x=5}\n{s=5,a=4,m=4,x=5}\n{s=1,a=5,m=4,x=5}\n{s=2,a=5,m=4,x=5}\n{s=3,a=5,m=4,x=5}\n{s=4,a=5,m=4,x=5}\n{s=5,a=5,m=4,x=5}\n{s=1,a=1,m=5,x=5}\n{s=2,a=1,m=5,x=5}\n{s=3,a=1,m=5,x=5}\n{s=4,a=1,m=5,x=5}\n{s=5,a=1,m=5,x=5}\n{s=1,a=2,m=5,x=5}\n{s=2,a=2,m=5,x=5}\n{s=3,a=2,m=5,x=5}\n{s=4,a=2,m=5,x=5}\n{s=5,a=2,m=5,x=5}\n{s=1,a=3,m=5,x=5}\n{s=2,a=3,m=5,x=5}\n{s=3,a=3,m=5,x=5}\n{s=4,a=3,m=5,x=5}\n{s=5,a=3,m=5,x=5}\n{s=1,a=4,m=5,x=5}\n{s=2,a=4,m=5,x=5}\n{s=3,a=4,m=5,x=5}\n{s=4,a=4,m=5,x=5}\n{s=5,a=4,m=5,x=5}\n{s=1,a=5,m=5,x=5}\n{s=2,a=5,m=5,x=5}\n{s=3,a=5,m=5,x=5}\n{s=4,a=5,m=5,x=5}\n{s=5,a=5,m=5,x=5}",
+    "expected": "3456",
+    "label": "Independent truth-table routing of all 625 test items"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{x<3:lo,x>4:hi,m>2:A,R}\nlo{a<2:A,s>4:A,R}\nhi{m<5:lo,R}",
+    "expected": "276",
+    "label": "Independent enumeration of all 625 points",
+    "args": [
+      "--limit",
+      "5"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "in{x<1:R,m>5:R,a<3:left,s>2:A,R}\nleft{x>2:A,a>1:R,A}\n\n{s=1,a=1,m=1,x=1}\n{s=2,a=1,m=1,x=1}\n{s=3,a=1,m=1,x=1}\n{s=4,a=1,m=1,x=1}\n{s=5,a=1,m=1,x=1}\n{s=1,a=2,m=1,x=1}\n{s=2,a=2,m=1,x=1}\n{s=3,a=2,m=1,x=1}\n{s=4,a=2,m=1,x=1}\n{s=5,a=2,m=1,x=1}\n{s=1,a=3,m=1,x=1}\n{s=2,a=3,m=1,x=1}\n{s=3,a=3,m=1,x=1}\n{s=4,a=3,m=1,x=1}\n{s=5,a=3,m=1,x=1}\n{s=1,a=4,m=1,x=1}\n{s=2,a=4,m=1,x=1}\n{s=3,a=4,m=1,x=1}\n{s=4,a=4,m=1,x=1}\n{s=5,a=4,m=1,x=1}\n{s=1,a=5,m=1,x=1}\n{s=2,a=5,m=1,x=1}\n{s=3,a=5,m=1,x=1}\n{s=4,a=5,m=1,x=1}\n{s=5,a=5,m=1,x=1}\n{s=1,a=1,m=2,x=1}\n{s=2,a=1,m=2,x=1}\n{s=3,a=1,m=2,x=1}\n{s=4,a=1,m=2,x=1}\n{s=5,a=1,m=2,x=1}\n{s=1,a=2,m=2,x=1}\n{s=2,a=2,m=2,x=1}\n{s=3,a=2,m=2,x=1}\n{s=4,a=2,m=2,x=1}\n{s=5,a=2,m=2,x=1}\n{s=1,a=3,m=2,x=1}\n{s=2,a=3,m=2,x=1}\n{s=3,a=3,m=2,x=1}\n{s=4,a=3,m=2,x=1}\n{s=5,a=3,m=2,x=1}\n{s=1,a=4,m=2,x=1}\n{s=2,a=4,m=2,x=1}\n{s=3,a=4,m=2,x=1}\n{s=4,a=4,m=2,x=1}\n{s=5,a=4,m=2,x=1}\n{s=1,a=5,m=2,x=1}\n{s=2,a=5,m=2,x=1}\n{s=3,a=5,m=2,x=1}\n{s=4,a=5,m=2,x=1}\n{s=5,a=5,m=2,x=1}\n{s=1,a=1,m=3,x=1}\n{s=2,a=1,m=3,x=1}\n{s=3,a=1,m=3,x=1}\n{s=4,a=1,m=3,x=1}\n{s=5,a=1,m=3,x=1}\n{s=1,a=2,m=3,x=1}\n{s=2,a=2,m=3,x=1}\n{s=3,a=2,m=3,x=1}\n{s=4,a=2,m=3,x=1}\n{s=5,a=2,m=3,x=1}\n{s=1,a=3,m=3,x=1}\n{s=2,a=3,m=3,x=1}\n{s=3,a=3,m=3,x=1}\n{s=4,a=3,m=3,x=1}\n{s=5,a=3,m=3,x=1}\n{s=1,a=4,m=3,x=1}\n{s=2,a=4,m=3,x=1}\n{s=3,a=4,m=3,x=1}\n{s=4,a=4,m=3,x=1}\n{s=5,a=4,m=3,x=1}\n{s=1,a=5,m=3,x=1}\n{s=2,a=5,m=3,x=1}\n{s=3,a=5,m=3,x=1}\n{s=4,a=5,m=3,x=1}\n{s=5,a=5,m=3,x=1}\n{s=1,a=1,m=4,x=1}\n{s=2,a=1,m=4,x=1}\n{s=3,a=1,m=4,x=1}\n{s=4,a=1,m=4,x=1}\n{s=5,a=1,m=4,x=1}\n{s=1,a=2,m=4,x=1}\n{s=2,a=2,m=4,x=1}\n{s=3,a=2,m=4,x=1}\n{s=4,a=2,m=4,x=1}\n{s=5,a=2,m=4,x=1}\n{s=1,a=3,m=4,x=1}\n{s=2,a=3,m=4,x=1}\n{s=3,a=3,m=4,x=1}\n{s=4,a=3,m=4,x=1}\n{s=5,a=3,m=4,x=1}\n{s=1,a=4,m=4,x=1}\n{s=2,a=4,m=4,x=1}\n{s=3,a=4,m=4,x=1}\n{s=4,a=4,m=4,x=1}\n{s=5,a=4,m=4,x=1}\n{s=1,a=5,m=4,x=1}\n{s=2,a=5,m=4,x=1}\n{s=3,a=5,m=4,x=1}\n{s=4,a=5,m=4,x=1}\n{s=5,a=5,m=4,x=1}\n{s=1,a=1,m=5,x=1}\n{s=2,a=1,m=5,x=1}\n{s=3,a=1,m=5,x=1}\n{s=4,a=1,m=5,x=1}\n{s=5,a=1,m=5,x=1}\n{s=1,a=2,m=5,x=1}\n{s=2,a=2,m=5,x=1}\n{s=3,a=2,m=5,x=1}\n{s=4,a=2,m=5,x=1}\n{s=5,a=2,m=5,x=1}\n{s=1,a=3,m=5,x=1}\n{s=2,a=3,m=5,x=1}\n{s=3,a=3,m=5,x=1}\n{s=4,a=3,m=5,x=1}\n{s=5,a=3,m=5,x=1}\n{s=1,a=4,m=5,x=1}\n{s=2,a=4,m=5,x=1}\n{s=3,a=4,m=5,x=1}\n{s=4,a=4,m=5,x=1}\n{s=5,a=4,m=5,x=1}\n{s=1,a=5,m=5,x=1}\n{s=2,a=5,m=5,x=1}\n{s=3,a=5,m=5,x=1}\n{s=4,a=5,m=5,x=1}\n{s=5,a=5,m=5,x=1}\n{s=1,a=1,m=1,x=2}\n{s=2,a=1,m=1,x=2}\n{s=3,a=1,m=1,x=2}\n{s=4,a=1,m=1,x=2}\n{s=5,a=1,m=1,x=2}\n{s=1,a=2,m=1,x=2}\n{s=2,a=2,m=1,x=2}\n{s=3,a=2,m=1,x=2}\n{s=4,a=2,m=1,x=2}\n{s=5,a=2,m=1,x=2}\n{s=1,a=3,m=1,x=2}\n{s=2,a=3,m=1,x=2}\n{s=3,a=3,m=1,x=2}\n{s=4,a=3,m=1,x=2}\n{s=5,a=3,m=1,x=2}\n{s=1,a=4,m=1,x=2}\n{s=2,a=4,m=1,x=2}\n{s=3,a=4,m=1,x=2}\n{s=4,a=4,m=1,x=2}\n{s=5,a=4,m=1,x=2}\n{s=1,a=5,m=1,x=2}\n{s=2,a=5,m=1,x=2}\n{s=3,a=5,m=1,x=2}\n{s=4,a=5,m=1,x=2}\n{s=5,a=5,m=1,x=2}\n{s=1,a=1,m=2,x=2}\n{s=2,a=1,m=2,x=2}\n{s=3,a=1,m=2,x=2}\n{s=4,a=1,m=2,x=2}\n{s=5,a=1,m=2,x=2}\n{s=1,a=2,m=2,x=2}\n{s=2,a=2,m=2,x=2}\n{s=3,a=2,m=2,x=2}\n{s=4,a=2,m=2,x=2}\n{s=5,a=2,m=2,x=2}\n{s=1,a=3,m=2,x=2}\n{s=2,a=3,m=2,x=2}\n{s=3,a=3,m=2,x=2}\n{s=4,a=3,m=2,x=2}\n{s=5,a=3,m=2,x=2}\n{s=1,a=4,m=2,x=2}\n{s=2,a=4,m=2,x=2}\n{s=3,a=4,m=2,x=2}\n{s=4,a=4,m=2,x=2}\n{s=5,a=4,m=2,x=2}\n{s=1,a=5,m=2,x=2}\n{s=2,a=5,m=2,x=2}\n{s=3,a=5,m=2,x=2}\n{s=4,a=5,m=2,x=2}\n{s=5,a=5,m=2,x=2}\n{s=1,a=1,m=3,x=2}\n{s=2,a=1,m=3,x=2}\n{s=3,a=1,m=3,x=2}\n{s=4,a=1,m=3,x=2}\n{s=5,a=1,m=3,x=2}\n{s=1,a=2,m=3,x=2}\n{s=2,a=2,m=3,x=2}\n{s=3,a=2,m=3,x=2}\n{s=4,a=2,m=3,x=2}\n{s=5,a=2,m=3,x=2}\n{s=1,a=3,m=3,x=2}\n{s=2,a=3,m=3,x=2}\n{s=3,a=3,m=3,x=2}\n{s=4,a=3,m=3,x=2}\n{s=5,a=3,m=3,x=2}\n{s=1,a=4,m=3,x=2}\n{s=2,a=4,m=3,x=2}\n{s=3,a=4,m=3,x=2}\n{s=4,a=4,m=3,x=2}\n{s=5,a=4,m=3,x=2}\n{s=1,a=5,m=3,x=2}\n{s=2,a=5,m=3,x=2}\n{s=3,a=5,m=3,x=2}\n{s=4,a=5,m=3,x=2}\n{s=5,a=5,m=3,x=2}\n{s=1,a=1,m=4,x=2}\n{s=2,a=1,m=4,x=2}\n{s=3,a=1,m=4,x=2}\n{s=4,a=1,m=4,x=2}\n{s=5,a=1,m=4,x=2}\n{s=1,a=2,m=4,x=2}\n{s=2,a=2,m=4,x=2}\n{s=3,a=2,m=4,x=2}\n{s=4,a=2,m=4,x=2}\n{s=5,a=2,m=4,x=2}\n{s=1,a=3,m=4,x=2}\n{s=2,a=3,m=4,x=2}\n{s=3,a=3,m=4,x=2}\n{s=4,a=3,m=4,x=2}\n{s=5,a=3,m=4,x=2}\n{s=1,a=4,m=4,x=2}\n{s=2,a=4,m=4,x=2}\n{s=3,a=4,m=4,x=2}\n{s=4,a=4,m=4,x=2}\n{s=5,a=4,m=4,x=2}\n{s=1,a=5,m=4,x=2}\n{s=2,a=5,m=4,x=2}\n{s=3,a=5,m=4,x=2}\n{s=4,a=5,m=4,x=2}\n{s=5,a=5,m=4,x=2}\n{s=1,a=1,m=5,x=2}\n{s=2,a=1,m=5,x=2}\n{s=3,a=1,m=5,x=2}\n{s=4,a=1,m=5,x=2}\n{s=5,a=1,m=5,x=2}\n{s=1,a=2,m=5,x=2}\n{s=2,a=2,m=5,x=2}\n{s=3,a=2,m=5,x=2}\n{s=4,a=2,m=5,x=2}\n{s=5,a=2,m=5,x=2}\n{s=1,a=3,m=5,x=2}\n{s=2,a=3,m=5,x=2}\n{s=3,a=3,m=5,x=2}\n{s=4,a=3,m=5,x=2}\n{s=5,a=3,m=5,x=2}\n{s=1,a=4,m=5,x=2}\n{s=2,a=4,m=5,x=2}\n{s=3,a=4,m=5,x=2}\n{s=4,a=4,m=5,x=2}\n{s=5,a=4,m=5,x=2}\n{s=1,a=5,m=5,x=2}\n{s=2,a=5,m=5,x=2}\n{s=3,a=5,m=5,x=2}\n{s=4,a=5,m=5,x=2}\n{s=5,a=5,m=5,x=2}\n{s=1,a=1,m=1,x=3}\n{s=2,a=1,m=1,x=3}\n{s=3,a=1,m=1,x=3}\n{s=4,a=1,m=1,x=3}\n{s=5,a=1,m=1,x=3}\n{s=1,a=2,m=1,x=3}\n{s=2,a=2,m=1,x=3}\n{s=3,a=2,m=1,x=3}\n{s=4,a=2,m=1,x=3}\n{s=5,a=2,m=1,x=3}\n{s=1,a=3,m=1,x=3}\n{s=2,a=3,m=1,x=3}\n{s=3,a=3,m=1,x=3}\n{s=4,a=3,m=1,x=3}\n{s=5,a=3,m=1,x=3}\n{s=1,a=4,m=1,x=3}\n{s=2,a=4,m=1,x=3}\n{s=3,a=4,m=1,x=3}\n{s=4,a=4,m=1,x=3}\n{s=5,a=4,m=1,x=3}\n{s=1,a=5,m=1,x=3}\n{s=2,a=5,m=1,x=3}\n{s=3,a=5,m=1,x=3}\n{s=4,a=5,m=1,x=3}\n{s=5,a=5,m=1,x=3}\n{s=1,a=1,m=2,x=3}\n{s=2,a=1,m=2,x=3}\n{s=3,a=1,m=2,x=3}\n{s=4,a=1,m=2,x=3}\n{s=5,a=1,m=2,x=3}\n{s=1,a=2,m=2,x=3}\n{s=2,a=2,m=2,x=3}\n{s=3,a=2,m=2,x=3}\n{s=4,a=2,m=2,x=3}\n{s=5,a=2,m=2,x=3}\n{s=1,a=3,m=2,x=3}\n{s=2,a=3,m=2,x=3}\n{s=3,a=3,m=2,x=3}\n{s=4,a=3,m=2,x=3}\n{s=5,a=3,m=2,x=3}\n{s=1,a=4,m=2,x=3}\n{s=2,a=4,m=2,x=3}\n{s=3,a=4,m=2,x=3}\n{s=4,a=4,m=2,x=3}\n{s=5,a=4,m=2,x=3}\n{s=1,a=5,m=2,x=3}\n{s=2,a=5,m=2,x=3}\n{s=3,a=5,m=2,x=3}\n{s=4,a=5,m=2,x=3}\n{s=5,a=5,m=2,x=3}\n{s=1,a=1,m=3,x=3}\n{s=2,a=1,m=3,x=3}\n{s=3,a=1,m=3,x=3}\n{s=4,a=1,m=3,x=3}\n{s=5,a=1,m=3,x=3}\n{s=1,a=2,m=3,x=3}\n{s=2,a=2,m=3,x=3}\n{s=3,a=2,m=3,x=3}\n{s=4,a=2,m=3,x=3}\n{s=5,a=2,m=3,x=3}\n{s=1,a=3,m=3,x=3}\n{s=2,a=3,m=3,x=3}\n{s=3,a=3,m=3,x=3}\n{s=4,a=3,m=3,x=3}\n{s=5,a=3,m=3,x=3}\n{s=1,a=4,m=3,x=3}\n{s=2,a=4,m=3,x=3}\n{s=3,a=4,m=3,x=3}\n{s=4,a=4,m=3,x=3}\n{s=5,a=4,m=3,x=3}\n{s=1,a=5,m=3,x=3}\n{s=2,a=5,m=3,x=3}\n{s=3,a=5,m=3,x=3}\n{s=4,a=5,m=3,x=3}\n{s=5,a=5,m=3,x=3}\n{s=1,a=1,m=4,x=3}\n{s=2,a=1,m=4,x=3}\n{s=3,a=1,m=4,x=3}\n{s=4,a=1,m=4,x=3}\n{s=5,a=1,m=4,x=3}\n{s=1,a=2,m=4,x=3}\n{s=2,a=2,m=4,x=3}\n{s=3,a=2,m=4,x=3}\n{s=4,a=2,m=4,x=3}\n{s=5,a=2,m=4,x=3}\n{s=1,a=3,m=4,x=3}\n{s=2,a=3,m=4,x=3}\n{s=3,a=3,m=4,x=3}\n{s=4,a=3,m=4,x=3}\n{s=5,a=3,m=4,x=3}\n{s=1,a=4,m=4,x=3}\n{s=2,a=4,m=4,x=3}\n{s=3,a=4,m=4,x=3}\n{s=4,a=4,m=4,x=3}\n{s=5,a=4,m=4,x=3}\n{s=1,a=5,m=4,x=3}\n{s=2,a=5,m=4,x=3}\n{s=3,a=5,m=4,x=3}\n{s=4,a=5,m=4,x=3}\n{s=5,a=5,m=4,x=3}\n{s=1,a=1,m=5,x=3}\n{s=2,a=1,m=5,x=3}\n{s=3,a=1,m=5,x=3}\n{s=4,a=1,m=5,x=3}\n{s=5,a=1,m=5,x=3}\n{s=1,a=2,m=5,x=3}\n{s=2,a=2,m=5,x=3}\n{s=3,a=2,m=5,x=3}\n{s=4,a=2,m=5,x=3}\n{s=5,a=2,m=5,x=3}\n{s=1,a=3,m=5,x=3}\n{s=2,a=3,m=5,x=3}\n{s=3,a=3,m=5,x=3}\n{s=4,a=3,m=5,x=3}\n{s=5,a=3,m=5,x=3}\n{s=1,a=4,m=5,x=3}\n{s=2,a=4,m=5,x=3}\n{s=3,a=4,m=5,x=3}\n{s=4,a=4,m=5,x=3}\n{s=5,a=4,m=5,x=3}\n{s=1,a=5,m=5,x=3}\n{s=2,a=5,m=5,x=3}\n{s=3,a=5,m=5,x=3}\n{s=4,a=5,m=5,x=3}\n{s=5,a=5,m=5,x=3}\n{s=1,a=1,m=1,x=4}\n{s=2,a=1,m=1,x=4}\n{s=3,a=1,m=1,x=4}\n{s=4,a=1,m=1,x=4}\n{s=5,a=1,m=1,x=4}\n{s=1,a=2,m=1,x=4}\n{s=2,a=2,m=1,x=4}\n{s=3,a=2,m=1,x=4}\n{s=4,a=2,m=1,x=4}\n{s=5,a=2,m=1,x=4}\n{s=1,a=3,m=1,x=4}\n{s=2,a=3,m=1,x=4}\n{s=3,a=3,m=1,x=4}\n{s=4,a=3,m=1,x=4}\n{s=5,a=3,m=1,x=4}\n{s=1,a=4,m=1,x=4}\n{s=2,a=4,m=1,x=4}\n{s=3,a=4,m=1,x=4}\n{s=4,a=4,m=1,x=4}\n{s=5,a=4,m=1,x=4}\n{s=1,a=5,m=1,x=4}\n{s=2,a=5,m=1,x=4}\n{s=3,a=5,m=1,x=4}\n{s=4,a=5,m=1,x=4}\n{s=5,a=5,m=1,x=4}\n{s=1,a=1,m=2,x=4}\n{s=2,a=1,m=2,x=4}\n{s=3,a=1,m=2,x=4}\n{s=4,a=1,m=2,x=4}\n{s=5,a=1,m=2,x=4}\n{s=1,a=2,m=2,x=4}\n{s=2,a=2,m=2,x=4}\n{s=3,a=2,m=2,x=4}\n{s=4,a=2,m=2,x=4}\n{s=5,a=2,m=2,x=4}\n{s=1,a=3,m=2,x=4}\n{s=2,a=3,m=2,x=4}\n{s=3,a=3,m=2,x=4}\n{s=4,a=3,m=2,x=4}\n{s=5,a=3,m=2,x=4}\n{s=1,a=4,m=2,x=4}\n{s=2,a=4,m=2,x=4}\n{s=3,a=4,m=2,x=4}\n{s=4,a=4,m=2,x=4}\n{s=5,a=4,m=2,x=4}\n{s=1,a=5,m=2,x=4}\n{s=2,a=5,m=2,x=4}\n{s=3,a=5,m=2,x=4}\n{s=4,a=5,m=2,x=4}\n{s=5,a=5,m=2,x=4}\n{s=1,a=1,m=3,x=4}\n{s=2,a=1,m=3,x=4}\n{s=3,a=1,m=3,x=4}\n{s=4,a=1,m=3,x=4}\n{s=5,a=1,m=3,x=4}\n{s=1,a=2,m=3,x=4}\n{s=2,a=2,m=3,x=4}\n{s=3,a=2,m=3,x=4}\n{s=4,a=2,m=3,x=4}\n{s=5,a=2,m=3,x=4}\n{s=1,a=3,m=3,x=4}\n{s=2,a=3,m=3,x=4}\n{s=3,a=3,m=3,x=4}\n{s=4,a=3,m=3,x=4}\n{s=5,a=3,m=3,x=4}\n{s=1,a=4,m=3,x=4}\n{s=2,a=4,m=3,x=4}\n{s=3,a=4,m=3,x=4}\n{s=4,a=4,m=3,x=4}\n{s=5,a=4,m=3,x=4}\n{s=1,a=5,m=3,x=4}\n{s=2,a=5,m=3,x=4}\n{s=3,a=5,m=3,x=4}\n{s=4,a=5,m=3,x=4}\n{s=5,a=5,m=3,x=4}\n{s=1,a=1,m=4,x=4}\n{s=2,a=1,m=4,x=4}\n{s=3,a=1,m=4,x=4}\n{s=4,a=1,m=4,x=4}\n{s=5,a=1,m=4,x=4}\n{s=1,a=2,m=4,x=4}\n{s=2,a=2,m=4,x=4}\n{s=3,a=2,m=4,x=4}\n{s=4,a=2,m=4,x=4}\n{s=5,a=2,m=4,x=4}\n{s=1,a=3,m=4,x=4}\n{s=2,a=3,m=4,x=4}\n{s=3,a=3,m=4,x=4}\n{s=4,a=3,m=4,x=4}\n{s=5,a=3,m=4,x=4}\n{s=1,a=4,m=4,x=4}\n{s=2,a=4,m=4,x=4}\n{s=3,a=4,m=4,x=4}\n{s=4,a=4,m=4,x=4}\n{s=5,a=4,m=4,x=4}\n{s=1,a=5,m=4,x=4}\n{s=2,a=5,m=4,x=4}\n{s=3,a=5,m=4,x=4}\n{s=4,a=5,m=4,x=4}\n{s=5,a=5,m=4,x=4}\n{s=1,a=1,m=5,x=4}\n{s=2,a=1,m=5,x=4}\n{s=3,a=1,m=5,x=4}\n{s=4,a=1,m=5,x=4}\n{s=5,a=1,m=5,x=4}\n{s=1,a=2,m=5,x=4}\n{s=2,a=2,m=5,x=4}\n{s=3,a=2,m=5,x=4}\n{s=4,a=2,m=5,x=4}\n{s=5,a=2,m=5,x=4}\n{s=1,a=3,m=5,x=4}\n{s=2,a=3,m=5,x=4}\n{s=3,a=3,m=5,x=4}\n{s=4,a=3,m=5,x=4}\n{s=5,a=3,m=5,x=4}\n{s=1,a=4,m=5,x=4}\n{s=2,a=4,m=5,x=4}\n{s=3,a=4,m=5,x=4}\n{s=4,a=4,m=5,x=4}\n{s=5,a=4,m=5,x=4}\n{s=1,a=5,m=5,x=4}\n{s=2,a=5,m=5,x=4}\n{s=3,a=5,m=5,x=4}\n{s=4,a=5,m=5,x=4}\n{s=5,a=5,m=5,x=4}\n{s=1,a=1,m=1,x=5}\n{s=2,a=1,m=1,x=5}\n{s=3,a=1,m=1,x=5}\n{s=4,a=1,m=1,x=5}\n{s=5,a=1,m=1,x=5}\n{s=1,a=2,m=1,x=5}\n{s=2,a=2,m=1,x=5}\n{s=3,a=2,m=1,x=5}\n{s=4,a=2,m=1,x=5}\n{s=5,a=2,m=1,x=5}\n{s=1,a=3,m=1,x=5}\n{s=2,a=3,m=1,x=5}\n{s=3,a=3,m=1,x=5}\n{s=4,a=3,m=1,x=5}\n{s=5,a=3,m=1,x=5}\n{s=1,a=4,m=1,x=5}\n{s=2,a=4,m=1,x=5}\n{s=3,a=4,m=1,x=5}\n{s=4,a=4,m=1,x=5}\n{s=5,a=4,m=1,x=5}\n{s=1,a=5,m=1,x=5}\n{s=2,a=5,m=1,x=5}\n{s=3,a=5,m=1,x=5}\n{s=4,a=5,m=1,x=5}\n{s=5,a=5,m=1,x=5}\n{s=1,a=1,m=2,x=5}\n{s=2,a=1,m=2,x=5}\n{s=3,a=1,m=2,x=5}\n{s=4,a=1,m=2,x=5}\n{s=5,a=1,m=2,x=5}\n{s=1,a=2,m=2,x=5}\n{s=2,a=2,m=2,x=5}\n{s=3,a=2,m=2,x=5}\n{s=4,a=2,m=2,x=5}\n{s=5,a=2,m=2,x=5}\n{s=1,a=3,m=2,x=5}\n{s=2,a=3,m=2,x=5}\n{s=3,a=3,m=2,x=5}\n{s=4,a=3,m=2,x=5}\n{s=5,a=3,m=2,x=5}\n{s=1,a=4,m=2,x=5}\n{s=2,a=4,m=2,x=5}\n{s=3,a=4,m=2,x=5}\n{s=4,a=4,m=2,x=5}\n{s=5,a=4,m=2,x=5}\n{s=1,a=5,m=2,x=5}\n{s=2,a=5,m=2,x=5}\n{s=3,a=5,m=2,x=5}\n{s=4,a=5,m=2,x=5}\n{s=5,a=5,m=2,x=5}\n{s=1,a=1,m=3,x=5}\n{s=2,a=1,m=3,x=5}\n{s=3,a=1,m=3,x=5}\n{s=4,a=1,m=3,x=5}\n{s=5,a=1,m=3,x=5}\n{s=1,a=2,m=3,x=5}\n{s=2,a=2,m=3,x=5}\n{s=3,a=2,m=3,x=5}\n{s=4,a=2,m=3,x=5}\n{s=5,a=2,m=3,x=5}\n{s=1,a=3,m=3,x=5}\n{s=2,a=3,m=3,x=5}\n{s=3,a=3,m=3,x=5}\n{s=4,a=3,m=3,x=5}\n{s=5,a=3,m=3,x=5}\n{s=1,a=4,m=3,x=5}\n{s=2,a=4,m=3,x=5}\n{s=3,a=4,m=3,x=5}\n{s=4,a=4,m=3,x=5}\n{s=5,a=4,m=3,x=5}\n{s=1,a=5,m=3,x=5}\n{s=2,a=5,m=3,x=5}\n{s=3,a=5,m=3,x=5}\n{s=4,a=5,m=3,x=5}\n{s=5,a=5,m=3,x=5}\n{s=1,a=1,m=4,x=5}\n{s=2,a=1,m=4,x=5}\n{s=3,a=1,m=4,x=5}\n{s=4,a=1,m=4,x=5}\n{s=5,a=1,m=4,x=5}\n{s=1,a=2,m=4,x=5}\n{s=2,a=2,m=4,x=5}\n{s=3,a=2,m=4,x=5}\n{s=4,a=2,m=4,x=5}\n{s=5,a=2,m=4,x=5}\n{s=1,a=3,m=4,x=5}\n{s=2,a=3,m=4,x=5}\n{s=3,a=3,m=4,x=5}\n{s=4,a=3,m=4,x=5}\n{s=5,a=3,m=4,x=5}\n{s=1,a=4,m=4,x=5}\n{s=2,a=4,m=4,x=5}\n{s=3,a=4,m=4,x=5}\n{s=4,a=4,m=4,x=5}\n{s=5,a=4,m=4,x=5}\n{s=1,a=5,m=4,x=5}\n{s=2,a=5,m=4,x=5}\n{s=3,a=5,m=4,x=5}\n{s=4,a=5,m=4,x=5}\n{s=5,a=5,m=4,x=5}\n{s=1,a=1,m=5,x=5}\n{s=2,a=1,m=5,x=5}\n{s=3,a=1,m=5,x=5}\n{s=4,a=1,m=5,x=5}\n{s=5,a=1,m=5,x=5}\n{s=1,a=2,m=5,x=5}\n{s=2,a=2,m=5,x=5}\n{s=3,a=2,m=5,x=5}\n{s=4,a=2,m=5,x=5}\n{s=5,a=2,m=5,x=5}\n{s=1,a=3,m=5,x=5}\n{s=2,a=3,m=5,x=5}\n{s=3,a=3,m=5,x=5}\n{s=4,a=3,m=5,x=5}\n{s=5,a=3,m=5,x=5}\n{s=1,a=4,m=5,x=5}\n{s=2,a=4,m=5,x=5}\n{s=3,a=4,m=5,x=5}\n{s=4,a=4,m=5,x=5}\n{s=5,a=4,m=5,x=5}\n{s=1,a=5,m=5,x=5}\n{s=2,a=5,m=5,x=5}\n{s=3,a=5,m=5,x=5}\n{s=4,a=5,m=5,x=5}\n{s=5,a=5,m=5,x=5}",
+    "expected": "5300",
+    "label": "Independent truth-table routing of all 625 test items"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{x<1:R,m>5:R,a<3:left,s>2:A,R}\nleft{x>2:A,a>1:R,A}",
+    "expected": "425",
+    "label": "Independent enumeration of all 625 points",
+    "args": [
+      "--limit",
+      "5"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "in{x>8:A,x<1:A,R}\n\n{s=1,a=1,m=1,x=1}\n{s=2,a=1,m=1,x=1}\n{s=3,a=1,m=1,x=1}\n{s=4,a=1,m=1,x=1}\n{s=5,a=1,m=1,x=1}\n{s=1,a=2,m=1,x=1}\n{s=2,a=2,m=1,x=1}\n{s=3,a=2,m=1,x=1}\n{s=4,a=2,m=1,x=1}\n{s=5,a=2,m=1,x=1}\n{s=1,a=3,m=1,x=1}\n{s=2,a=3,m=1,x=1}\n{s=3,a=3,m=1,x=1}\n{s=4,a=3,m=1,x=1}\n{s=5,a=3,m=1,x=1}\n{s=1,a=4,m=1,x=1}\n{s=2,a=4,m=1,x=1}\n{s=3,a=4,m=1,x=1}\n{s=4,a=4,m=1,x=1}\n{s=5,a=4,m=1,x=1}\n{s=1,a=5,m=1,x=1}\n{s=2,a=5,m=1,x=1}\n{s=3,a=5,m=1,x=1}\n{s=4,a=5,m=1,x=1}\n{s=5,a=5,m=1,x=1}\n{s=1,a=1,m=2,x=1}\n{s=2,a=1,m=2,x=1}\n{s=3,a=1,m=2,x=1}\n{s=4,a=1,m=2,x=1}\n{s=5,a=1,m=2,x=1}\n{s=1,a=2,m=2,x=1}\n{s=2,a=2,m=2,x=1}\n{s=3,a=2,m=2,x=1}\n{s=4,a=2,m=2,x=1}\n{s=5,a=2,m=2,x=1}\n{s=1,a=3,m=2,x=1}\n{s=2,a=3,m=2,x=1}\n{s=3,a=3,m=2,x=1}\n{s=4,a=3,m=2,x=1}\n{s=5,a=3,m=2,x=1}\n{s=1,a=4,m=2,x=1}\n{s=2,a=4,m=2,x=1}\n{s=3,a=4,m=2,x=1}\n{s=4,a=4,m=2,x=1}\n{s=5,a=4,m=2,x=1}\n{s=1,a=5,m=2,x=1}\n{s=2,a=5,m=2,x=1}\n{s=3,a=5,m=2,x=1}\n{s=4,a=5,m=2,x=1}\n{s=5,a=5,m=2,x=1}\n{s=1,a=1,m=3,x=1}\n{s=2,a=1,m=3,x=1}\n{s=3,a=1,m=3,x=1}\n{s=4,a=1,m=3,x=1}\n{s=5,a=1,m=3,x=1}\n{s=1,a=2,m=3,x=1}\n{s=2,a=2,m=3,x=1}\n{s=3,a=2,m=3,x=1}\n{s=4,a=2,m=3,x=1}\n{s=5,a=2,m=3,x=1}\n{s=1,a=3,m=3,x=1}\n{s=2,a=3,m=3,x=1}\n{s=3,a=3,m=3,x=1}\n{s=4,a=3,m=3,x=1}\n{s=5,a=3,m=3,x=1}\n{s=1,a=4,m=3,x=1}\n{s=2,a=4,m=3,x=1}\n{s=3,a=4,m=3,x=1}\n{s=4,a=4,m=3,x=1}\n{s=5,a=4,m=3,x=1}\n{s=1,a=5,m=3,x=1}\n{s=2,a=5,m=3,x=1}\n{s=3,a=5,m=3,x=1}\n{s=4,a=5,m=3,x=1}\n{s=5,a=5,m=3,x=1}\n{s=1,a=1,m=4,x=1}\n{s=2,a=1,m=4,x=1}\n{s=3,a=1,m=4,x=1}\n{s=4,a=1,m=4,x=1}\n{s=5,a=1,m=4,x=1}\n{s=1,a=2,m=4,x=1}\n{s=2,a=2,m=4,x=1}\n{s=3,a=2,m=4,x=1}\n{s=4,a=2,m=4,x=1}\n{s=5,a=2,m=4,x=1}\n{s=1,a=3,m=4,x=1}\n{s=2,a=3,m=4,x=1}\n{s=3,a=3,m=4,x=1}\n{s=4,a=3,m=4,x=1}\n{s=5,a=3,m=4,x=1}\n{s=1,a=4,m=4,x=1}\n{s=2,a=4,m=4,x=1}\n{s=3,a=4,m=4,x=1}\n{s=4,a=4,m=4,x=1}\n{s=5,a=4,m=4,x=1}\n{s=1,a=5,m=4,x=1}\n{s=2,a=5,m=4,x=1}\n{s=3,a=5,m=4,x=1}\n{s=4,a=5,m=4,x=1}\n{s=5,a=5,m=4,x=1}\n{s=1,a=1,m=5,x=1}\n{s=2,a=1,m=5,x=1}\n{s=3,a=1,m=5,x=1}\n{s=4,a=1,m=5,x=1}\n{s=5,a=1,m=5,x=1}\n{s=1,a=2,m=5,x=1}\n{s=2,a=2,m=5,x=1}\n{s=3,a=2,m=5,x=1}\n{s=4,a=2,m=5,x=1}\n{s=5,a=2,m=5,x=1}\n{s=1,a=3,m=5,x=1}\n{s=2,a=3,m=5,x=1}\n{s=3,a=3,m=5,x=1}\n{s=4,a=3,m=5,x=1}\n{s=5,a=3,m=5,x=1}\n{s=1,a=4,m=5,x=1}\n{s=2,a=4,m=5,x=1}\n{s=3,a=4,m=5,x=1}\n{s=4,a=4,m=5,x=1}\n{s=5,a=4,m=5,x=1}\n{s=1,a=5,m=5,x=1}\n{s=2,a=5,m=5,x=1}\n{s=3,a=5,m=5,x=1}\n{s=4,a=5,m=5,x=1}\n{s=5,a=5,m=5,x=1}\n{s=1,a=1,m=1,x=2}\n{s=2,a=1,m=1,x=2}\n{s=3,a=1,m=1,x=2}\n{s=4,a=1,m=1,x=2}\n{s=5,a=1,m=1,x=2}\n{s=1,a=2,m=1,x=2}\n{s=2,a=2,m=1,x=2}\n{s=3,a=2,m=1,x=2}\n{s=4,a=2,m=1,x=2}\n{s=5,a=2,m=1,x=2}\n{s=1,a=3,m=1,x=2}\n{s=2,a=3,m=1,x=2}\n{s=3,a=3,m=1,x=2}\n{s=4,a=3,m=1,x=2}\n{s=5,a=3,m=1,x=2}\n{s=1,a=4,m=1,x=2}\n{s=2,a=4,m=1,x=2}\n{s=3,a=4,m=1,x=2}\n{s=4,a=4,m=1,x=2}\n{s=5,a=4,m=1,x=2}\n{s=1,a=5,m=1,x=2}\n{s=2,a=5,m=1,x=2}\n{s=3,a=5,m=1,x=2}\n{s=4,a=5,m=1,x=2}\n{s=5,a=5,m=1,x=2}\n{s=1,a=1,m=2,x=2}\n{s=2,a=1,m=2,x=2}\n{s=3,a=1,m=2,x=2}\n{s=4,a=1,m=2,x=2}\n{s=5,a=1,m=2,x=2}\n{s=1,a=2,m=2,x=2}\n{s=2,a=2,m=2,x=2}\n{s=3,a=2,m=2,x=2}\n{s=4,a=2,m=2,x=2}\n{s=5,a=2,m=2,x=2}\n{s=1,a=3,m=2,x=2}\n{s=2,a=3,m=2,x=2}\n{s=3,a=3,m=2,x=2}\n{s=4,a=3,m=2,x=2}\n{s=5,a=3,m=2,x=2}\n{s=1,a=4,m=2,x=2}\n{s=2,a=4,m=2,x=2}\n{s=3,a=4,m=2,x=2}\n{s=4,a=4,m=2,x=2}\n{s=5,a=4,m=2,x=2}\n{s=1,a=5,m=2,x=2}\n{s=2,a=5,m=2,x=2}\n{s=3,a=5,m=2,x=2}\n{s=4,a=5,m=2,x=2}\n{s=5,a=5,m=2,x=2}\n{s=1,a=1,m=3,x=2}\n{s=2,a=1,m=3,x=2}\n{s=3,a=1,m=3,x=2}\n{s=4,a=1,m=3,x=2}\n{s=5,a=1,m=3,x=2}\n{s=1,a=2,m=3,x=2}\n{s=2,a=2,m=3,x=2}\n{s=3,a=2,m=3,x=2}\n{s=4,a=2,m=3,x=2}\n{s=5,a=2,m=3,x=2}\n{s=1,a=3,m=3,x=2}\n{s=2,a=3,m=3,x=2}\n{s=3,a=3,m=3,x=2}\n{s=4,a=3,m=3,x=2}\n{s=5,a=3,m=3,x=2}\n{s=1,a=4,m=3,x=2}\n{s=2,a=4,m=3,x=2}\n{s=3,a=4,m=3,x=2}\n{s=4,a=4,m=3,x=2}\n{s=5,a=4,m=3,x=2}\n{s=1,a=5,m=3,x=2}\n{s=2,a=5,m=3,x=2}\n{s=3,a=5,m=3,x=2}\n{s=4,a=5,m=3,x=2}\n{s=5,a=5,m=3,x=2}\n{s=1,a=1,m=4,x=2}\n{s=2,a=1,m=4,x=2}\n{s=3,a=1,m=4,x=2}\n{s=4,a=1,m=4,x=2}\n{s=5,a=1,m=4,x=2}\n{s=1,a=2,m=4,x=2}\n{s=2,a=2,m=4,x=2}\n{s=3,a=2,m=4,x=2}\n{s=4,a=2,m=4,x=2}\n{s=5,a=2,m=4,x=2}\n{s=1,a=3,m=4,x=2}\n{s=2,a=3,m=4,x=2}\n{s=3,a=3,m=4,x=2}\n{s=4,a=3,m=4,x=2}\n{s=5,a=3,m=4,x=2}\n{s=1,a=4,m=4,x=2}\n{s=2,a=4,m=4,x=2}\n{s=3,a=4,m=4,x=2}\n{s=4,a=4,m=4,x=2}\n{s=5,a=4,m=4,x=2}\n{s=1,a=5,m=4,x=2}\n{s=2,a=5,m=4,x=2}\n{s=3,a=5,m=4,x=2}\n{s=4,a=5,m=4,x=2}\n{s=5,a=5,m=4,x=2}\n{s=1,a=1,m=5,x=2}\n{s=2,a=1,m=5,x=2}\n{s=3,a=1,m=5,x=2}\n{s=4,a=1,m=5,x=2}\n{s=5,a=1,m=5,x=2}\n{s=1,a=2,m=5,x=2}\n{s=2,a=2,m=5,x=2}\n{s=3,a=2,m=5,x=2}\n{s=4,a=2,m=5,x=2}\n{s=5,a=2,m=5,x=2}\n{s=1,a=3,m=5,x=2}\n{s=2,a=3,m=5,x=2}\n{s=3,a=3,m=5,x=2}\n{s=4,a=3,m=5,x=2}\n{s=5,a=3,m=5,x=2}\n{s=1,a=4,m=5,x=2}\n{s=2,a=4,m=5,x=2}\n{s=3,a=4,m=5,x=2}\n{s=4,a=4,m=5,x=2}\n{s=5,a=4,m=5,x=2}\n{s=1,a=5,m=5,x=2}\n{s=2,a=5,m=5,x=2}\n{s=3,a=5,m=5,x=2}\n{s=4,a=5,m=5,x=2}\n{s=5,a=5,m=5,x=2}\n{s=1,a=1,m=1,x=3}\n{s=2,a=1,m=1,x=3}\n{s=3,a=1,m=1,x=3}\n{s=4,a=1,m=1,x=3}\n{s=5,a=1,m=1,x=3}\n{s=1,a=2,m=1,x=3}\n{s=2,a=2,m=1,x=3}\n{s=3,a=2,m=1,x=3}\n{s=4,a=2,m=1,x=3}\n{s=5,a=2,m=1,x=3}\n{s=1,a=3,m=1,x=3}\n{s=2,a=3,m=1,x=3}\n{s=3,a=3,m=1,x=3}\n{s=4,a=3,m=1,x=3}\n{s=5,a=3,m=1,x=3}\n{s=1,a=4,m=1,x=3}\n{s=2,a=4,m=1,x=3}\n{s=3,a=4,m=1,x=3}\n{s=4,a=4,m=1,x=3}\n{s=5,a=4,m=1,x=3}\n{s=1,a=5,m=1,x=3}\n{s=2,a=5,m=1,x=3}\n{s=3,a=5,m=1,x=3}\n{s=4,a=5,m=1,x=3}\n{s=5,a=5,m=1,x=3}\n{s=1,a=1,m=2,x=3}\n{s=2,a=1,m=2,x=3}\n{s=3,a=1,m=2,x=3}\n{s=4,a=1,m=2,x=3}\n{s=5,a=1,m=2,x=3}\n{s=1,a=2,m=2,x=3}\n{s=2,a=2,m=2,x=3}\n{s=3,a=2,m=2,x=3}\n{s=4,a=2,m=2,x=3}\n{s=5,a=2,m=2,x=3}\n{s=1,a=3,m=2,x=3}\n{s=2,a=3,m=2,x=3}\n{s=3,a=3,m=2,x=3}\n{s=4,a=3,m=2,x=3}\n{s=5,a=3,m=2,x=3}\n{s=1,a=4,m=2,x=3}\n{s=2,a=4,m=2,x=3}\n{s=3,a=4,m=2,x=3}\n{s=4,a=4,m=2,x=3}\n{s=5,a=4,m=2,x=3}\n{s=1,a=5,m=2,x=3}\n{s=2,a=5,m=2,x=3}\n{s=3,a=5,m=2,x=3}\n{s=4,a=5,m=2,x=3}\n{s=5,a=5,m=2,x=3}\n{s=1,a=1,m=3,x=3}\n{s=2,a=1,m=3,x=3}\n{s=3,a=1,m=3,x=3}\n{s=4,a=1,m=3,x=3}\n{s=5,a=1,m=3,x=3}\n{s=1,a=2,m=3,x=3}\n{s=2,a=2,m=3,x=3}\n{s=3,a=2,m=3,x=3}\n{s=4,a=2,m=3,x=3}\n{s=5,a=2,m=3,x=3}\n{s=1,a=3,m=3,x=3}\n{s=2,a=3,m=3,x=3}\n{s=3,a=3,m=3,x=3}\n{s=4,a=3,m=3,x=3}\n{s=5,a=3,m=3,x=3}\n{s=1,a=4,m=3,x=3}\n{s=2,a=4,m=3,x=3}\n{s=3,a=4,m=3,x=3}\n{s=4,a=4,m=3,x=3}\n{s=5,a=4,m=3,x=3}\n{s=1,a=5,m=3,x=3}\n{s=2,a=5,m=3,x=3}\n{s=3,a=5,m=3,x=3}\n{s=4,a=5,m=3,x=3}\n{s=5,a=5,m=3,x=3}\n{s=1,a=1,m=4,x=3}\n{s=2,a=1,m=4,x=3}\n{s=3,a=1,m=4,x=3}\n{s=4,a=1,m=4,x=3}\n{s=5,a=1,m=4,x=3}\n{s=1,a=2,m=4,x=3}\n{s=2,a=2,m=4,x=3}\n{s=3,a=2,m=4,x=3}\n{s=4,a=2,m=4,x=3}\n{s=5,a=2,m=4,x=3}\n{s=1,a=3,m=4,x=3}\n{s=2,a=3,m=4,x=3}\n{s=3,a=3,m=4,x=3}\n{s=4,a=3,m=4,x=3}\n{s=5,a=3,m=4,x=3}\n{s=1,a=4,m=4,x=3}\n{s=2,a=4,m=4,x=3}\n{s=3,a=4,m=4,x=3}\n{s=4,a=4,m=4,x=3}\n{s=5,a=4,m=4,x=3}\n{s=1,a=5,m=4,x=3}\n{s=2,a=5,m=4,x=3}\n{s=3,a=5,m=4,x=3}\n{s=4,a=5,m=4,x=3}\n{s=5,a=5,m=4,x=3}\n{s=1,a=1,m=5,x=3}\n{s=2,a=1,m=5,x=3}\n{s=3,a=1,m=5,x=3}\n{s=4,a=1,m=5,x=3}\n{s=5,a=1,m=5,x=3}\n{s=1,a=2,m=5,x=3}\n{s=2,a=2,m=5,x=3}\n{s=3,a=2,m=5,x=3}\n{s=4,a=2,m=5,x=3}\n{s=5,a=2,m=5,x=3}\n{s=1,a=3,m=5,x=3}\n{s=2,a=3,m=5,x=3}\n{s=3,a=3,m=5,x=3}\n{s=4,a=3,m=5,x=3}\n{s=5,a=3,m=5,x=3}\n{s=1,a=4,m=5,x=3}\n{s=2,a=4,m=5,x=3}\n{s=3,a=4,m=5,x=3}\n{s=4,a=4,m=5,x=3}\n{s=5,a=4,m=5,x=3}\n{s=1,a=5,m=5,x=3}\n{s=2,a=5,m=5,x=3}\n{s=3,a=5,m=5,x=3}\n{s=4,a=5,m=5,x=3}\n{s=5,a=5,m=5,x=3}\n{s=1,a=1,m=1,x=4}\n{s=2,a=1,m=1,x=4}\n{s=3,a=1,m=1,x=4}\n{s=4,a=1,m=1,x=4}\n{s=5,a=1,m=1,x=4}\n{s=1,a=2,m=1,x=4}\n{s=2,a=2,m=1,x=4}\n{s=3,a=2,m=1,x=4}\n{s=4,a=2,m=1,x=4}\n{s=5,a=2,m=1,x=4}\n{s=1,a=3,m=1,x=4}\n{s=2,a=3,m=1,x=4}\n{s=3,a=3,m=1,x=4}\n{s=4,a=3,m=1,x=4}\n{s=5,a=3,m=1,x=4}\n{s=1,a=4,m=1,x=4}\n{s=2,a=4,m=1,x=4}\n{s=3,a=4,m=1,x=4}\n{s=4,a=4,m=1,x=4}\n{s=5,a=4,m=1,x=4}\n{s=1,a=5,m=1,x=4}\n{s=2,a=5,m=1,x=4}\n{s=3,a=5,m=1,x=4}\n{s=4,a=5,m=1,x=4}\n{s=5,a=5,m=1,x=4}\n{s=1,a=1,m=2,x=4}\n{s=2,a=1,m=2,x=4}\n{s=3,a=1,m=2,x=4}\n{s=4,a=1,m=2,x=4}\n{s=5,a=1,m=2,x=4}\n{s=1,a=2,m=2,x=4}\n{s=2,a=2,m=2,x=4}\n{s=3,a=2,m=2,x=4}\n{s=4,a=2,m=2,x=4}\n{s=5,a=2,m=2,x=4}\n{s=1,a=3,m=2,x=4}\n{s=2,a=3,m=2,x=4}\n{s=3,a=3,m=2,x=4}\n{s=4,a=3,m=2,x=4}\n{s=5,a=3,m=2,x=4}\n{s=1,a=4,m=2,x=4}\n{s=2,a=4,m=2,x=4}\n{s=3,a=4,m=2,x=4}\n{s=4,a=4,m=2,x=4}\n{s=5,a=4,m=2,x=4}\n{s=1,a=5,m=2,x=4}\n{s=2,a=5,m=2,x=4}\n{s=3,a=5,m=2,x=4}\n{s=4,a=5,m=2,x=4}\n{s=5,a=5,m=2,x=4}\n{s=1,a=1,m=3,x=4}\n{s=2,a=1,m=3,x=4}\n{s=3,a=1,m=3,x=4}\n{s=4,a=1,m=3,x=4}\n{s=5,a=1,m=3,x=4}\n{s=1,a=2,m=3,x=4}\n{s=2,a=2,m=3,x=4}\n{s=3,a=2,m=3,x=4}\n{s=4,a=2,m=3,x=4}\n{s=5,a=2,m=3,x=4}\n{s=1,a=3,m=3,x=4}\n{s=2,a=3,m=3,x=4}\n{s=3,a=3,m=3,x=4}\n{s=4,a=3,m=3,x=4}\n{s=5,a=3,m=3,x=4}\n{s=1,a=4,m=3,x=4}\n{s=2,a=4,m=3,x=4}\n{s=3,a=4,m=3,x=4}\n{s=4,a=4,m=3,x=4}\n{s=5,a=4,m=3,x=4}\n{s=1,a=5,m=3,x=4}\n{s=2,a=5,m=3,x=4}\n{s=3,a=5,m=3,x=4}\n{s=4,a=5,m=3,x=4}\n{s=5,a=5,m=3,x=4}\n{s=1,a=1,m=4,x=4}\n{s=2,a=1,m=4,x=4}\n{s=3,a=1,m=4,x=4}\n{s=4,a=1,m=4,x=4}\n{s=5,a=1,m=4,x=4}\n{s=1,a=2,m=4,x=4}\n{s=2,a=2,m=4,x=4}\n{s=3,a=2,m=4,x=4}\n{s=4,a=2,m=4,x=4}\n{s=5,a=2,m=4,x=4}\n{s=1,a=3,m=4,x=4}\n{s=2,a=3,m=4,x=4}\n{s=3,a=3,m=4,x=4}\n{s=4,a=3,m=4,x=4}\n{s=5,a=3,m=4,x=4}\n{s=1,a=4,m=4,x=4}\n{s=2,a=4,m=4,x=4}\n{s=3,a=4,m=4,x=4}\n{s=4,a=4,m=4,x=4}\n{s=5,a=4,m=4,x=4}\n{s=1,a=5,m=4,x=4}\n{s=2,a=5,m=4,x=4}\n{s=3,a=5,m=4,x=4}\n{s=4,a=5,m=4,x=4}\n{s=5,a=5,m=4,x=4}\n{s=1,a=1,m=5,x=4}\n{s=2,a=1,m=5,x=4}\n{s=3,a=1,m=5,x=4}\n{s=4,a=1,m=5,x=4}\n{s=5,a=1,m=5,x=4}\n{s=1,a=2,m=5,x=4}\n{s=2,a=2,m=5,x=4}\n{s=3,a=2,m=5,x=4}\n{s=4,a=2,m=5,x=4}\n{s=5,a=2,m=5,x=4}\n{s=1,a=3,m=5,x=4}\n{s=2,a=3,m=5,x=4}\n{s=3,a=3,m=5,x=4}\n{s=4,a=3,m=5,x=4}\n{s=5,a=3,m=5,x=4}\n{s=1,a=4,m=5,x=4}\n{s=2,a=4,m=5,x=4}\n{s=3,a=4,m=5,x=4}\n{s=4,a=4,m=5,x=4}\n{s=5,a=4,m=5,x=4}\n{s=1,a=5,m=5,x=4}\n{s=2,a=5,m=5,x=4}\n{s=3,a=5,m=5,x=4}\n{s=4,a=5,m=5,x=4}\n{s=5,a=5,m=5,x=4}\n{s=1,a=1,m=1,x=5}\n{s=2,a=1,m=1,x=5}\n{s=3,a=1,m=1,x=5}\n{s=4,a=1,m=1,x=5}\n{s=5,a=1,m=1,x=5}\n{s=1,a=2,m=1,x=5}\n{s=2,a=2,m=1,x=5}\n{s=3,a=2,m=1,x=5}\n{s=4,a=2,m=1,x=5}\n{s=5,a=2,m=1,x=5}\n{s=1,a=3,m=1,x=5}\n{s=2,a=3,m=1,x=5}\n{s=3,a=3,m=1,x=5}\n{s=4,a=3,m=1,x=5}\n{s=5,a=3,m=1,x=5}\n{s=1,a=4,m=1,x=5}\n{s=2,a=4,m=1,x=5}\n{s=3,a=4,m=1,x=5}\n{s=4,a=4,m=1,x=5}\n{s=5,a=4,m=1,x=5}\n{s=1,a=5,m=1,x=5}\n{s=2,a=5,m=1,x=5}\n{s=3,a=5,m=1,x=5}\n{s=4,a=5,m=1,x=5}\n{s=5,a=5,m=1,x=5}\n{s=1,a=1,m=2,x=5}\n{s=2,a=1,m=2,x=5}\n{s=3,a=1,m=2,x=5}\n{s=4,a=1,m=2,x=5}\n{s=5,a=1,m=2,x=5}\n{s=1,a=2,m=2,x=5}\n{s=2,a=2,m=2,x=5}\n{s=3,a=2,m=2,x=5}\n{s=4,a=2,m=2,x=5}\n{s=5,a=2,m=2,x=5}\n{s=1,a=3,m=2,x=5}\n{s=2,a=3,m=2,x=5}\n{s=3,a=3,m=2,x=5}\n{s=4,a=3,m=2,x=5}\n{s=5,a=3,m=2,x=5}\n{s=1,a=4,m=2,x=5}\n{s=2,a=4,m=2,x=5}\n{s=3,a=4,m=2,x=5}\n{s=4,a=4,m=2,x=5}\n{s=5,a=4,m=2,x=5}\n{s=1,a=5,m=2,x=5}\n{s=2,a=5,m=2,x=5}\n{s=3,a=5,m=2,x=5}\n{s=4,a=5,m=2,x=5}\n{s=5,a=5,m=2,x=5}\n{s=1,a=1,m=3,x=5}\n{s=2,a=1,m=3,x=5}\n{s=3,a=1,m=3,x=5}\n{s=4,a=1,m=3,x=5}\n{s=5,a=1,m=3,x=5}\n{s=1,a=2,m=3,x=5}\n{s=2,a=2,m=3,x=5}\n{s=3,a=2,m=3,x=5}\n{s=4,a=2,m=3,x=5}\n{s=5,a=2,m=3,x=5}\n{s=1,a=3,m=3,x=5}\n{s=2,a=3,m=3,x=5}\n{s=3,a=3,m=3,x=5}\n{s=4,a=3,m=3,x=5}\n{s=5,a=3,m=3,x=5}\n{s=1,a=4,m=3,x=5}\n{s=2,a=4,m=3,x=5}\n{s=3,a=4,m=3,x=5}\n{s=4,a=4,m=3,x=5}\n{s=5,a=4,m=3,x=5}\n{s=1,a=5,m=3,x=5}\n{s=2,a=5,m=3,x=5}\n{s=3,a=5,m=3,x=5}\n{s=4,a=5,m=3,x=5}\n{s=5,a=5,m=3,x=5}\n{s=1,a=1,m=4,x=5}\n{s=2,a=1,m=4,x=5}\n{s=3,a=1,m=4,x=5}\n{s=4,a=1,m=4,x=5}\n{s=5,a=1,m=4,x=5}\n{s=1,a=2,m=4,x=5}\n{s=2,a=2,m=4,x=5}\n{s=3,a=2,m=4,x=5}\n{s=4,a=2,m=4,x=5}\n{s=5,a=2,m=4,x=5}\n{s=1,a=3,m=4,x=5}\n{s=2,a=3,m=4,x=5}\n{s=3,a=3,m=4,x=5}\n{s=4,a=3,m=4,x=5}\n{s=5,a=3,m=4,x=5}\n{s=1,a=4,m=4,x=5}\n{s=2,a=4,m=4,x=5}\n{s=3,a=4,m=4,x=5}\n{s=4,a=4,m=4,x=5}\n{s=5,a=4,m=4,x=5}\n{s=1,a=5,m=4,x=5}\n{s=2,a=5,m=4,x=5}\n{s=3,a=5,m=4,x=5}\n{s=4,a=5,m=4,x=5}\n{s=5,a=5,m=4,x=5}\n{s=1,a=1,m=5,x=5}\n{s=2,a=1,m=5,x=5}\n{s=3,a=1,m=5,x=5}\n{s=4,a=1,m=5,x=5}\n{s=5,a=1,m=5,x=5}\n{s=1,a=2,m=5,x=5}\n{s=2,a=2,m=5,x=5}\n{s=3,a=2,m=5,x=5}\n{s=4,a=2,m=5,x=5}\n{s=5,a=2,m=5,x=5}\n{s=1,a=3,m=5,x=5}\n{s=2,a=3,m=5,x=5}\n{s=3,a=3,m=5,x=5}\n{s=4,a=3,m=5,x=5}\n{s=5,a=3,m=5,x=5}\n{s=1,a=4,m=5,x=5}\n{s=2,a=4,m=5,x=5}\n{s=3,a=4,m=5,x=5}\n{s=4,a=4,m=5,x=5}\n{s=5,a=4,m=5,x=5}\n{s=1,a=5,m=5,x=5}\n{s=2,a=5,m=5,x=5}\n{s=3,a=5,m=5,x=5}\n{s=4,a=5,m=5,x=5}\n{s=5,a=5,m=5,x=5}",
+    "expected": "0",
+    "label": "Independent truth-table routing of all 625 test items"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{x>8:A,x<1:A,R}",
+    "expected": "0",
+    "label": "Independent enumeration of all 625 points",
+    "args": [
+      "--limit",
+      "5"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "in{x>0:A,R}\n\n{s=1,a=1,m=1,x=1}\n{s=2,a=1,m=1,x=1}\n{s=3,a=1,m=1,x=1}\n{s=4,a=1,m=1,x=1}\n{s=5,a=1,m=1,x=1}\n{s=1,a=2,m=1,x=1}\n{s=2,a=2,m=1,x=1}\n{s=3,a=2,m=1,x=1}\n{s=4,a=2,m=1,x=1}\n{s=5,a=2,m=1,x=1}\n{s=1,a=3,m=1,x=1}\n{s=2,a=3,m=1,x=1}\n{s=3,a=3,m=1,x=1}\n{s=4,a=3,m=1,x=1}\n{s=5,a=3,m=1,x=1}\n{s=1,a=4,m=1,x=1}\n{s=2,a=4,m=1,x=1}\n{s=3,a=4,m=1,x=1}\n{s=4,a=4,m=1,x=1}\n{s=5,a=4,m=1,x=1}\n{s=1,a=5,m=1,x=1}\n{s=2,a=5,m=1,x=1}\n{s=3,a=5,m=1,x=1}\n{s=4,a=5,m=1,x=1}\n{s=5,a=5,m=1,x=1}\n{s=1,a=1,m=2,x=1}\n{s=2,a=1,m=2,x=1}\n{s=3,a=1,m=2,x=1}\n{s=4,a=1,m=2,x=1}\n{s=5,a=1,m=2,x=1}\n{s=1,a=2,m=2,x=1}\n{s=2,a=2,m=2,x=1}\n{s=3,a=2,m=2,x=1}\n{s=4,a=2,m=2,x=1}\n{s=5,a=2,m=2,x=1}\n{s=1,a=3,m=2,x=1}\n{s=2,a=3,m=2,x=1}\n{s=3,a=3,m=2,x=1}\n{s=4,a=3,m=2,x=1}\n{s=5,a=3,m=2,x=1}\n{s=1,a=4,m=2,x=1}\n{s=2,a=4,m=2,x=1}\n{s=3,a=4,m=2,x=1}\n{s=4,a=4,m=2,x=1}\n{s=5,a=4,m=2,x=1}\n{s=1,a=5,m=2,x=1}\n{s=2,a=5,m=2,x=1}\n{s=3,a=5,m=2,x=1}\n{s=4,a=5,m=2,x=1}\n{s=5,a=5,m=2,x=1}\n{s=1,a=1,m=3,x=1}\n{s=2,a=1,m=3,x=1}\n{s=3,a=1,m=3,x=1}\n{s=4,a=1,m=3,x=1}\n{s=5,a=1,m=3,x=1}\n{s=1,a=2,m=3,x=1}\n{s=2,a=2,m=3,x=1}\n{s=3,a=2,m=3,x=1}\n{s=4,a=2,m=3,x=1}\n{s=5,a=2,m=3,x=1}\n{s=1,a=3,m=3,x=1}\n{s=2,a=3,m=3,x=1}\n{s=3,a=3,m=3,x=1}\n{s=4,a=3,m=3,x=1}\n{s=5,a=3,m=3,x=1}\n{s=1,a=4,m=3,x=1}\n{s=2,a=4,m=3,x=1}\n{s=3,a=4,m=3,x=1}\n{s=4,a=4,m=3,x=1}\n{s=5,a=4,m=3,x=1}\n{s=1,a=5,m=3,x=1}\n{s=2,a=5,m=3,x=1}\n{s=3,a=5,m=3,x=1}\n{s=4,a=5,m=3,x=1}\n{s=5,a=5,m=3,x=1}\n{s=1,a=1,m=4,x=1}\n{s=2,a=1,m=4,x=1}\n{s=3,a=1,m=4,x=1}\n{s=4,a=1,m=4,x=1}\n{s=5,a=1,m=4,x=1}\n{s=1,a=2,m=4,x=1}\n{s=2,a=2,m=4,x=1}\n{s=3,a=2,m=4,x=1}\n{s=4,a=2,m=4,x=1}\n{s=5,a=2,m=4,x=1}\n{s=1,a=3,m=4,x=1}\n{s=2,a=3,m=4,x=1}\n{s=3,a=3,m=4,x=1}\n{s=4,a=3,m=4,x=1}\n{s=5,a=3,m=4,x=1}\n{s=1,a=4,m=4,x=1}\n{s=2,a=4,m=4,x=1}\n{s=3,a=4,m=4,x=1}\n{s=4,a=4,m=4,x=1}\n{s=5,a=4,m=4,x=1}\n{s=1,a=5,m=4,x=1}\n{s=2,a=5,m=4,x=1}\n{s=3,a=5,m=4,x=1}\n{s=4,a=5,m=4,x=1}\n{s=5,a=5,m=4,x=1}\n{s=1,a=1,m=5,x=1}\n{s=2,a=1,m=5,x=1}\n{s=3,a=1,m=5,x=1}\n{s=4,a=1,m=5,x=1}\n{s=5,a=1,m=5,x=1}\n{s=1,a=2,m=5,x=1}\n{s=2,a=2,m=5,x=1}\n{s=3,a=2,m=5,x=1}\n{s=4,a=2,m=5,x=1}\n{s=5,a=2,m=5,x=1}\n{s=1,a=3,m=5,x=1}\n{s=2,a=3,m=5,x=1}\n{s=3,a=3,m=5,x=1}\n{s=4,a=3,m=5,x=1}\n{s=5,a=3,m=5,x=1}\n{s=1,a=4,m=5,x=1}\n{s=2,a=4,m=5,x=1}\n{s=3,a=4,m=5,x=1}\n{s=4,a=4,m=5,x=1}\n{s=5,a=4,m=5,x=1}\n{s=1,a=5,m=5,x=1}\n{s=2,a=5,m=5,x=1}\n{s=3,a=5,m=5,x=1}\n{s=4,a=5,m=5,x=1}\n{s=5,a=5,m=5,x=1}\n{s=1,a=1,m=1,x=2}\n{s=2,a=1,m=1,x=2}\n{s=3,a=1,m=1,x=2}\n{s=4,a=1,m=1,x=2}\n{s=5,a=1,m=1,x=2}\n{s=1,a=2,m=1,x=2}\n{s=2,a=2,m=1,x=2}\n{s=3,a=2,m=1,x=2}\n{s=4,a=2,m=1,x=2}\n{s=5,a=2,m=1,x=2}\n{s=1,a=3,m=1,x=2}\n{s=2,a=3,m=1,x=2}\n{s=3,a=3,m=1,x=2}\n{s=4,a=3,m=1,x=2}\n{s=5,a=3,m=1,x=2}\n{s=1,a=4,m=1,x=2}\n{s=2,a=4,m=1,x=2}\n{s=3,a=4,m=1,x=2}\n{s=4,a=4,m=1,x=2}\n{s=5,a=4,m=1,x=2}\n{s=1,a=5,m=1,x=2}\n{s=2,a=5,m=1,x=2}\n{s=3,a=5,m=1,x=2}\n{s=4,a=5,m=1,x=2}\n{s=5,a=5,m=1,x=2}\n{s=1,a=1,m=2,x=2}\n{s=2,a=1,m=2,x=2}\n{s=3,a=1,m=2,x=2}\n{s=4,a=1,m=2,x=2}\n{s=5,a=1,m=2,x=2}\n{s=1,a=2,m=2,x=2}\n{s=2,a=2,m=2,x=2}\n{s=3,a=2,m=2,x=2}\n{s=4,a=2,m=2,x=2}\n{s=5,a=2,m=2,x=2}\n{s=1,a=3,m=2,x=2}\n{s=2,a=3,m=2,x=2}\n{s=3,a=3,m=2,x=2}\n{s=4,a=3,m=2,x=2}\n{s=5,a=3,m=2,x=2}\n{s=1,a=4,m=2,x=2}\n{s=2,a=4,m=2,x=2}\n{s=3,a=4,m=2,x=2}\n{s=4,a=4,m=2,x=2}\n{s=5,a=4,m=2,x=2}\n{s=1,a=5,m=2,x=2}\n{s=2,a=5,m=2,x=2}\n{s=3,a=5,m=2,x=2}\n{s=4,a=5,m=2,x=2}\n{s=5,a=5,m=2,x=2}\n{s=1,a=1,m=3,x=2}\n{s=2,a=1,m=3,x=2}\n{s=3,a=1,m=3,x=2}\n{s=4,a=1,m=3,x=2}\n{s=5,a=1,m=3,x=2}\n{s=1,a=2,m=3,x=2}\n{s=2,a=2,m=3,x=2}\n{s=3,a=2,m=3,x=2}\n{s=4,a=2,m=3,x=2}\n{s=5,a=2,m=3,x=2}\n{s=1,a=3,m=3,x=2}\n{s=2,a=3,m=3,x=2}\n{s=3,a=3,m=3,x=2}\n{s=4,a=3,m=3,x=2}\n{s=5,a=3,m=3,x=2}\n{s=1,a=4,m=3,x=2}\n{s=2,a=4,m=3,x=2}\n{s=3,a=4,m=3,x=2}\n{s=4,a=4,m=3,x=2}\n{s=5,a=4,m=3,x=2}\n{s=1,a=5,m=3,x=2}\n{s=2,a=5,m=3,x=2}\n{s=3,a=5,m=3,x=2}\n{s=4,a=5,m=3,x=2}\n{s=5,a=5,m=3,x=2}\n{s=1,a=1,m=4,x=2}\n{s=2,a=1,m=4,x=2}\n{s=3,a=1,m=4,x=2}\n{s=4,a=1,m=4,x=2}\n{s=5,a=1,m=4,x=2}\n{s=1,a=2,m=4,x=2}\n{s=2,a=2,m=4,x=2}\n{s=3,a=2,m=4,x=2}\n{s=4,a=2,m=4,x=2}\n{s=5,a=2,m=4,x=2}\n{s=1,a=3,m=4,x=2}\n{s=2,a=3,m=4,x=2}\n{s=3,a=3,m=4,x=2}\n{s=4,a=3,m=4,x=2}\n{s=5,a=3,m=4,x=2}\n{s=1,a=4,m=4,x=2}\n{s=2,a=4,m=4,x=2}\n{s=3,a=4,m=4,x=2}\n{s=4,a=4,m=4,x=2}\n{s=5,a=4,m=4,x=2}\n{s=1,a=5,m=4,x=2}\n{s=2,a=5,m=4,x=2}\n{s=3,a=5,m=4,x=2}\n{s=4,a=5,m=4,x=2}\n{s=5,a=5,m=4,x=2}\n{s=1,a=1,m=5,x=2}\n{s=2,a=1,m=5,x=2}\n{s=3,a=1,m=5,x=2}\n{s=4,a=1,m=5,x=2}\n{s=5,a=1,m=5,x=2}\n{s=1,a=2,m=5,x=2}\n{s=2,a=2,m=5,x=2}\n{s=3,a=2,m=5,x=2}\n{s=4,a=2,m=5,x=2}\n{s=5,a=2,m=5,x=2}\n{s=1,a=3,m=5,x=2}\n{s=2,a=3,m=5,x=2}\n{s=3,a=3,m=5,x=2}\n{s=4,a=3,m=5,x=2}\n{s=5,a=3,m=5,x=2}\n{s=1,a=4,m=5,x=2}\n{s=2,a=4,m=5,x=2}\n{s=3,a=4,m=5,x=2}\n{s=4,a=4,m=5,x=2}\n{s=5,a=4,m=5,x=2}\n{s=1,a=5,m=5,x=2}\n{s=2,a=5,m=5,x=2}\n{s=3,a=5,m=5,x=2}\n{s=4,a=5,m=5,x=2}\n{s=5,a=5,m=5,x=2}\n{s=1,a=1,m=1,x=3}\n{s=2,a=1,m=1,x=3}\n{s=3,a=1,m=1,x=3}\n{s=4,a=1,m=1,x=3}\n{s=5,a=1,m=1,x=3}\n{s=1,a=2,m=1,x=3}\n{s=2,a=2,m=1,x=3}\n{s=3,a=2,m=1,x=3}\n{s=4,a=2,m=1,x=3}\n{s=5,a=2,m=1,x=3}\n{s=1,a=3,m=1,x=3}\n{s=2,a=3,m=1,x=3}\n{s=3,a=3,m=1,x=3}\n{s=4,a=3,m=1,x=3}\n{s=5,a=3,m=1,x=3}\n{s=1,a=4,m=1,x=3}\n{s=2,a=4,m=1,x=3}\n{s=3,a=4,m=1,x=3}\n{s=4,a=4,m=1,x=3}\n{s=5,a=4,m=1,x=3}\n{s=1,a=5,m=1,x=3}\n{s=2,a=5,m=1,x=3}\n{s=3,a=5,m=1,x=3}\n{s=4,a=5,m=1,x=3}\n{s=5,a=5,m=1,x=3}\n{s=1,a=1,m=2,x=3}\n{s=2,a=1,m=2,x=3}\n{s=3,a=1,m=2,x=3}\n{s=4,a=1,m=2,x=3}\n{s=5,a=1,m=2,x=3}\n{s=1,a=2,m=2,x=3}\n{s=2,a=2,m=2,x=3}\n{s=3,a=2,m=2,x=3}\n{s=4,a=2,m=2,x=3}\n{s=5,a=2,m=2,x=3}\n{s=1,a=3,m=2,x=3}\n{s=2,a=3,m=2,x=3}\n{s=3,a=3,m=2,x=3}\n{s=4,a=3,m=2,x=3}\n{s=5,a=3,m=2,x=3}\n{s=1,a=4,m=2,x=3}\n{s=2,a=4,m=2,x=3}\n{s=3,a=4,m=2,x=3}\n{s=4,a=4,m=2,x=3}\n{s=5,a=4,m=2,x=3}\n{s=1,a=5,m=2,x=3}\n{s=2,a=5,m=2,x=3}\n{s=3,a=5,m=2,x=3}\n{s=4,a=5,m=2,x=3}\n{s=5,a=5,m=2,x=3}\n{s=1,a=1,m=3,x=3}\n{s=2,a=1,m=3,x=3}\n{s=3,a=1,m=3,x=3}\n{s=4,a=1,m=3,x=3}\n{s=5,a=1,m=3,x=3}\n{s=1,a=2,m=3,x=3}\n{s=2,a=2,m=3,x=3}\n{s=3,a=2,m=3,x=3}\n{s=4,a=2,m=3,x=3}\n{s=5,a=2,m=3,x=3}\n{s=1,a=3,m=3,x=3}\n{s=2,a=3,m=3,x=3}\n{s=3,a=3,m=3,x=3}\n{s=4,a=3,m=3,x=3}\n{s=5,a=3,m=3,x=3}\n{s=1,a=4,m=3,x=3}\n{s=2,a=4,m=3,x=3}\n{s=3,a=4,m=3,x=3}\n{s=4,a=4,m=3,x=3}\n{s=5,a=4,m=3,x=3}\n{s=1,a=5,m=3,x=3}\n{s=2,a=5,m=3,x=3}\n{s=3,a=5,m=3,x=3}\n{s=4,a=5,m=3,x=3}\n{s=5,a=5,m=3,x=3}\n{s=1,a=1,m=4,x=3}\n{s=2,a=1,m=4,x=3}\n{s=3,a=1,m=4,x=3}\n{s=4,a=1,m=4,x=3}\n{s=5,a=1,m=4,x=3}\n{s=1,a=2,m=4,x=3}\n{s=2,a=2,m=4,x=3}\n{s=3,a=2,m=4,x=3}\n{s=4,a=2,m=4,x=3}\n{s=5,a=2,m=4,x=3}\n{s=1,a=3,m=4,x=3}\n{s=2,a=3,m=4,x=3}\n{s=3,a=3,m=4,x=3}\n{s=4,a=3,m=4,x=3}\n{s=5,a=3,m=4,x=3}\n{s=1,a=4,m=4,x=3}\n{s=2,a=4,m=4,x=3}\n{s=3,a=4,m=4,x=3}\n{s=4,a=4,m=4,x=3}\n{s=5,a=4,m=4,x=3}\n{s=1,a=5,m=4,x=3}\n{s=2,a=5,m=4,x=3}\n{s=3,a=5,m=4,x=3}\n{s=4,a=5,m=4,x=3}\n{s=5,a=5,m=4,x=3}\n{s=1,a=1,m=5,x=3}\n{s=2,a=1,m=5,x=3}\n{s=3,a=1,m=5,x=3}\n{s=4,a=1,m=5,x=3}\n{s=5,a=1,m=5,x=3}\n{s=1,a=2,m=5,x=3}\n{s=2,a=2,m=5,x=3}\n{s=3,a=2,m=5,x=3}\n{s=4,a=2,m=5,x=3}\n{s=5,a=2,m=5,x=3}\n{s=1,a=3,m=5,x=3}\n{s=2,a=3,m=5,x=3}\n{s=3,a=3,m=5,x=3}\n{s=4,a=3,m=5,x=3}\n{s=5,a=3,m=5,x=3}\n{s=1,a=4,m=5,x=3}\n{s=2,a=4,m=5,x=3}\n{s=3,a=4,m=5,x=3}\n{s=4,a=4,m=5,x=3}\n{s=5,a=4,m=5,x=3}\n{s=1,a=5,m=5,x=3}\n{s=2,a=5,m=5,x=3}\n{s=3,a=5,m=5,x=3}\n{s=4,a=5,m=5,x=3}\n{s=5,a=5,m=5,x=3}\n{s=1,a=1,m=1,x=4}\n{s=2,a=1,m=1,x=4}\n{s=3,a=1,m=1,x=4}\n{s=4,a=1,m=1,x=4}\n{s=5,a=1,m=1,x=4}\n{s=1,a=2,m=1,x=4}\n{s=2,a=2,m=1,x=4}\n{s=3,a=2,m=1,x=4}\n{s=4,a=2,m=1,x=4}\n{s=5,a=2,m=1,x=4}\n{s=1,a=3,m=1,x=4}\n{s=2,a=3,m=1,x=4}\n{s=3,a=3,m=1,x=4}\n{s=4,a=3,m=1,x=4}\n{s=5,a=3,m=1,x=4}\n{s=1,a=4,m=1,x=4}\n{s=2,a=4,m=1,x=4}\n{s=3,a=4,m=1,x=4}\n{s=4,a=4,m=1,x=4}\n{s=5,a=4,m=1,x=4}\n{s=1,a=5,m=1,x=4}\n{s=2,a=5,m=1,x=4}\n{s=3,a=5,m=1,x=4}\n{s=4,a=5,m=1,x=4}\n{s=5,a=5,m=1,x=4}\n{s=1,a=1,m=2,x=4}\n{s=2,a=1,m=2,x=4}\n{s=3,a=1,m=2,x=4}\n{s=4,a=1,m=2,x=4}\n{s=5,a=1,m=2,x=4}\n{s=1,a=2,m=2,x=4}\n{s=2,a=2,m=2,x=4}\n{s=3,a=2,m=2,x=4}\n{s=4,a=2,m=2,x=4}\n{s=5,a=2,m=2,x=4}\n{s=1,a=3,m=2,x=4}\n{s=2,a=3,m=2,x=4}\n{s=3,a=3,m=2,x=4}\n{s=4,a=3,m=2,x=4}\n{s=5,a=3,m=2,x=4}\n{s=1,a=4,m=2,x=4}\n{s=2,a=4,m=2,x=4}\n{s=3,a=4,m=2,x=4}\n{s=4,a=4,m=2,x=4}\n{s=5,a=4,m=2,x=4}\n{s=1,a=5,m=2,x=4}\n{s=2,a=5,m=2,x=4}\n{s=3,a=5,m=2,x=4}\n{s=4,a=5,m=2,x=4}\n{s=5,a=5,m=2,x=4}\n{s=1,a=1,m=3,x=4}\n{s=2,a=1,m=3,x=4}\n{s=3,a=1,m=3,x=4}\n{s=4,a=1,m=3,x=4}\n{s=5,a=1,m=3,x=4}\n{s=1,a=2,m=3,x=4}\n{s=2,a=2,m=3,x=4}\n{s=3,a=2,m=3,x=4}\n{s=4,a=2,m=3,x=4}\n{s=5,a=2,m=3,x=4}\n{s=1,a=3,m=3,x=4}\n{s=2,a=3,m=3,x=4}\n{s=3,a=3,m=3,x=4}\n{s=4,a=3,m=3,x=4}\n{s=5,a=3,m=3,x=4}\n{s=1,a=4,m=3,x=4}\n{s=2,a=4,m=3,x=4}\n{s=3,a=4,m=3,x=4}\n{s=4,a=4,m=3,x=4}\n{s=5,a=4,m=3,x=4}\n{s=1,a=5,m=3,x=4}\n{s=2,a=5,m=3,x=4}\n{s=3,a=5,m=3,x=4}\n{s=4,a=5,m=3,x=4}\n{s=5,a=5,m=3,x=4}\n{s=1,a=1,m=4,x=4}\n{s=2,a=1,m=4,x=4}\n{s=3,a=1,m=4,x=4}\n{s=4,a=1,m=4,x=4}\n{s=5,a=1,m=4,x=4}\n{s=1,a=2,m=4,x=4}\n{s=2,a=2,m=4,x=4}\n{s=3,a=2,m=4,x=4}\n{s=4,a=2,m=4,x=4}\n{s=5,a=2,m=4,x=4}\n{s=1,a=3,m=4,x=4}\n{s=2,a=3,m=4,x=4}\n{s=3,a=3,m=4,x=4}\n{s=4,a=3,m=4,x=4}\n{s=5,a=3,m=4,x=4}\n{s=1,a=4,m=4,x=4}\n{s=2,a=4,m=4,x=4}\n{s=3,a=4,m=4,x=4}\n{s=4,a=4,m=4,x=4}\n{s=5,a=4,m=4,x=4}\n{s=1,a=5,m=4,x=4}\n{s=2,a=5,m=4,x=4}\n{s=3,a=5,m=4,x=4}\n{s=4,a=5,m=4,x=4}\n{s=5,a=5,m=4,x=4}\n{s=1,a=1,m=5,x=4}\n{s=2,a=1,m=5,x=4}\n{s=3,a=1,m=5,x=4}\n{s=4,a=1,m=5,x=4}\n{s=5,a=1,m=5,x=4}\n{s=1,a=2,m=5,x=4}\n{s=2,a=2,m=5,x=4}\n{s=3,a=2,m=5,x=4}\n{s=4,a=2,m=5,x=4}\n{s=5,a=2,m=5,x=4}\n{s=1,a=3,m=5,x=4}\n{s=2,a=3,m=5,x=4}\n{s=3,a=3,m=5,x=4}\n{s=4,a=3,m=5,x=4}\n{s=5,a=3,m=5,x=4}\n{s=1,a=4,m=5,x=4}\n{s=2,a=4,m=5,x=4}\n{s=3,a=4,m=5,x=4}\n{s=4,a=4,m=5,x=4}\n{s=5,a=4,m=5,x=4}\n{s=1,a=5,m=5,x=4}\n{s=2,a=5,m=5,x=4}\n{s=3,a=5,m=5,x=4}\n{s=4,a=5,m=5,x=4}\n{s=5,a=5,m=5,x=4}\n{s=1,a=1,m=1,x=5}\n{s=2,a=1,m=1,x=5}\n{s=3,a=1,m=1,x=5}\n{s=4,a=1,m=1,x=5}\n{s=5,a=1,m=1,x=5}\n{s=1,a=2,m=1,x=5}\n{s=2,a=2,m=1,x=5}\n{s=3,a=2,m=1,x=5}\n{s=4,a=2,m=1,x=5}\n{s=5,a=2,m=1,x=5}\n{s=1,a=3,m=1,x=5}\n{s=2,a=3,m=1,x=5}\n{s=3,a=3,m=1,x=5}\n{s=4,a=3,m=1,x=5}\n{s=5,a=3,m=1,x=5}\n{s=1,a=4,m=1,x=5}\n{s=2,a=4,m=1,x=5}\n{s=3,a=4,m=1,x=5}\n{s=4,a=4,m=1,x=5}\n{s=5,a=4,m=1,x=5}\n{s=1,a=5,m=1,x=5}\n{s=2,a=5,m=1,x=5}\n{s=3,a=5,m=1,x=5}\n{s=4,a=5,m=1,x=5}\n{s=5,a=5,m=1,x=5}\n{s=1,a=1,m=2,x=5}\n{s=2,a=1,m=2,x=5}\n{s=3,a=1,m=2,x=5}\n{s=4,a=1,m=2,x=5}\n{s=5,a=1,m=2,x=5}\n{s=1,a=2,m=2,x=5}\n{s=2,a=2,m=2,x=5}\n{s=3,a=2,m=2,x=5}\n{s=4,a=2,m=2,x=5}\n{s=5,a=2,m=2,x=5}\n{s=1,a=3,m=2,x=5}\n{s=2,a=3,m=2,x=5}\n{s=3,a=3,m=2,x=5}\n{s=4,a=3,m=2,x=5}\n{s=5,a=3,m=2,x=5}\n{s=1,a=4,m=2,x=5}\n{s=2,a=4,m=2,x=5}\n{s=3,a=4,m=2,x=5}\n{s=4,a=4,m=2,x=5}\n{s=5,a=4,m=2,x=5}\n{s=1,a=5,m=2,x=5}\n{s=2,a=5,m=2,x=5}\n{s=3,a=5,m=2,x=5}\n{s=4,a=5,m=2,x=5}\n{s=5,a=5,m=2,x=5}\n{s=1,a=1,m=3,x=5}\n{s=2,a=1,m=3,x=5}\n{s=3,a=1,m=3,x=5}\n{s=4,a=1,m=3,x=5}\n{s=5,a=1,m=3,x=5}\n{s=1,a=2,m=3,x=5}\n{s=2,a=2,m=3,x=5}\n{s=3,a=2,m=3,x=5}\n{s=4,a=2,m=3,x=5}\n{s=5,a=2,m=3,x=5}\n{s=1,a=3,m=3,x=5}\n{s=2,a=3,m=3,x=5}\n{s=3,a=3,m=3,x=5}\n{s=4,a=3,m=3,x=5}\n{s=5,a=3,m=3,x=5}\n{s=1,a=4,m=3,x=5}\n{s=2,a=4,m=3,x=5}\n{s=3,a=4,m=3,x=5}\n{s=4,a=4,m=3,x=5}\n{s=5,a=4,m=3,x=5}\n{s=1,a=5,m=3,x=5}\n{s=2,a=5,m=3,x=5}\n{s=3,a=5,m=3,x=5}\n{s=4,a=5,m=3,x=5}\n{s=5,a=5,m=3,x=5}\n{s=1,a=1,m=4,x=5}\n{s=2,a=1,m=4,x=5}\n{s=3,a=1,m=4,x=5}\n{s=4,a=1,m=4,x=5}\n{s=5,a=1,m=4,x=5}\n{s=1,a=2,m=4,x=5}\n{s=2,a=2,m=4,x=5}\n{s=3,a=2,m=4,x=5}\n{s=4,a=2,m=4,x=5}\n{s=5,a=2,m=4,x=5}\n{s=1,a=3,m=4,x=5}\n{s=2,a=3,m=4,x=5}\n{s=3,a=3,m=4,x=5}\n{s=4,a=3,m=4,x=5}\n{s=5,a=3,m=4,x=5}\n{s=1,a=4,m=4,x=5}\n{s=2,a=4,m=4,x=5}\n{s=3,a=4,m=4,x=5}\n{s=4,a=4,m=4,x=5}\n{s=5,a=4,m=4,x=5}\n{s=1,a=5,m=4,x=5}\n{s=2,a=5,m=4,x=5}\n{s=3,a=5,m=4,x=5}\n{s=4,a=5,m=4,x=5}\n{s=5,a=5,m=4,x=5}\n{s=1,a=1,m=5,x=5}\n{s=2,a=1,m=5,x=5}\n{s=3,a=1,m=5,x=5}\n{s=4,a=1,m=5,x=5}\n{s=5,a=1,m=5,x=5}\n{s=1,a=2,m=5,x=5}\n{s=2,a=2,m=5,x=5}\n{s=3,a=2,m=5,x=5}\n{s=4,a=2,m=5,x=5}\n{s=5,a=2,m=5,x=5}\n{s=1,a=3,m=5,x=5}\n{s=2,a=3,m=5,x=5}\n{s=3,a=3,m=5,x=5}\n{s=4,a=3,m=5,x=5}\n{s=5,a=3,m=5,x=5}\n{s=1,a=4,m=5,x=5}\n{s=2,a=4,m=5,x=5}\n{s=3,a=4,m=5,x=5}\n{s=4,a=4,m=5,x=5}\n{s=5,a=4,m=5,x=5}\n{s=1,a=5,m=5,x=5}\n{s=2,a=5,m=5,x=5}\n{s=3,a=5,m=5,x=5}\n{s=4,a=5,m=5,x=5}\n{s=5,a=5,m=5,x=5}",
+    "expected": "7500",
+    "label": "Independent truth-table routing of all 625 test items"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{x>0:A,R}",
+    "expected": "625",
+    "label": "Independent enumeration of all 625 points",
+    "args": [
+      "--limit",
+      "5"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 1,
+    "input": "in{x<2:L,x>3:L,m<4:A,R}\nL{m>1:A,R}\n\n{s=1,a=1,m=1,x=1}\n{s=2,a=1,m=1,x=1}\n{s=3,a=1,m=1,x=1}\n{s=4,a=1,m=1,x=1}\n{s=5,a=1,m=1,x=1}\n{s=1,a=2,m=1,x=1}\n{s=2,a=2,m=1,x=1}\n{s=3,a=2,m=1,x=1}\n{s=4,a=2,m=1,x=1}\n{s=5,a=2,m=1,x=1}\n{s=1,a=3,m=1,x=1}\n{s=2,a=3,m=1,x=1}\n{s=3,a=3,m=1,x=1}\n{s=4,a=3,m=1,x=1}\n{s=5,a=3,m=1,x=1}\n{s=1,a=4,m=1,x=1}\n{s=2,a=4,m=1,x=1}\n{s=3,a=4,m=1,x=1}\n{s=4,a=4,m=1,x=1}\n{s=5,a=4,m=1,x=1}\n{s=1,a=5,m=1,x=1}\n{s=2,a=5,m=1,x=1}\n{s=3,a=5,m=1,x=1}\n{s=4,a=5,m=1,x=1}\n{s=5,a=5,m=1,x=1}\n{s=1,a=1,m=2,x=1}\n{s=2,a=1,m=2,x=1}\n{s=3,a=1,m=2,x=1}\n{s=4,a=1,m=2,x=1}\n{s=5,a=1,m=2,x=1}\n{s=1,a=2,m=2,x=1}\n{s=2,a=2,m=2,x=1}\n{s=3,a=2,m=2,x=1}\n{s=4,a=2,m=2,x=1}\n{s=5,a=2,m=2,x=1}\n{s=1,a=3,m=2,x=1}\n{s=2,a=3,m=2,x=1}\n{s=3,a=3,m=2,x=1}\n{s=4,a=3,m=2,x=1}\n{s=5,a=3,m=2,x=1}\n{s=1,a=4,m=2,x=1}\n{s=2,a=4,m=2,x=1}\n{s=3,a=4,m=2,x=1}\n{s=4,a=4,m=2,x=1}\n{s=5,a=4,m=2,x=1}\n{s=1,a=5,m=2,x=1}\n{s=2,a=5,m=2,x=1}\n{s=3,a=5,m=2,x=1}\n{s=4,a=5,m=2,x=1}\n{s=5,a=5,m=2,x=1}\n{s=1,a=1,m=3,x=1}\n{s=2,a=1,m=3,x=1}\n{s=3,a=1,m=3,x=1}\n{s=4,a=1,m=3,x=1}\n{s=5,a=1,m=3,x=1}\n{s=1,a=2,m=3,x=1}\n{s=2,a=2,m=3,x=1}\n{s=3,a=2,m=3,x=1}\n{s=4,a=2,m=3,x=1}\n{s=5,a=2,m=3,x=1}\n{s=1,a=3,m=3,x=1}\n{s=2,a=3,m=3,x=1}\n{s=3,a=3,m=3,x=1}\n{s=4,a=3,m=3,x=1}\n{s=5,a=3,m=3,x=1}\n{s=1,a=4,m=3,x=1}\n{s=2,a=4,m=3,x=1}\n{s=3,a=4,m=3,x=1}\n{s=4,a=4,m=3,x=1}\n{s=5,a=4,m=3,x=1}\n{s=1,a=5,m=3,x=1}\n{s=2,a=5,m=3,x=1}\n{s=3,a=5,m=3,x=1}\n{s=4,a=5,m=3,x=1}\n{s=5,a=5,m=3,x=1}\n{s=1,a=1,m=4,x=1}\n{s=2,a=1,m=4,x=1}\n{s=3,a=1,m=4,x=1}\n{s=4,a=1,m=4,x=1}\n{s=5,a=1,m=4,x=1}\n{s=1,a=2,m=4,x=1}\n{s=2,a=2,m=4,x=1}\n{s=3,a=2,m=4,x=1}\n{s=4,a=2,m=4,x=1}\n{s=5,a=2,m=4,x=1}\n{s=1,a=3,m=4,x=1}\n{s=2,a=3,m=4,x=1}\n{s=3,a=3,m=4,x=1}\n{s=4,a=3,m=4,x=1}\n{s=5,a=3,m=4,x=1}\n{s=1,a=4,m=4,x=1}\n{s=2,a=4,m=4,x=1}\n{s=3,a=4,m=4,x=1}\n{s=4,a=4,m=4,x=1}\n{s=5,a=4,m=4,x=1}\n{s=1,a=5,m=4,x=1}\n{s=2,a=5,m=4,x=1}\n{s=3,a=5,m=4,x=1}\n{s=4,a=5,m=4,x=1}\n{s=5,a=5,m=4,x=1}\n{s=1,a=1,m=5,x=1}\n{s=2,a=1,m=5,x=1}\n{s=3,a=1,m=5,x=1}\n{s=4,a=1,m=5,x=1}\n{s=5,a=1,m=5,x=1}\n{s=1,a=2,m=5,x=1}\n{s=2,a=2,m=5,x=1}\n{s=3,a=2,m=5,x=1}\n{s=4,a=2,m=5,x=1}\n{s=5,a=2,m=5,x=1}\n{s=1,a=3,m=5,x=1}\n{s=2,a=3,m=5,x=1}\n{s=3,a=3,m=5,x=1}\n{s=4,a=3,m=5,x=1}\n{s=5,a=3,m=5,x=1}\n{s=1,a=4,m=5,x=1}\n{s=2,a=4,m=5,x=1}\n{s=3,a=4,m=5,x=1}\n{s=4,a=4,m=5,x=1}\n{s=5,a=4,m=5,x=1}\n{s=1,a=5,m=5,x=1}\n{s=2,a=5,m=5,x=1}\n{s=3,a=5,m=5,x=1}\n{s=4,a=5,m=5,x=1}\n{s=5,a=5,m=5,x=1}\n{s=1,a=1,m=1,x=2}\n{s=2,a=1,m=1,x=2}\n{s=3,a=1,m=1,x=2}\n{s=4,a=1,m=1,x=2}\n{s=5,a=1,m=1,x=2}\n{s=1,a=2,m=1,x=2}\n{s=2,a=2,m=1,x=2}\n{s=3,a=2,m=1,x=2}\n{s=4,a=2,m=1,x=2}\n{s=5,a=2,m=1,x=2}\n{s=1,a=3,m=1,x=2}\n{s=2,a=3,m=1,x=2}\n{s=3,a=3,m=1,x=2}\n{s=4,a=3,m=1,x=2}\n{s=5,a=3,m=1,x=2}\n{s=1,a=4,m=1,x=2}\n{s=2,a=4,m=1,x=2}\n{s=3,a=4,m=1,x=2}\n{s=4,a=4,m=1,x=2}\n{s=5,a=4,m=1,x=2}\n{s=1,a=5,m=1,x=2}\n{s=2,a=5,m=1,x=2}\n{s=3,a=5,m=1,x=2}\n{s=4,a=5,m=1,x=2}\n{s=5,a=5,m=1,x=2}\n{s=1,a=1,m=2,x=2}\n{s=2,a=1,m=2,x=2}\n{s=3,a=1,m=2,x=2}\n{s=4,a=1,m=2,x=2}\n{s=5,a=1,m=2,x=2}\n{s=1,a=2,m=2,x=2}\n{s=2,a=2,m=2,x=2}\n{s=3,a=2,m=2,x=2}\n{s=4,a=2,m=2,x=2}\n{s=5,a=2,m=2,x=2}\n{s=1,a=3,m=2,x=2}\n{s=2,a=3,m=2,x=2}\n{s=3,a=3,m=2,x=2}\n{s=4,a=3,m=2,x=2}\n{s=5,a=3,m=2,x=2}\n{s=1,a=4,m=2,x=2}\n{s=2,a=4,m=2,x=2}\n{s=3,a=4,m=2,x=2}\n{s=4,a=4,m=2,x=2}\n{s=5,a=4,m=2,x=2}\n{s=1,a=5,m=2,x=2}\n{s=2,a=5,m=2,x=2}\n{s=3,a=5,m=2,x=2}\n{s=4,a=5,m=2,x=2}\n{s=5,a=5,m=2,x=2}\n{s=1,a=1,m=3,x=2}\n{s=2,a=1,m=3,x=2}\n{s=3,a=1,m=3,x=2}\n{s=4,a=1,m=3,x=2}\n{s=5,a=1,m=3,x=2}\n{s=1,a=2,m=3,x=2}\n{s=2,a=2,m=3,x=2}\n{s=3,a=2,m=3,x=2}\n{s=4,a=2,m=3,x=2}\n{s=5,a=2,m=3,x=2}\n{s=1,a=3,m=3,x=2}\n{s=2,a=3,m=3,x=2}\n{s=3,a=3,m=3,x=2}\n{s=4,a=3,m=3,x=2}\n{s=5,a=3,m=3,x=2}\n{s=1,a=4,m=3,x=2}\n{s=2,a=4,m=3,x=2}\n{s=3,a=4,m=3,x=2}\n{s=4,a=4,m=3,x=2}\n{s=5,a=4,m=3,x=2}\n{s=1,a=5,m=3,x=2}\n{s=2,a=5,m=3,x=2}\n{s=3,a=5,m=3,x=2}\n{s=4,a=5,m=3,x=2}\n{s=5,a=5,m=3,x=2}\n{s=1,a=1,m=4,x=2}\n{s=2,a=1,m=4,x=2}\n{s=3,a=1,m=4,x=2}\n{s=4,a=1,m=4,x=2}\n{s=5,a=1,m=4,x=2}\n{s=1,a=2,m=4,x=2}\n{s=2,a=2,m=4,x=2}\n{s=3,a=2,m=4,x=2}\n{s=4,a=2,m=4,x=2}\n{s=5,a=2,m=4,x=2}\n{s=1,a=3,m=4,x=2}\n{s=2,a=3,m=4,x=2}\n{s=3,a=3,m=4,x=2}\n{s=4,a=3,m=4,x=2}\n{s=5,a=3,m=4,x=2}\n{s=1,a=4,m=4,x=2}\n{s=2,a=4,m=4,x=2}\n{s=3,a=4,m=4,x=2}\n{s=4,a=4,m=4,x=2}\n{s=5,a=4,m=4,x=2}\n{s=1,a=5,m=4,x=2}\n{s=2,a=5,m=4,x=2}\n{s=3,a=5,m=4,x=2}\n{s=4,a=5,m=4,x=2}\n{s=5,a=5,m=4,x=2}\n{s=1,a=1,m=5,x=2}\n{s=2,a=1,m=5,x=2}\n{s=3,a=1,m=5,x=2}\n{s=4,a=1,m=5,x=2}\n{s=5,a=1,m=5,x=2}\n{s=1,a=2,m=5,x=2}\n{s=2,a=2,m=5,x=2}\n{s=3,a=2,m=5,x=2}\n{s=4,a=2,m=5,x=2}\n{s=5,a=2,m=5,x=2}\n{s=1,a=3,m=5,x=2}\n{s=2,a=3,m=5,x=2}\n{s=3,a=3,m=5,x=2}\n{s=4,a=3,m=5,x=2}\n{s=5,a=3,m=5,x=2}\n{s=1,a=4,m=5,x=2}\n{s=2,a=4,m=5,x=2}\n{s=3,a=4,m=5,x=2}\n{s=4,a=4,m=5,x=2}\n{s=5,a=4,m=5,x=2}\n{s=1,a=5,m=5,x=2}\n{s=2,a=5,m=5,x=2}\n{s=3,a=5,m=5,x=2}\n{s=4,a=5,m=5,x=2}\n{s=5,a=5,m=5,x=2}\n{s=1,a=1,m=1,x=3}\n{s=2,a=1,m=1,x=3}\n{s=3,a=1,m=1,x=3}\n{s=4,a=1,m=1,x=3}\n{s=5,a=1,m=1,x=3}\n{s=1,a=2,m=1,x=3}\n{s=2,a=2,m=1,x=3}\n{s=3,a=2,m=1,x=3}\n{s=4,a=2,m=1,x=3}\n{s=5,a=2,m=1,x=3}\n{s=1,a=3,m=1,x=3}\n{s=2,a=3,m=1,x=3}\n{s=3,a=3,m=1,x=3}\n{s=4,a=3,m=1,x=3}\n{s=5,a=3,m=1,x=3}\n{s=1,a=4,m=1,x=3}\n{s=2,a=4,m=1,x=3}\n{s=3,a=4,m=1,x=3}\n{s=4,a=4,m=1,x=3}\n{s=5,a=4,m=1,x=3}\n{s=1,a=5,m=1,x=3}\n{s=2,a=5,m=1,x=3}\n{s=3,a=5,m=1,x=3}\n{s=4,a=5,m=1,x=3}\n{s=5,a=5,m=1,x=3}\n{s=1,a=1,m=2,x=3}\n{s=2,a=1,m=2,x=3}\n{s=3,a=1,m=2,x=3}\n{s=4,a=1,m=2,x=3}\n{s=5,a=1,m=2,x=3}\n{s=1,a=2,m=2,x=3}\n{s=2,a=2,m=2,x=3}\n{s=3,a=2,m=2,x=3}\n{s=4,a=2,m=2,x=3}\n{s=5,a=2,m=2,x=3}\n{s=1,a=3,m=2,x=3}\n{s=2,a=3,m=2,x=3}\n{s=3,a=3,m=2,x=3}\n{s=4,a=3,m=2,x=3}\n{s=5,a=3,m=2,x=3}\n{s=1,a=4,m=2,x=3}\n{s=2,a=4,m=2,x=3}\n{s=3,a=4,m=2,x=3}\n{s=4,a=4,m=2,x=3}\n{s=5,a=4,m=2,x=3}\n{s=1,a=5,m=2,x=3}\n{s=2,a=5,m=2,x=3}\n{s=3,a=5,m=2,x=3}\n{s=4,a=5,m=2,x=3}\n{s=5,a=5,m=2,x=3}\n{s=1,a=1,m=3,x=3}\n{s=2,a=1,m=3,x=3}\n{s=3,a=1,m=3,x=3}\n{s=4,a=1,m=3,x=3}\n{s=5,a=1,m=3,x=3}\n{s=1,a=2,m=3,x=3}\n{s=2,a=2,m=3,x=3}\n{s=3,a=2,m=3,x=3}\n{s=4,a=2,m=3,x=3}\n{s=5,a=2,m=3,x=3}\n{s=1,a=3,m=3,x=3}\n{s=2,a=3,m=3,x=3}\n{s=3,a=3,m=3,x=3}\n{s=4,a=3,m=3,x=3}\n{s=5,a=3,m=3,x=3}\n{s=1,a=4,m=3,x=3}\n{s=2,a=4,m=3,x=3}\n{s=3,a=4,m=3,x=3}\n{s=4,a=4,m=3,x=3}\n{s=5,a=4,m=3,x=3}\n{s=1,a=5,m=3,x=3}\n{s=2,a=5,m=3,x=3}\n{s=3,a=5,m=3,x=3}\n{s=4,a=5,m=3,x=3}\n{s=5,a=5,m=3,x=3}\n{s=1,a=1,m=4,x=3}\n{s=2,a=1,m=4,x=3}\n{s=3,a=1,m=4,x=3}\n{s=4,a=1,m=4,x=3}\n{s=5,a=1,m=4,x=3}\n{s=1,a=2,m=4,x=3}\n{s=2,a=2,m=4,x=3}\n{s=3,a=2,m=4,x=3}\n{s=4,a=2,m=4,x=3}\n{s=5,a=2,m=4,x=3}\n{s=1,a=3,m=4,x=3}\n{s=2,a=3,m=4,x=3}\n{s=3,a=3,m=4,x=3}\n{s=4,a=3,m=4,x=3}\n{s=5,a=3,m=4,x=3}\n{s=1,a=4,m=4,x=3}\n{s=2,a=4,m=4,x=3}\n{s=3,a=4,m=4,x=3}\n{s=4,a=4,m=4,x=3}\n{s=5,a=4,m=4,x=3}\n{s=1,a=5,m=4,x=3}\n{s=2,a=5,m=4,x=3}\n{s=3,a=5,m=4,x=3}\n{s=4,a=5,m=4,x=3}\n{s=5,a=5,m=4,x=3}\n{s=1,a=1,m=5,x=3}\n{s=2,a=1,m=5,x=3}\n{s=3,a=1,m=5,x=3}\n{s=4,a=1,m=5,x=3}\n{s=5,a=1,m=5,x=3}\n{s=1,a=2,m=5,x=3}\n{s=2,a=2,m=5,x=3}\n{s=3,a=2,m=5,x=3}\n{s=4,a=2,m=5,x=3}\n{s=5,a=2,m=5,x=3}\n{s=1,a=3,m=5,x=3}\n{s=2,a=3,m=5,x=3}\n{s=3,a=3,m=5,x=3}\n{s=4,a=3,m=5,x=3}\n{s=5,a=3,m=5,x=3}\n{s=1,a=4,m=5,x=3}\n{s=2,a=4,m=5,x=3}\n{s=3,a=4,m=5,x=3}\n{s=4,a=4,m=5,x=3}\n{s=5,a=4,m=5,x=3}\n{s=1,a=5,m=5,x=3}\n{s=2,a=5,m=5,x=3}\n{s=3,a=5,m=5,x=3}\n{s=4,a=5,m=5,x=3}\n{s=5,a=5,m=5,x=3}\n{s=1,a=1,m=1,x=4}\n{s=2,a=1,m=1,x=4}\n{s=3,a=1,m=1,x=4}\n{s=4,a=1,m=1,x=4}\n{s=5,a=1,m=1,x=4}\n{s=1,a=2,m=1,x=4}\n{s=2,a=2,m=1,x=4}\n{s=3,a=2,m=1,x=4}\n{s=4,a=2,m=1,x=4}\n{s=5,a=2,m=1,x=4}\n{s=1,a=3,m=1,x=4}\n{s=2,a=3,m=1,x=4}\n{s=3,a=3,m=1,x=4}\n{s=4,a=3,m=1,x=4}\n{s=5,a=3,m=1,x=4}\n{s=1,a=4,m=1,x=4}\n{s=2,a=4,m=1,x=4}\n{s=3,a=4,m=1,x=4}\n{s=4,a=4,m=1,x=4}\n{s=5,a=4,m=1,x=4}\n{s=1,a=5,m=1,x=4}\n{s=2,a=5,m=1,x=4}\n{s=3,a=5,m=1,x=4}\n{s=4,a=5,m=1,x=4}\n{s=5,a=5,m=1,x=4}\n{s=1,a=1,m=2,x=4}\n{s=2,a=1,m=2,x=4}\n{s=3,a=1,m=2,x=4}\n{s=4,a=1,m=2,x=4}\n{s=5,a=1,m=2,x=4}\n{s=1,a=2,m=2,x=4}\n{s=2,a=2,m=2,x=4}\n{s=3,a=2,m=2,x=4}\n{s=4,a=2,m=2,x=4}\n{s=5,a=2,m=2,x=4}\n{s=1,a=3,m=2,x=4}\n{s=2,a=3,m=2,x=4}\n{s=3,a=3,m=2,x=4}\n{s=4,a=3,m=2,x=4}\n{s=5,a=3,m=2,x=4}\n{s=1,a=4,m=2,x=4}\n{s=2,a=4,m=2,x=4}\n{s=3,a=4,m=2,x=4}\n{s=4,a=4,m=2,x=4}\n{s=5,a=4,m=2,x=4}\n{s=1,a=5,m=2,x=4}\n{s=2,a=5,m=2,x=4}\n{s=3,a=5,m=2,x=4}\n{s=4,a=5,m=2,x=4}\n{s=5,a=5,m=2,x=4}\n{s=1,a=1,m=3,x=4}\n{s=2,a=1,m=3,x=4}\n{s=3,a=1,m=3,x=4}\n{s=4,a=1,m=3,x=4}\n{s=5,a=1,m=3,x=4}\n{s=1,a=2,m=3,x=4}\n{s=2,a=2,m=3,x=4}\n{s=3,a=2,m=3,x=4}\n{s=4,a=2,m=3,x=4}\n{s=5,a=2,m=3,x=4}\n{s=1,a=3,m=3,x=4}\n{s=2,a=3,m=3,x=4}\n{s=3,a=3,m=3,x=4}\n{s=4,a=3,m=3,x=4}\n{s=5,a=3,m=3,x=4}\n{s=1,a=4,m=3,x=4}\n{s=2,a=4,m=3,x=4}\n{s=3,a=4,m=3,x=4}\n{s=4,a=4,m=3,x=4}\n{s=5,a=4,m=3,x=4}\n{s=1,a=5,m=3,x=4}\n{s=2,a=5,m=3,x=4}\n{s=3,a=5,m=3,x=4}\n{s=4,a=5,m=3,x=4}\n{s=5,a=5,m=3,x=4}\n{s=1,a=1,m=4,x=4}\n{s=2,a=1,m=4,x=4}\n{s=3,a=1,m=4,x=4}\n{s=4,a=1,m=4,x=4}\n{s=5,a=1,m=4,x=4}\n{s=1,a=2,m=4,x=4}\n{s=2,a=2,m=4,x=4}\n{s=3,a=2,m=4,x=4}\n{s=4,a=2,m=4,x=4}\n{s=5,a=2,m=4,x=4}\n{s=1,a=3,m=4,x=4}\n{s=2,a=3,m=4,x=4}\n{s=3,a=3,m=4,x=4}\n{s=4,a=3,m=4,x=4}\n{s=5,a=3,m=4,x=4}\n{s=1,a=4,m=4,x=4}\n{s=2,a=4,m=4,x=4}\n{s=3,a=4,m=4,x=4}\n{s=4,a=4,m=4,x=4}\n{s=5,a=4,m=4,x=4}\n{s=1,a=5,m=4,x=4}\n{s=2,a=5,m=4,x=4}\n{s=3,a=5,m=4,x=4}\n{s=4,a=5,m=4,x=4}\n{s=5,a=5,m=4,x=4}\n{s=1,a=1,m=5,x=4}\n{s=2,a=1,m=5,x=4}\n{s=3,a=1,m=5,x=4}\n{s=4,a=1,m=5,x=4}\n{s=5,a=1,m=5,x=4}\n{s=1,a=2,m=5,x=4}\n{s=2,a=2,m=5,x=4}\n{s=3,a=2,m=5,x=4}\n{s=4,a=2,m=5,x=4}\n{s=5,a=2,m=5,x=4}\n{s=1,a=3,m=5,x=4}\n{s=2,a=3,m=5,x=4}\n{s=3,a=3,m=5,x=4}\n{s=4,a=3,m=5,x=4}\n{s=5,a=3,m=5,x=4}\n{s=1,a=4,m=5,x=4}\n{s=2,a=4,m=5,x=4}\n{s=3,a=4,m=5,x=4}\n{s=4,a=4,m=5,x=4}\n{s=5,a=4,m=5,x=4}\n{s=1,a=5,m=5,x=4}\n{s=2,a=5,m=5,x=4}\n{s=3,a=5,m=5,x=4}\n{s=4,a=5,m=5,x=4}\n{s=5,a=5,m=5,x=4}\n{s=1,a=1,m=1,x=5}\n{s=2,a=1,m=1,x=5}\n{s=3,a=1,m=1,x=5}\n{s=4,a=1,m=1,x=5}\n{s=5,a=1,m=1,x=5}\n{s=1,a=2,m=1,x=5}\n{s=2,a=2,m=1,x=5}\n{s=3,a=2,m=1,x=5}\n{s=4,a=2,m=1,x=5}\n{s=5,a=2,m=1,x=5}\n{s=1,a=3,m=1,x=5}\n{s=2,a=3,m=1,x=5}\n{s=3,a=3,m=1,x=5}\n{s=4,a=3,m=1,x=5}\n{s=5,a=3,m=1,x=5}\n{s=1,a=4,m=1,x=5}\n{s=2,a=4,m=1,x=5}\n{s=3,a=4,m=1,x=5}\n{s=4,a=4,m=1,x=5}\n{s=5,a=4,m=1,x=5}\n{s=1,a=5,m=1,x=5}\n{s=2,a=5,m=1,x=5}\n{s=3,a=5,m=1,x=5}\n{s=4,a=5,m=1,x=5}\n{s=5,a=5,m=1,x=5}\n{s=1,a=1,m=2,x=5}\n{s=2,a=1,m=2,x=5}\n{s=3,a=1,m=2,x=5}\n{s=4,a=1,m=2,x=5}\n{s=5,a=1,m=2,x=5}\n{s=1,a=2,m=2,x=5}\n{s=2,a=2,m=2,x=5}\n{s=3,a=2,m=2,x=5}\n{s=4,a=2,m=2,x=5}\n{s=5,a=2,m=2,x=5}\n{s=1,a=3,m=2,x=5}\n{s=2,a=3,m=2,x=5}\n{s=3,a=3,m=2,x=5}\n{s=4,a=3,m=2,x=5}\n{s=5,a=3,m=2,x=5}\n{s=1,a=4,m=2,x=5}\n{s=2,a=4,m=2,x=5}\n{s=3,a=4,m=2,x=5}\n{s=4,a=4,m=2,x=5}\n{s=5,a=4,m=2,x=5}\n{s=1,a=5,m=2,x=5}\n{s=2,a=5,m=2,x=5}\n{s=3,a=5,m=2,x=5}\n{s=4,a=5,m=2,x=5}\n{s=5,a=5,m=2,x=5}\n{s=1,a=1,m=3,x=5}\n{s=2,a=1,m=3,x=5}\n{s=3,a=1,m=3,x=5}\n{s=4,a=1,m=3,x=5}\n{s=5,a=1,m=3,x=5}\n{s=1,a=2,m=3,x=5}\n{s=2,a=2,m=3,x=5}\n{s=3,a=2,m=3,x=5}\n{s=4,a=2,m=3,x=5}\n{s=5,a=2,m=3,x=5}\n{s=1,a=3,m=3,x=5}\n{s=2,a=3,m=3,x=5}\n{s=3,a=3,m=3,x=5}\n{s=4,a=3,m=3,x=5}\n{s=5,a=3,m=3,x=5}\n{s=1,a=4,m=3,x=5}\n{s=2,a=4,m=3,x=5}\n{s=3,a=4,m=3,x=5}\n{s=4,a=4,m=3,x=5}\n{s=5,a=4,m=3,x=5}\n{s=1,a=5,m=3,x=5}\n{s=2,a=5,m=3,x=5}\n{s=3,a=5,m=3,x=5}\n{s=4,a=5,m=3,x=5}\n{s=5,a=5,m=3,x=5}\n{s=1,a=1,m=4,x=5}\n{s=2,a=1,m=4,x=5}\n{s=3,a=1,m=4,x=5}\n{s=4,a=1,m=4,x=5}\n{s=5,a=1,m=4,x=5}\n{s=1,a=2,m=4,x=5}\n{s=2,a=2,m=4,x=5}\n{s=3,a=2,m=4,x=5}\n{s=4,a=2,m=4,x=5}\n{s=5,a=2,m=4,x=5}\n{s=1,a=3,m=4,x=5}\n{s=2,a=3,m=4,x=5}\n{s=3,a=3,m=4,x=5}\n{s=4,a=3,m=4,x=5}\n{s=5,a=3,m=4,x=5}\n{s=1,a=4,m=4,x=5}\n{s=2,a=4,m=4,x=5}\n{s=3,a=4,m=4,x=5}\n{s=4,a=4,m=4,x=5}\n{s=5,a=4,m=4,x=5}\n{s=1,a=5,m=4,x=5}\n{s=2,a=5,m=4,x=5}\n{s=3,a=5,m=4,x=5}\n{s=4,a=5,m=4,x=5}\n{s=5,a=5,m=4,x=5}\n{s=1,a=1,m=5,x=5}\n{s=2,a=1,m=5,x=5}\n{s=3,a=1,m=5,x=5}\n{s=4,a=1,m=5,x=5}\n{s=5,a=1,m=5,x=5}\n{s=1,a=2,m=5,x=5}\n{s=2,a=2,m=5,x=5}\n{s=3,a=2,m=5,x=5}\n{s=4,a=2,m=5,x=5}\n{s=5,a=2,m=5,x=5}\n{s=1,a=3,m=5,x=5}\n{s=2,a=3,m=5,x=5}\n{s=3,a=3,m=5,x=5}\n{s=4,a=3,m=5,x=5}\n{s=5,a=3,m=5,x=5}\n{s=1,a=4,m=5,x=5}\n{s=2,a=4,m=5,x=5}\n{s=3,a=4,m=5,x=5}\n{s=4,a=4,m=5,x=5}\n{s=5,a=4,m=5,x=5}\n{s=1,a=5,m=5,x=5}\n{s=2,a=5,m=5,x=5}\n{s=3,a=5,m=5,x=5}\n{s=4,a=5,m=5,x=5}\n{s=5,a=5,m=5,x=5}",
+    "expected": "5425",
+    "label": "Independent truth-table routing of all 625 test items"
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{x<2:L,x>3:L,m<4:A,R}\nL{m>1:A,R}",
+    "expected": "450",
+    "label": "Independent enumeration of all 625 points",
+    "args": [
+      "--limit",
+      "5"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 19,
+    "part": 2,
+    "input": "in{A}",
+    "expected": "9150625000000000000",
+    "label": "Exact supported domain above IEEE-754 integer precision",
+    "args": [
+      "--limit",
+      "55000"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 1,
+    "input": "rn=1,cm-,qp=\r\n3,cm=2,\nqp-,pc=4,ot=9,ab=5,\npc-,pc=6,ot=7",
+    "expected": "1320",
+    "label": "Wrap the example mid-token and ignore LF and CRLF"
+  },
+  {
+    "year": 2023,
+    "day": 15,
+    "part": 2,
+    "input": "rn=1,cm-,qp=\r\n3,cm=2,\nqp-,pc=4,ot=9,ab=5,\npc-,pc=6,ot=7",
+    "expected": "145",
+    "label": "Wrap the example mid-token and ignore LF and CRLF"
+  }
+]

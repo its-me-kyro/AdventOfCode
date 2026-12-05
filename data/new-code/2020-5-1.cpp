@@ -1,0 +1,8 @@
+#include <bits/stdc++.h>
+using namespace std;
+constexpr int PART = 1;
+int main() {
+ifstream in("input.txt");
+if(!in) return 1;
+vector<int>a;string s;while(in>>s){int n=0;for(char c:s)n=n*2+(c=='B'||c=='R');a.push_back(n);}sort(a.begin(),a.end());if(PART==1)cout<<a.back()<<'\n';else for(size_t i=1;i<a.size();i++)if(a[i]-a[i-1]==2){cout<<a[i]-1<<'\n';return 0;}
+}

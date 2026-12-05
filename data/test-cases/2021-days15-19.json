@@ -1,0 +1,554 @@
+[
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 1,
+    "input": "1163751742\n1381373672\n2136511328\n3694931569\n7463417111\n1319128137\n1359912421\n3125421639\n1293138521\n2311944581",
+    "expected": "40",
+    "label": "Published example"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 2,
+    "input": "1163751742\n1381373672\n2136511328\n3694931569\n7463417111\n1319128137\n1359912421\n3125421639\n1293138521\n2311944581",
+    "expected": "315",
+    "label": "Published example"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 1,
+    "input": "8",
+    "expected": "0",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 2,
+    "input": "8",
+    "expected": "37",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 1,
+    "input": "191\n111",
+    "expected": "3",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 2,
+    "input": "191\n111",
+    "expected": "105",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 1,
+    "input": "512\n682\n321",
+    "expected": "6",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 15,
+    "part": 2,
+    "input": "512\n682\n321",
+    "expected": "96",
+    "label": "Independent whole-grid edge relaxation, including rectangular/one-cell grids"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "D2FE28",
+    "expected": "6",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "38006F45291200",
+    "expected": "9",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "EE00D40C823060",
+    "expected": "14",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "8A004A801A8002F478",
+    "expected": "16",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "620080001611562C8802118E34",
+    "expected": "12",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "C0015000016115A2E0802F182340",
+    "expected": "23",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "A0016C880162017C3686B18A3D4780",
+    "expected": "31",
+    "label": "Published packet version total"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "D2FE28",
+    "expected": "2021",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "C200B40A82",
+    "expected": "3",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "04005AC33890",
+    "expected": "54",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "880086C3E88112",
+    "expected": "7",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "CE00C43D881120",
+    "expected": "9",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "D8005AC2A8F0",
+    "expected": "1",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "F600BC2D8F",
+    "expected": "0",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "9C005AC2F8F0",
+    "expected": "0",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "9C0141080250320F1802104A08",
+    "expected": "1",
+    "label": "Published packet evaluation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "F3FFFFFFFFFFFFFFFFFFBC",
+    "expected": "7",
+    "label": "Independently encoded maximum uint64 literal"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "F3FFFFFFFFFFFFFFFFFFBC",
+    "expected": "18446744073709551615",
+    "label": "Independently encoded maximum uint64 literal"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "E001D1C9421084210842108009802B0F20C",
+    "expected": "20",
+    "label": "Independently encoded nested operator with both length types and exact result beyond JS Number"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 2,
+    "input": "E001D1C9421084210842108009802B0F20C",
+    "expected": "9007199254741013",
+    "label": "Independently encoded nested operator with both length types and exact result beyond JS Number"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 1,
+    "input": "target area: x=20..30, y=-10..-5",
+    "expected": "45",
+    "label": "Published example"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 2,
+    "input": "target area: x=20..30, y=-10..-5",
+    "expected": "112",
+    "label": "Published example"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 1,
+    "input": "target area: x=-30..-20, y=-10..-5",
+    "expected": "45",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 2,
+    "input": "target area: x=-30..-20, y=-10..-5",
+    "expected": "112",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 1,
+    "input": "target area: x=-2..2, y=-4..-2",
+    "expected": "6",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 2,
+    "input": "target area: x=-2..2, y=-4..-2",
+    "expected": "30",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 1,
+    "input": "target area: x=4..4, y=-5..-5",
+    "expected": "0",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 2,
+    "input": "target area: x=4..4, y=-5..-5",
+    "expected": "1",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 1,
+    "input": "target area: x=0..0, y=-1..-1",
+    "expected": "0",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 17,
+    "part": 2,
+    "input": "target area: x=0..0, y=-1..-1",
+    "expected": "2",
+    "label": "Independent extended simulation, with mirror/cross-axis/single-cell targets"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[0,[5,8]],[[1,7],[9,6]]],[[4,[1,2]],[[1,4],2]]]\n[[[5,[2,8]],4],[5,[[9,9],0]]]\n[6,[[[6,2],[5,6]],[[7,6],[4,7]]]]\n[[[6,[0,7]],[0,9]],[4,[9,[9,0]]]]\n[[[7,[6,4]],[3,[1,3]]],[[[5,5],1],9]]\n[[6,[[7,3],[3,2]]],[[[3,8],[5,7]],4]]\n[[[[5,4],[7,7]],8],[[8,3],8]]\n[[9,3],[[9,9],[6,[4,9]]]]\n[[2,[[7,7],7]],[[5,8],[[9,3],[0,2]]]]\n[[[[5,2],5],[8,[3,7]]],[[5,[7,5]],[4,4]]]",
+    "expected": "4140",
+    "label": "Published ten-number example, independently checked with a recursive tree reducer"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[0,[5,8]],[[1,7],[9,6]]],[[4,[1,2]],[[1,4],2]]]\n[[[5,[2,8]],4],[5,[[9,9],0]]]\n[6,[[[6,2],[5,6]],[[7,6],[4,7]]]]\n[[[6,[0,7]],[0,9]],[4,[9,[9,0]]]]\n[[[7,[6,4]],[3,[1,3]]],[[[5,5],1],9]]\n[[6,[[7,3],[3,2]]],[[[3,8],[5,7]],4]]\n[[[[5,4],[7,7]],8],[[8,3],8]]\n[[9,3],[[9,9],[6,[4,9]]]]\n[[2,[[7,7],7]],[[5,8],[[9,3],[0,2]]]]\n[[[[5,2],5],[8,[3,7]]],[[5,[7,5]],[4,4]]]",
+    "expected": "3993",
+    "label": "Published ten-number example, independently checked with a recursive tree reducer"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[1,2]\n[[3,4],5]",
+    "expected": "143",
+    "label": "Hand-evaluated order-sensitive pair"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[1,2]\n[[3,4],5]",
+    "expected": "197",
+    "label": "Hand-evaluated order-sensitive pair"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[4,[[9,1],0]]\n[[4,[[8,7],[7,2]]],6]\n[[[[3,8],[7,0]],0],[[[8,6],[4,8]],9]]\n[4,7]\n[9,2]",
+    "expected": "2918",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[4,[[9,1],0]]\n[[4,[[8,7],[7,2]]],6]\n[[[[3,8],[7,0]],0],[[[8,6],[4,8]],9]]\n[4,7]\n[9,2]",
+    "expected": "2840",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[9,[[0,8],8]],[2,9]]\n[[1,[0,[8,9]]],2]\n[6,[[7,1],[[7,2],2]]]",
+    "expected": "2911",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[9,[[0,8],8]],[2,9]]\n[[1,[0,[8,9]]],2]\n[6,[[7,1],[[7,2],2]]]",
+    "expected": "1777",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[[4,4],9],7],[0,[[6,6],[6,7]]]]\n[[0,[[5,1],0]],[[[7,5],1],[[9,4],[5,0]]]]",
+    "expected": "3120",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[[4,4],9],7],[0,[[6,6],[6,7]]]]\n[[0,[[5,1],0]],[[[7,5],1],[[9,4],[5,0]]]]",
+    "expected": "3120",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[5,1],7],4]\n[2,3]\n[8,4]",
+    "expected": "640",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[5,1],7],4]\n[2,3]\n[8,4]",
+    "expected": "673",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[2,9]\n[6,[2,1]]",
+    "expected": "140",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[2,9]\n[6,[2,1]]",
+    "expected": "150",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[[6,3],1],6],[[[2,8],5],[[7,5],0]]]\n[[[2,[4,7]],[[3,1],[7,5]]],[[[9,9],2],[6,[1,1]]]]\n[[2,[[7,0],[4,6]]],[[1,[5,9]],5]]\n[[6,[[9,7],2]],[0,[3,9]]]\n[2,0]\n[[[[5,7],[3,9]],6],0]",
+    "expected": "3456",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[[6,3],1],6],[[[2,8],5],[[7,5],0]]]\n[[[2,[4,7]],[[3,1],[7,5]]],[[[9,9],2],[6,[1,1]]]]\n[[2,[[7,0],[4,6]]],[[1,[5,9]],5]]\n[[6,[[9,7],2]],[0,[3,9]]]\n[2,0]\n[[[[5,7],[3,9]],6],0]",
+    "expected": "3710",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[5,[9,5]],0],9]\n[[[[3,2],[3,4]],2],[[[6,8],5],[0,[9,8]]]]\n[[0,[9,[4,7]]],[7,3]]\n[[[[0,9],9],[3,2]],[[[9,2],[2,5]],[[6,8],2]]]\n[[[5,2],[4,[8,9]]],7]\n[[[2,[4,8]],1],[[9,[9,3]],[[2,1],[9,6]]]]",
+    "expected": "4398",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[5,[9,5]],0],9]\n[[[[3,2],[3,4]],2],[[[6,8],5],[0,[9,8]]]]\n[[0,[9,[4,7]]],[7,3]]\n[[[[0,9],9],[3,2]],[[[9,2],[2,5]],[[6,8],2]]]\n[[[5,2],[4,[8,9]]],7]\n[[[2,[4,8]],1],[[9,[9,3]],[[2,1],[9,6]]]]",
+    "expected": "4323",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 1,
+    "input": "[[[[8,7],9],2],7]\n[[6,[[8,1],[7,2]]],[[[5,7],1],[[2,9],[8,4]]]]\n[[2,9],9]\n[4,7]\n[[4,1],[0,[[4,1],[2,6]]]]",
+    "expected": "2643",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 18,
+    "part": 2,
+    "input": "[[[[8,7],9],2],7]\n[[6,[[8,1],[7,2]]],[[[5,7],1],[[2,9],[8,4]]]]\n[[2,9],9]\n[4,7]\n[[4,1],[0,[[4,1],[2,6]]]]",
+    "expected": "3310",
+    "label": "Seeded generated numbers; independent recursive sibling-pair reduction"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 1,
+    "input": "--- scanner 0 ---\n1,2,3\n-7,1,0",
+    "expected": "2",
+    "label": "Single scanner gives a zero origin diameter"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 2,
+    "input": "--- scanner 0 ---\n1,2,3\n-7,1,0",
+    "expected": "0",
+    "label": "Single scanner gives a zero origin diameter"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 1,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n\n--- scanner 1 ---\n-2,-62,204\n-144,-9,195\n-67,-66,186\n-120,-79,184\n18,-94,176\n23,21,163\n-50,-146,113\n-28,-19,102\n-71,-69,88\n-95,-107,87\n-51,-101,62\n-90,-69,35\n422,279,-502\n524,140,-537\n472,147,-539\n478,223,-545\n441,290,-556\n488,271,-592\n457,212,-604\n364,196,-641\n359,160,-651\n475,178,-660\n538,147,-682\n354,160,-689\n\n--- scanner 2 ---\n429,737,-652\n290,772,-754\n297,774,-702\n373,780,-708\n440,791,-671\n421,827,-718\n362,839,-687\n346,876,-594\n310,886,-589\n328,895,-705\n297,917,-768\n310,924,-584\n391,-140,74\n552,-122,0\n558,-16,56",
+    "expected": "28",
+    "label": "Independent three-scanner chain: exact 12-beacon overlaps, signed rotations and offsets"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 2,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n\n--- scanner 1 ---\n-2,-62,204\n-144,-9,195\n-67,-66,186\n-120,-79,184\n18,-94,176\n23,21,163\n-50,-146,113\n-28,-19,102\n-71,-69,88\n-95,-107,87\n-51,-101,62\n-90,-69,35\n422,279,-502\n524,140,-537\n472,147,-539\n478,223,-545\n441,290,-556\n488,271,-592\n457,212,-604\n364,196,-641\n359,160,-651\n475,178,-660\n538,147,-682\n354,160,-689\n\n--- scanner 2 ---\n429,737,-652\n290,772,-754\n297,774,-702\n373,780,-708\n440,791,-671\n421,827,-718\n362,839,-687\n346,876,-594\n310,886,-589\n328,895,-705\n297,917,-768\n310,924,-584\n391,-140,74\n552,-122,0\n558,-16,56",
+    "expected": "615",
+    "label": "Independent three-scanner chain: exact 12-beacon overlaps, signed rotations and offsets"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 1,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n104,-6,-13\n95,47,129\n86,-10,52\n84,-23,105\n76,-38,-33\n63,77,-38\n13,-90,35\n2,37,13\n-12,-13,56\n-13,-51,80\n-38,-45,36\n-65,-13,75\n257,458,215\n151,464,271",
+    "expected": "16",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 2,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n104,-6,-13\n95,47,129\n86,-10,52\n84,-23,105\n76,-38,-33\n63,77,-38\n13,-90,35\n2,37,13\n-12,-13,56\n-13,-51,80\n-38,-45,36\n-65,-13,75\n257,458,215\n151,464,271",
+    "expected": "59",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 1,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n-6,13,-125\n47,-129,-116\n-10,-52,-107\n-23,-105,-105\n-38,33,-97\n77,38,-84\n-90,-35,-34\n37,-13,-23\n-13,-56,-9\n-51,-80,-8\n-45,-36,17\n-13,-75,44\n458,-215,-278\n464,-271,-172",
+    "expected": "16",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 2,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n-6,13,-125\n47,-129,-116\n-10,-52,-107\n-23,-105,-105\n-38,33,-97\n77,38,-84\n-90,-35,-34\n37,-13,-23\n-13,-56,-9\n-51,-80,-8\n-45,-36,17\n-13,-75,44\n458,-215,-278\n464,-271,-172",
+    "expected": "80",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 1,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n-13,146,-6\n129,137,47\n52,128,-10\n105,126,-23\n-33,118,-38\n-38,105,77\n35,55,-90\n13,44,37\n56,30,-13\n80,29,-51\n36,4,-45\n75,-23,-13\n215,299,458\n271,193,464",
+    "expected": "16",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 19,
+    "part": 2,
+    "input": "--- scanner 0 ---\n-94,-48,8\n-85,94,61\n-76,17,4\n-74,70,-9\n-66,-68,-24\n-53,-73,91\n-3,0,-76\n8,-22,51\n22,21,1\n23,45,-37\n48,1,-31\n75,40,1\n-282,295,367\n-265,254,311\n\n--- scanner 1 ---\n-13,146,-6\n129,137,47\n52,128,-10\n105,126,-23\n-33,118,-38\n-38,105,77\n35,55,-90\n13,44,37\n56,30,-13\n80,29,-51\n36,4,-45\n75,-23,-13\n215,299,458\n271,193,464",
+    "expected": "101",
+    "label": "Independently generated two-scanner case with a proper rotation"
+  },
+  {
+    "year": 2021,
+    "day": 16,
+    "part": 1,
+    "input": "72308421084210842108421084210800",
+    "expected": "3",
+    "label": "Version-only read of independently encoded 93-bit literal"
+  }
+]

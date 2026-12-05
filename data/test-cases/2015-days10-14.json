@@ -1,0 +1,242 @@
+[
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 1,
+    "input": "1",
+    "expected": "6",
+    "label": "Example chain after five rounds",
+    "args": [
+      "--rounds",
+      "5"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 1,
+    "input": "111111111111",
+    "expected": "3",
+    "label": "Multi-digit run count",
+    "args": [
+      "--rounds",
+      "1"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 1,
+    "input": "1",
+    "expected": "82350",
+    "label": "Independent default-round length from run-length regex"
+  },
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 2,
+    "input": "1",
+    "expected": "6",
+    "label": "Example chain after five rounds",
+    "args": [
+      "--rounds",
+      "5"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 2,
+    "input": "111111111111",
+    "expected": "3",
+    "label": "Multi-digit run count",
+    "args": [
+      "--rounds",
+      "1"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 10,
+    "part": 2,
+    "input": "1",
+    "expected": "1166642",
+    "label": "Independent default-round length from run-length regex"
+  },
+  {
+    "year": 2015,
+    "day": 11,
+    "part": 1,
+    "input": "abcdefgh",
+    "expected": "abcdffaa",
+    "label": "Official example result"
+  },
+  {
+    "year": 2015,
+    "day": 11,
+    "part": 1,
+    "input": "ghijklmn",
+    "expected": "ghjaabcc",
+    "label": "Official forbidden-prefix example"
+  },
+  {
+    "year": 2015,
+    "day": 11,
+    "part": 2,
+    "input": "abcdefgh",
+    "expected": "abcdffbb",
+    "label": "Independent consecutive valid examples"
+  },
+  {
+    "year": 2015,
+    "day": 11,
+    "part": 2,
+    "input": "ghijklmn",
+    "expected": "ghjbbcdd",
+    "label": "Independent forbidden-prefix successor"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 1,
+    "input": "[1,{\"c\":\"red\",\"b\":2},3]",
+    "expected": "6",
+    "label": "Immediate object property only"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 1,
+    "input": "{\"red\":2,\"x\":[true,-3,\"red\"],\"nested\":{\"y\":\"r\\u0065d\",\"a\":6}}",
+    "expected": "5",
+    "label": "Keys and arrays are not excluded; escaped nested value is"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 1,
+    "input": "{\"a\":[-1,1]}",
+    "expected": "0",
+    "label": "Signed values"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 2,
+    "input": "[1,{\"c\":\"red\",\"b\":2},3]",
+    "expected": "4",
+    "label": "Immediate object property only"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 2,
+    "input": "{\"red\":2,\"x\":[true,-3,\"red\"],\"nested\":{\"y\":\"r\\u0065d\",\"a\":6}}",
+    "expected": "-1",
+    "label": "Keys and arrays are not excluded; escaped nested value is"
+  },
+  {
+    "year": 2015,
+    "day": 12,
+    "part": 2,
+    "input": "{\"a\":[-1,1]}",
+    "expected": "0",
+    "label": "Signed values"
+  },
+  {
+    "year": 2015,
+    "day": 13,
+    "part": 1,
+    "input": "A would gain 54 happiness units by sitting next to B.\nA would lose 79 happiness units by sitting next to C.\nA would lose 2 happiness units by sitting next to D.\nB would gain 83 happiness units by sitting next to A.\nB would lose 7 happiness units by sitting next to C.\nB would lose 63 happiness units by sitting next to D.\nC would lose 62 happiness units by sitting next to A.\nC would gain 60 happiness units by sitting next to B.\nC would gain 55 happiness units by sitting next to D.\nD would gain 46 happiness units by sitting next to A.\nD would lose 7 happiness units by sitting next to B.\nD would gain 41 happiness units by sitting next to C.",
+    "expected": "330",
+    "label": "Official sample weights; neutral insertion checked by permutation"
+  },
+  {
+    "year": 2015,
+    "day": 13,
+    "part": 1,
+    "input": "A would lose 1 happiness units by sitting next to B.\nA would lose 2 happiness units by sitting next to C.\nB would lose 1 happiness units by sitting next to A.\nB would lose 3 happiness units by sitting next to C.\nC would lose 2 happiness units by sitting next to A.\nC would lose 3 happiness units by sitting next to B.",
+    "expected": "-12",
+    "label": "All pair weights negative"
+  },
+  {
+    "year": 2015,
+    "day": 13,
+    "part": 2,
+    "input": "A would gain 54 happiness units by sitting next to B.\nA would lose 79 happiness units by sitting next to C.\nA would lose 2 happiness units by sitting next to D.\nB would gain 83 happiness units by sitting next to A.\nB would lose 7 happiness units by sitting next to C.\nB would lose 63 happiness units by sitting next to D.\nC would lose 62 happiness units by sitting next to A.\nC would gain 60 happiness units by sitting next to B.\nC would gain 55 happiness units by sitting next to D.\nD would gain 46 happiness units by sitting next to A.\nD would lose 7 happiness units by sitting next to B.\nD would gain 41 happiness units by sitting next to C.",
+    "expected": "286",
+    "label": "Official sample weights; neutral insertion checked by permutation"
+  },
+  {
+    "year": 2015,
+    "day": 13,
+    "part": 2,
+    "input": "A would lose 1 happiness units by sitting next to B.\nA would lose 2 happiness units by sitting next to C.\nB would lose 1 happiness units by sitting next to A.\nB would lose 3 happiness units by sitting next to C.\nC would lose 2 happiness units by sitting next to A.\nC would lose 3 happiness units by sitting next to B.",
+    "expected": "-6",
+    "label": "All pair weights negative"
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 1,
+    "input": "A: speed 14; flight 10; rest 127.\nB: speed 16; flight 11; rest 162.",
+    "expected": "1120",
+    "label": "Official numeric example values in compact fixture at 1000 seconds",
+    "args": [
+      "--seconds",
+      "1000"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 1,
+    "input": "A can fly 2 km/s for 1 seconds, but then must rest for 1 seconds.\nB can fly 1 km/s for 2 seconds, but then must rest for 1 seconds.",
+    "expected": "2",
+    "label": "Hand-checked joint lead at second two",
+    "args": [
+      "--seconds",
+      "2"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 1,
+    "input": "A can fly 3 km/s for 1 seconds, but then must rest for 1 seconds.",
+    "expected": "3756",
+    "label": "Default duration: 1252 flight seconds"
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 2,
+    "input": "A: speed 14; flight 10; rest 127.\nB: speed 16; flight 11; rest 162.",
+    "expected": "689",
+    "label": "Official numeric example values in compact fixture at 1000 seconds",
+    "args": [
+      "--seconds",
+      "1000"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 2,
+    "input": "A can fly 2 km/s for 1 seconds, but then must rest for 1 seconds.\nB can fly 1 km/s for 2 seconds, but then must rest for 1 seconds.",
+    "expected": "2",
+    "label": "Hand-checked joint lead at second two",
+    "args": [
+      "--seconds",
+      "2"
+    ]
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "part": 2,
+    "input": "A can fly 3 km/s for 1 seconds, but then must rest for 1 seconds.",
+    "expected": "2503",
+    "label": "Default duration: 1252 flight seconds"
+  }
+]

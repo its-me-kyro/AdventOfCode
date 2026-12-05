@@ -1,0 +1,410 @@
+[
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 1,
+    "input": "#######\n#.G...#\n#...EG#\n#.#.#G#\n#..G#E#\n#.....#\n#######",
+    "expected": "27730",
+    "label": "Public mixed-army combat example"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 2,
+    "input": "#######\n#.G...#\n#...EG#\n#.#.#G#\n#..G#E#\n#.....#\n#######",
+    "expected": "4988",
+    "label": "Public mixed-army combat example"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 1,
+    "input": "#######\n#E..EG#\n#.#G.E#\n#E.##E#\n#G..#.#\n#..E#.#\n#######",
+    "expected": "39514",
+    "label": "Public mixed-army combat example with multiple movement choices"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 2,
+    "input": "#######\n#E..EG#\n#.#G.E#\n#E.##E#\n#G..#.#\n#..E#.#\n#######",
+    "expected": "31284",
+    "label": "Public mixed-army combat example with multiple movement choices"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 1,
+    "input": "####\n#EG#\n####",
+    "expected": "134",
+    "label": "One adjacent rival per side; elves already win at base attack"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 2,
+    "input": "####\n#EG#\n####",
+    "expected": "134",
+    "label": "One adjacent rival per side; elves already win at base attack"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 1,
+    "input": "####\n#GE#\n####",
+    "expected": "134",
+    "label": "Goblins act first; elf needs attack 4 to survive"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 2,
+    "input": "####\n#GE#\n####",
+    "expected": "2500",
+    "label": "Goblins act first; elf needs attack 4 to survive"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 1,
+    "input": "#####\n#EGE#\n#####",
+    "expected": "9933",
+    "label": "Last goblin is defeated before the third unit can start its turn; incomplete final round"
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "part": 2,
+    "input": "#####\n#EGE#\n#####",
+    "expected": "9933",
+    "label": "Last goblin is defeated before the third unit can start its turn; incomplete final round"
+  },
+  {
+    "year": 2018,
+    "day": 16,
+    "part": 1,
+    "input": "Before: [3, 2, 1, 1]\n9 2 1 2\nAfter:  [3, 2, 2, 1]",
+    "expected": "1",
+    "label": "Public opcode ambiguity sample matches three operations"
+  },
+  {
+    "year": 2018,
+    "day": 16,
+    "part": 1,
+    "input": "Before: [2, 3, 6, 7]\n9 2 0 0\nAfter:  [8, 3, 6, 7]\n\nBefore: [3, 7, 8, 6]\n15 3 0 1\nAfter:  [3, 6, 8, 6]\n\nBefore: [8, 1, 1, 0]\n15 2 3 0\nAfter:  [4, 1, 1, 0]\n\nBefore: [8, 5, 8, 6]\n8 3 3 1\nAfter:  [8, 36, 8, 6]\n\nBefore: [3, 6, 3, 8]\n1 3 0 3\nAfter:  [3, 6, 3, 0]\n\nBefore: [5, 5, 6, 7]\n1 2 0 3\nAfter:  [5, 5, 6, 0]\n\nBefore: [4, 8, 0, 5]\n1 0 0 2\nAfter:  [4, 8, 0, 5]\n\nBefore: [8, 5, 1, 8]\n1 1 1 2\nAfter:  [8, 5, 5, 8]\n\nBefore: [3, 0, 3, 6]\n4 0 3 0\nAfter:  [2, 0, 3, 6]\n\nBefore: [0, 5, 4, 3]\n10 3 0 2\nAfter:  [0, 5, 0, 3]\n\nBefore: [8, 3, 2, 2]\n10 1 3 0\nAfter:  [3, 3, 2, 2]\n\nBefore: [6, 2, 7, 1]\n11 3 1 0\nAfter:  [3, 2, 7, 1]\n\nBefore: [6, 6, 1, 4]\n11 1 1 2\nAfter:  [6, 6, 6, 4]\n\nBefore: [6, 3, 5, 6]\n14 0 2 3\nAfter:  [6, 3, 5, 6]\n\nBefore: [7, 0, 0, 3]\n14 1 2 1\nAfter:  [7, 2, 0, 3]\n\nBefore: [6, 0, 8, 1]\n12 0 0 1\nAfter:  [6, 6, 8, 1]\n\nBefore: [3, 4, 4, 1]\n12 0 1 3\nAfter:  [3, 4, 4, 3]\n\nBefore: [2, 4, 0, 8]\n12 0 3 1\nAfter:  [2, 2, 0, 8]\n\nBefore: [5, 2, 5, 3]\n2 0 1 2\nAfter:  [5, 2, 0, 3]\n\nBefore: [7, 6, 7, 1]\n2 0 0 1\nAfter:  [7, 0, 7, 1]\n\nBefore: [7, 7, 2, 1]\n2 3 3 2\nAfter:  [7, 7, 3, 1]\n\nBefore: [0, 0, 0, 3]\n3 2 1 0\nAfter:  [1, 0, 0, 3]\n\nBefore: [4, 4, 6, 7]\n3 0 0 0\nAfter:  [0, 4, 6, 7]\n\nBefore: [1, 7, 1, 5]\n5 1 3 1\nAfter:  [1, 1, 1, 5]\n\nBefore: [3, 5, 6, 5]\n5 3 3 1\nAfter:  [3, 1, 6, 5]\n\nBefore: [2, 4, 1, 0]\n7 2 1 1\nAfter:  [2, 0, 1, 0]\n\nBefore: [4, 4, 1, 6]\n7 2 2 3\nAfter:  [4, 4, 1, 0]\n\nBefore: [7, 8, 6, 7]\n7 1 0 1\nAfter:  [7, 1, 6, 7]\n\nBefore: [1, 6, 6, 6]\n7 1 1 0\nAfter:  [0, 6, 6, 6]\n\nBefore: [8, 7, 0, 8]\n0 3 0 2\nAfter:  [8, 7, 0, 8]\n\nBefore: [6, 6, 5, 5]\n0 0 1 1\nAfter:  [6, 0, 5, 5]\n\nBefore: [6, 5, 8, 3]\n0 2 0 3\nAfter:  [6, 5, 8, 0]\n\nBefore: [0, 4, 3, 1]\n0 0 0 1\nAfter:  [0, 1, 3, 1]\n\nBefore: [2, 2, 1, 5]\n0 0 2 1\nAfter:  [2, 0, 1, 5]\n\nBefore: [0, 1, 0, 4]\n13 0 2 0\nAfter:  [0, 1, 0, 4]\n\nBefore: [8, 2, 6, 2]\n13 3 1 1\nAfter:  [8, 0, 6, 2]\n\nBefore: [2, 1, 7, 6]\n13 3 0 3\nAfter:  [2, 1, 7, 0]\n\nBefore: [1, 6, 6, 2]\n13 1 3 0\nAfter:  [0, 6, 6, 2]\n\nBefore: [6, 8, 4, 2]\n6 3 2 1\nAfter:  [6, 0, 4, 2]\n\nBefore: [1, 3, 3, 2]\n6 3 2 3\nAfter:  [1, 3, 3, 0]\n\nBefore: [0, 1, 4, 8]\n6 3 2 0\nAfter:  [0, 1, 4, 8]\n\nBefore: [3, 8, 8, 8]\n6 2 3 2\nAfter:  [3, 8, 1, 8]",
+    "expected": "34",
+    "label": "Synthetic samples constructed by independent opcode enumeration"
+  },
+  {
+    "year": 2018,
+    "day": 16,
+    "part": 2,
+    "input": "Before: [2, 3, 6, 7]\n9 2 0 0\nAfter:  [8, 3, 6, 7]\n\nBefore: [3, 7, 8, 6]\n15 3 0 1\nAfter:  [3, 6, 8, 6]\n\nBefore: [8, 1, 1, 0]\n15 2 3 0\nAfter:  [4, 1, 1, 0]\n\nBefore: [8, 5, 8, 6]\n8 3 3 1\nAfter:  [8, 36, 8, 6]\n\nBefore: [3, 6, 3, 8]\n1 3 0 3\nAfter:  [3, 6, 3, 0]\n\nBefore: [5, 5, 6, 7]\n1 2 0 3\nAfter:  [5, 5, 6, 0]\n\nBefore: [4, 8, 0, 5]\n1 0 0 2\nAfter:  [4, 8, 0, 5]\n\nBefore: [8, 5, 1, 8]\n1 1 1 2\nAfter:  [8, 5, 5, 8]\n\nBefore: [3, 0, 3, 6]\n4 0 3 0\nAfter:  [2, 0, 3, 6]\n\nBefore: [0, 5, 4, 3]\n10 3 0 2\nAfter:  [0, 5, 0, 3]\n\nBefore: [8, 3, 2, 2]\n10 1 3 0\nAfter:  [3, 3, 2, 2]\n\nBefore: [6, 2, 7, 1]\n11 3 1 0\nAfter:  [3, 2, 7, 1]\n\nBefore: [6, 6, 1, 4]\n11 1 1 2\nAfter:  [6, 6, 6, 4]\n\nBefore: [6, 3, 5, 6]\n14 0 2 3\nAfter:  [6, 3, 5, 6]\n\nBefore: [7, 0, 0, 3]\n14 1 2 1\nAfter:  [7, 2, 0, 3]\n\nBefore: [6, 0, 8, 1]\n12 0 0 1\nAfter:  [6, 6, 8, 1]\n\nBefore: [3, 4, 4, 1]\n12 0 1 3\nAfter:  [3, 4, 4, 3]\n\nBefore: [2, 4, 0, 8]\n12 0 3 1\nAfter:  [2, 2, 0, 8]\n\nBefore: [5, 2, 5, 3]\n2 0 1 2\nAfter:  [5, 2, 0, 3]\n\nBefore: [7, 6, 7, 1]\n2 0 0 1\nAfter:  [7, 0, 7, 1]\n\nBefore: [7, 7, 2, 1]\n2 3 3 2\nAfter:  [7, 7, 3, 1]\n\nBefore: [0, 0, 0, 3]\n3 2 1 0\nAfter:  [1, 0, 0, 3]\n\nBefore: [4, 4, 6, 7]\n3 0 0 0\nAfter:  [0, 4, 6, 7]\n\nBefore: [1, 7, 1, 5]\n5 1 3 1\nAfter:  [1, 1, 1, 5]\n\nBefore: [3, 5, 6, 5]\n5 3 3 1\nAfter:  [3, 1, 6, 5]\n\nBefore: [2, 4, 1, 0]\n7 2 1 1\nAfter:  [2, 0, 1, 0]\n\nBefore: [4, 4, 1, 6]\n7 2 2 3\nAfter:  [4, 4, 1, 0]\n\nBefore: [7, 8, 6, 7]\n7 1 0 1\nAfter:  [7, 1, 6, 7]\n\nBefore: [1, 6, 6, 6]\n7 1 1 0\nAfter:  [0, 6, 6, 6]\n\nBefore: [8, 7, 0, 8]\n0 3 0 2\nAfter:  [8, 7, 0, 8]\n\nBefore: [6, 6, 5, 5]\n0 0 1 1\nAfter:  [6, 0, 5, 5]\n\nBefore: [6, 5, 8, 3]\n0 2 0 3\nAfter:  [6, 5, 8, 0]\n\nBefore: [0, 4, 3, 1]\n0 0 0 1\nAfter:  [0, 1, 3, 1]\n\nBefore: [2, 2, 1, 5]\n0 0 2 1\nAfter:  [2, 0, 1, 5]\n\nBefore: [0, 1, 0, 4]\n13 0 2 0\nAfter:  [0, 1, 0, 4]\n\nBefore: [8, 2, 6, 2]\n13 3 1 1\nAfter:  [8, 0, 6, 2]\n\nBefore: [2, 1, 7, 6]\n13 3 0 3\nAfter:  [2, 1, 7, 0]\n\nBefore: [1, 6, 6, 2]\n13 1 3 0\nAfter:  [0, 6, 6, 2]\n\nBefore: [6, 8, 4, 2]\n6 3 2 1\nAfter:  [6, 0, 4, 2]\n\nBefore: [1, 3, 3, 2]\n6 3 2 3\nAfter:  [1, 3, 3, 0]\n\nBefore: [0, 1, 4, 8]\n6 3 2 0\nAfter:  [0, 1, 4, 8]\n\nBefore: [3, 8, 8, 8]\n6 2 3 2\nAfter:  [3, 8, 1, 8]\n\n\n2 6 0 0\n1 0 7 0\n2 5 0 1\n4 0 1 2\n6 0 1 3",
+    "expected": "42",
+    "label": "Uniquely decoded nonidentity numeric opcode mapping and multiply-immediate program"
+  },
+  {
+    "year": 2018,
+    "day": 16,
+    "part": 2,
+    "input": "Before: [2, 3, 6, 7]\n9 2 0 0\nAfter:  [8, 3, 6, 7]\n\nBefore: [3, 7, 8, 6]\n15 3 0 1\nAfter:  [3, 6, 8, 6]\n\nBefore: [8, 1, 1, 0]\n15 2 3 0\nAfter:  [4, 1, 1, 0]\n\nBefore: [8, 5, 8, 6]\n8 3 3 1\nAfter:  [8, 36, 8, 6]\n\nBefore: [3, 6, 3, 8]\n1 3 0 3\nAfter:  [3, 6, 3, 0]\n\nBefore: [5, 5, 6, 7]\n1 2 0 3\nAfter:  [5, 5, 6, 0]\n\nBefore: [4, 8, 0, 5]\n1 0 0 2\nAfter:  [4, 8, 0, 5]\n\nBefore: [8, 5, 1, 8]\n1 1 1 2\nAfter:  [8, 5, 5, 8]\n\nBefore: [3, 0, 3, 6]\n4 0 3 0\nAfter:  [2, 0, 3, 6]\n\nBefore: [0, 5, 4, 3]\n10 3 0 2\nAfter:  [0, 5, 0, 3]\n\nBefore: [8, 3, 2, 2]\n10 1 3 0\nAfter:  [3, 3, 2, 2]\n\nBefore: [6, 2, 7, 1]\n11 3 1 0\nAfter:  [3, 2, 7, 1]\n\nBefore: [6, 6, 1, 4]\n11 1 1 2\nAfter:  [6, 6, 6, 4]\n\nBefore: [6, 3, 5, 6]\n14 0 2 3\nAfter:  [6, 3, 5, 6]\n\nBefore: [7, 0, 0, 3]\n14 1 2 1\nAfter:  [7, 2, 0, 3]\n\nBefore: [6, 0, 8, 1]\n12 0 0 1\nAfter:  [6, 6, 8, 1]\n\nBefore: [3, 4, 4, 1]\n12 0 1 3\nAfter:  [3, 4, 4, 3]\n\nBefore: [2, 4, 0, 8]\n12 0 3 1\nAfter:  [2, 2, 0, 8]\n\nBefore: [5, 2, 5, 3]\n2 0 1 2\nAfter:  [5, 2, 0, 3]\n\nBefore: [7, 6, 7, 1]\n2 0 0 1\nAfter:  [7, 0, 7, 1]\n\nBefore: [7, 7, 2, 1]\n2 3 3 2\nAfter:  [7, 7, 3, 1]\n\nBefore: [0, 0, 0, 3]\n3 2 1 0\nAfter:  [1, 0, 0, 3]\n\nBefore: [4, 4, 6, 7]\n3 0 0 0\nAfter:  [0, 4, 6, 7]\n\nBefore: [1, 7, 1, 5]\n5 1 3 1\nAfter:  [1, 1, 1, 5]\n\nBefore: [3, 5, 6, 5]\n5 3 3 1\nAfter:  [3, 1, 6, 5]\n\nBefore: [2, 4, 1, 0]\n7 2 1 1\nAfter:  [2, 0, 1, 0]\n\nBefore: [4, 4, 1, 6]\n7 2 2 3\nAfter:  [4, 4, 1, 0]\n\nBefore: [7, 8, 6, 7]\n7 1 0 1\nAfter:  [7, 1, 6, 7]\n\nBefore: [1, 6, 6, 6]\n7 1 1 0\nAfter:  [0, 6, 6, 6]\n\nBefore: [8, 7, 0, 8]\n0 3 0 2\nAfter:  [8, 7, 0, 8]\n\nBefore: [6, 6, 5, 5]\n0 0 1 1\nAfter:  [6, 0, 5, 5]\n\nBefore: [6, 5, 8, 3]\n0 2 0 3\nAfter:  [6, 5, 8, 0]\n\nBefore: [0, 4, 3, 1]\n0 0 0 1\nAfter:  [0, 1, 3, 1]\n\nBefore: [2, 2, 1, 5]\n0 0 2 1\nAfter:  [2, 0, 1, 5]\n\nBefore: [0, 1, 0, 4]\n13 0 2 0\nAfter:  [0, 1, 0, 4]\n\nBefore: [8, 2, 6, 2]\n13 3 1 1\nAfter:  [8, 0, 6, 2]\n\nBefore: [2, 1, 7, 6]\n13 3 0 3\nAfter:  [2, 1, 7, 0]\n\nBefore: [1, 6, 6, 2]\n13 1 3 0\nAfter:  [0, 6, 6, 2]\n\nBefore: [6, 8, 4, 2]\n6 3 2 1\nAfter:  [6, 0, 4, 2]\n\nBefore: [1, 3, 3, 2]\n6 3 2 3\nAfter:  [1, 3, 3, 0]\n\nBefore: [0, 1, 4, 8]\n6 3 2 0\nAfter:  [0, 1, 4, 8]\n\nBefore: [3, 8, 8, 8]\n6 2 3 2\nAfter:  [3, 8, 1, 8]\n\n\n2 6 0 0\n1 0 7 0\n2 5 0 1\n4 0 1 2\n6 0 1 3\n14 0 1 0",
+    "expected": "43",
+    "label": "Same unique mapping with final bitwise immediate operation"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=495, y=2..7\ny=7, x=495..501\nx=501, y=3..7\nx=498, y=2..4\nx=506, y=1..2\nx=498, y=10..13\nx=504, y=10..13\ny=13, x=498..504",
+    "expected": "57",
+    "label": "Public nested-basin sample"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=495, y=2..7\ny=7, x=495..501\nx=501, y=3..7\nx=498, y=2..4\nx=506, y=1..2\nx=498, y=10..13\nx=504, y=10..13\ny=13, x=498..504",
+    "expected": "29",
+    "label": "Public nested-basin sample"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=499, y=1..3\nx=501, y=1..3\ny=3, x=499..501",
+    "expected": "8",
+    "label": "Narrow basin with two outer spill columns"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=499, y=1..3\nx=501, y=1..3\ny=3, x=499..501",
+    "expected": "2",
+    "label": "Narrow basin with two outer spill columns"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "y=2, x=499..501",
+    "expected": "2",
+    "label": "Open shelf redirects water around both sides"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "y=2, x=499..501",
+    "expected": "0",
+    "label": "Open shelf redirects water around both sides"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=499, y=1..4500\nx=501, y=1..4500\ny=4500, x=499..501",
+    "expected": "13499",
+    "label": "Deep basin validates explicit stack and both spill columns"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=499, y=1..4500\nx=501, y=1..4500\ny=4500, x=499..501",
+    "expected": "4499",
+    "label": "Deep basin validates explicit stack and both spill columns"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=495, y=8..8\nx=495, y=9..9\nx=496, y=1..1\nx=496, y=8..8\nx=496, y=11..11\nx=497, y=4..4\nx=497, y=9..9\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=8..8\nx=499, y=4..4\nx=499, y=7..7\nx=499, y=9..9\nx=499, y=11..11\nx=500, y=4..4\nx=500, y=7..7\nx=500, y=11..11\nx=501, y=1..1\nx=501, y=5..5\nx=501, y=7..7\nx=501, y=9..9\nx=502, y=1..1\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=9..9\nx=502, y=10..10\nx=502, y=11..11\nx=503, y=1..1\nx=503, y=2..2\nx=503, y=8..8\nx=503, y=10..10\nx=504, y=4..4\nx=504, y=5..5\nx=504, y=7..7\nx=504, y=9..9\nx=504, y=10..10\nx=505, y=10..10",
+    "expected": "35",
+    "label": "Independent fixed-point reference, irregular basin 1"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=495, y=8..8\nx=495, y=9..9\nx=496, y=1..1\nx=496, y=8..8\nx=496, y=11..11\nx=497, y=4..4\nx=497, y=9..9\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=8..8\nx=499, y=4..4\nx=499, y=7..7\nx=499, y=9..9\nx=499, y=11..11\nx=500, y=4..4\nx=500, y=7..7\nx=500, y=11..11\nx=501, y=1..1\nx=501, y=5..5\nx=501, y=7..7\nx=501, y=9..9\nx=502, y=1..1\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=9..9\nx=502, y=10..10\nx=502, y=11..11\nx=503, y=1..1\nx=503, y=2..2\nx=503, y=8..8\nx=503, y=10..10\nx=504, y=4..4\nx=504, y=5..5\nx=504, y=7..7\nx=504, y=9..9\nx=504, y=10..10\nx=505, y=10..10",
+    "expected": "3",
+    "label": "Independent fixed-point reference, irregular basin 1"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=495, y=1..1\nx=495, y=4..4\nx=495, y=9..9\nx=495, y=10..10\nx=496, y=6..6\nx=496, y=7..7\nx=496, y=10..10\nx=497, y=3..3\nx=497, y=5..5\nx=497, y=7..7\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=10..10\nx=498, y=11..11\nx=499, y=5..5\nx=499, y=7..7\nx=500, y=2..2\nx=500, y=3..3\nx=500, y=4..4\nx=500, y=5..5\nx=500, y=7..7\nx=500, y=8..8\nx=501, y=5..5\nx=501, y=7..7\nx=501, y=10..10\nx=502, y=1..1\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=8..8\nx=502, y=11..11\nx=503, y=2..2\nx=503, y=3..3\nx=503, y=10..10\nx=504, y=9..9\nx=504, y=10..10\nx=505, y=4..4",
+    "expected": "31",
+    "label": "Independent fixed-point reference, irregular basin 2"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=495, y=1..1\nx=495, y=4..4\nx=495, y=9..9\nx=495, y=10..10\nx=496, y=6..6\nx=496, y=7..7\nx=496, y=10..10\nx=497, y=3..3\nx=497, y=5..5\nx=497, y=7..7\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=10..10\nx=498, y=11..11\nx=499, y=5..5\nx=499, y=7..7\nx=500, y=2..2\nx=500, y=3..3\nx=500, y=4..4\nx=500, y=5..5\nx=500, y=7..7\nx=500, y=8..8\nx=501, y=5..5\nx=501, y=7..7\nx=501, y=10..10\nx=502, y=1..1\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=8..8\nx=502, y=11..11\nx=503, y=2..2\nx=503, y=3..3\nx=503, y=10..10\nx=504, y=9..9\nx=504, y=10..10\nx=505, y=4..4",
+    "expected": "8",
+    "label": "Independent fixed-point reference, irregular basin 2"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=495, y=8..8\nx=495, y=9..9\nx=495, y=10..10\nx=496, y=1..1\nx=496, y=2..2\nx=496, y=6..6\nx=496, y=7..7\nx=496, y=8..8\nx=497, y=3..3\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=9..9\nx=498, y=11..11\nx=499, y=3..3\nx=499, y=7..7\nx=499, y=10..10\nx=499, y=11..11\nx=500, y=2..2\nx=500, y=4..4\nx=500, y=5..5\nx=500, y=7..7\nx=501, y=1..1\nx=501, y=2..2\nx=501, y=5..5\nx=501, y=6..6\nx=501, y=7..7\nx=501, y=9..9\nx=501, y=11..11\nx=502, y=1..1\nx=502, y=2..2\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=9..9\nx=503, y=1..1\nx=503, y=9..9\nx=503, y=11..11\nx=504, y=3..3\nx=504, y=4..4\nx=504, y=7..7\nx=504, y=10..10\nx=505, y=9..9\nx=505, y=11..11",
+    "expected": "46",
+    "label": "Independent fixed-point reference, irregular basin 3"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=495, y=8..8\nx=495, y=9..9\nx=495, y=10..10\nx=496, y=1..1\nx=496, y=2..2\nx=496, y=6..6\nx=496, y=7..7\nx=496, y=8..8\nx=497, y=3..3\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=9..9\nx=498, y=11..11\nx=499, y=3..3\nx=499, y=7..7\nx=499, y=10..10\nx=499, y=11..11\nx=500, y=2..2\nx=500, y=4..4\nx=500, y=5..5\nx=500, y=7..7\nx=501, y=1..1\nx=501, y=2..2\nx=501, y=5..5\nx=501, y=6..6\nx=501, y=7..7\nx=501, y=9..9\nx=501, y=11..11\nx=502, y=1..1\nx=502, y=2..2\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=9..9\nx=503, y=1..1\nx=503, y=9..9\nx=503, y=11..11\nx=504, y=3..3\nx=504, y=4..4\nx=504, y=7..7\nx=504, y=10..10\nx=505, y=9..9\nx=505, y=11..11",
+    "expected": "7",
+    "label": "Independent fixed-point reference, irregular basin 3"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 1,
+    "input": "x=495, y=5..5\nx=495, y=10..10\nx=496, y=2..2\nx=496, y=6..6\nx=497, y=3..3\nx=497, y=5..5\nx=497, y=6..6\nx=497, y=7..7\nx=497, y=11..11\nx=498, y=1..1\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=10..10\nx=499, y=3..3\nx=499, y=7..7\nx=500, y=3..3\nx=500, y=7..7\nx=500, y=9..9\nx=500, y=11..11\nx=501, y=7..7\nx=501, y=9..9\nx=502, y=1..1\nx=502, y=3..3\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=8..8\nx=502, y=9..9\nx=502, y=10..10\nx=503, y=1..1\nx=503, y=2..2\nx=503, y=5..5\nx=503, y=7..7\nx=503, y=8..8\nx=503, y=10..10\nx=503, y=11..11\nx=504, y=1..1\nx=504, y=7..7\nx=504, y=8..8\nx=505, y=6..6\nx=505, y=7..7",
+    "expected": "50",
+    "label": "Independent fixed-point reference, irregular basin 4"
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "part": 2,
+    "input": "x=495, y=5..5\nx=495, y=10..10\nx=496, y=2..2\nx=496, y=6..6\nx=497, y=3..3\nx=497, y=5..5\nx=497, y=6..6\nx=497, y=7..7\nx=497, y=11..11\nx=498, y=1..1\nx=498, y=2..2\nx=498, y=4..4\nx=498, y=5..5\nx=498, y=6..6\nx=498, y=7..7\nx=498, y=10..10\nx=499, y=3..3\nx=499, y=7..7\nx=500, y=3..3\nx=500, y=7..7\nx=500, y=9..9\nx=500, y=11..11\nx=501, y=7..7\nx=501, y=9..9\nx=502, y=1..1\nx=502, y=3..3\nx=502, y=4..4\nx=502, y=5..5\nx=502, y=6..6\nx=502, y=7..7\nx=502, y=8..8\nx=502, y=9..9\nx=502, y=10..10\nx=503, y=1..1\nx=503, y=2..2\nx=503, y=5..5\nx=503, y=7..7\nx=503, y=8..8\nx=503, y=10..10\nx=503, y=11..11\nx=504, y=1..1\nx=504, y=7..7\nx=504, y=8..8\nx=505, y=6..6\nx=505, y=7..7",
+    "expected": "21",
+    "label": "Independent fixed-point reference, irregular basin 4"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 1,
+    "input": ".#.#...|#.\n.....#|##|\n.|..|...#.\n..|#.....#\n#.#|||#|#|\n...#.||...\n.|....|...\n||...#|.#|\n|.||||..|.\n...#.|..|.",
+    "expected": "1147",
+    "label": "Public ten-minute acre sample"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 2,
+    "input": ".#.#...|#.\n.....#|##|\n.|..|...#.\n..|#.....#\n#.#|||#|#|\n...#.||...\n.|....|...\n||...#|.#|\n|.||||..|.\n...#.|..|.",
+    "expected": "0",
+    "label": "Public grid advanced by independent set-and-history simulation"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 1,
+    "input": ".|.#||....|#|..\n##||..|..#||..|\n|##|.#|#|#...||\n.#|.|##|#.||#||\n|..||...|#|###|\n#|.#..|.##||.||\n##|##.|..#.|##.\n.|.||..|#.|##|.\n|||.#|##.|#.||.\n||#.|#.|.|.|||#\n.|.|.....#.##.#\n.#|#.|..#||#.|.\n.|||..||.#|.|..\n.||.#..||.|.|#.\n#|####.||.|.#.|",
+    "expected": "2",
+    "label": "Independent set-and-history reference grid 4"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 2,
+    "input": ".|.#||....|#|..\n##||..|..#||..|\n|##|.#|#|#...||\n.#|.|##|#.||#||\n|..||...|#|###|\n#|.#..|.##||.||\n##|##.|..#.|##.\n.|.||..|#.|##|.\n|||.#|##.|#.||.\n||#.|#.|.|.|||#\n.|.|.....#.##.#\n.#|#.|..#||#.|.\n.|||..||.#|.|..\n.||.#..||.|.|#.\n#|####.||.|.#.|",
+    "expected": "2",
+    "label": "Independent set-and-history reference grid 4"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 1,
+    "input": "|##|..|..|..#.#\n#.##||.#.#..#|.\n#|#||.|....#...\n|..#.#|.||#.||.\n###.###.#|#|#.#\n.|#.|#..##|..#|\n.#|##.|#..|..##\n.#|.|.#|#|#.||#\n#||..|.#|#..#||\n.|##|..####.|.#\n.|..#|#.||#|..#\n.|###..|.||.|#|\n|.||#|.||.|.#.#\n||...#.#|.##..|\n#|.|##.#|..|...",
+    "expected": "8",
+    "label": "Independent set-and-history reference grid 93"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 2,
+    "input": "|##|..|..|..#.#\n#.##||.#.#..#|.\n#|#||.|....#...\n|..#.#|.||#.||.\n###.###.#|#|#.#\n.|#.|#..##|..#|\n.#|##.|#..|..##\n.#|.|.#|#|#.||#\n#||..|.#|#..#||\n.|##|..####.|.#\n.|..#|#.||#|..#\n.|###..|.||.|#|\n|.||#|.||.|.#.#\n||...#.#|.##..|\n#|.|##.#|..|...",
+    "expected": "8",
+    "label": "Independent set-and-history reference grid 93"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 1,
+    "input": ".||..|##|#||.#.\n###||||.|||.#.#\n|.###...#..##|#\n||#..##.|||||#|\n|#.|||.#||....#\n|.#||.#|#.#|#..\n#||#.#|#.|..|#.\n#.|##|##..|#.|#\n|||...#||.#.||.\n....||.|.#.....\n|||.#||.##.|#|#\n.|#||.##..#.#..\n.#||.###|#.|.#|\n#|#||.##|#|..|.\n|###|#.##|||||.",
+    "expected": "0",
+    "label": "Independent set-and-history reference grid 1237"
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "part": 2,
+    "input": ".||..|##|#||.#.\n###||||.|||.#.#\n|.###...#..##|#\n||#..##.|||||#|\n|#.|||.#||....#\n|.#||.#|#.#|#..\n#||#.#|#.|..|#.\n#.|##|##..|#.|#\n|||...#||.#.||.\n....||.|.#.....\n|||.#||.##.|#|#\n.|#||.##..#.#..\n.#||.###|#.|.#|\n#|#||.##|#|..|.\n|###|#.##|||||.",
+    "expected": "0",
+    "label": "Independent set-and-history reference grid 1237"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 0\nseti 5 0 1\nseti 6 0 2\naddi 0 1 0\naddr 1 2 3\nsetr 1 0 0\nseti 8 0 4\nseti 9 0 5",
+    "expected": "6",
+    "label": "Public bound-IP machine example"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 5\nmuli 0 9 0\naddi 0 7 0",
+    "expected": "7",
+    "label": "Interpreter fallback with behavioral difference between initial register values"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 5\nmuli 0 9 0\naddi 0 7 0",
+    "expected": "16",
+    "label": "Interpreter fallback with behavioral difference between initial register values"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 2\nseti 36 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "91",
+    "label": "Exact divisor-loop shape; square root divisor must count only once"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 2\nseti 36 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "92",
+    "label": "Exact divisor-loop shape; square root divisor must count only once"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 2\nseti 36 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddi 0 9 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "81",
+    "label": "One changed accumulator opcode disables optimizer"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 2\nseti 36 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddi 0 9 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "82",
+    "label": "One changed accumulator opcode disables optimizer"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 2\nseti 6 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2\naddr 1 0 0\naddr 3 0 0\naddr 5 0 0",
+    "expected": "27",
+    "label": "Read back both loop counters and comparator after optimized exit"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 2\nseti 6 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2\naddr 1 0 0\naddr 3 0 0\naddr 5 0 0",
+    "expected": "28",
+    "label": "Read back both loop counters and comparator after optimized exit"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 2\nseti 10000000 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "24902280",
+    "label": "Large target sum from independent prime-factor divisor expansion"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 2\nseti 10000000 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 1 3 5\neqrr 5 4 5\naddr 5 2 2\naddi 2 1 2\naddr 1 0 0\naddi 3 1 3\ngtrr 3 4 5\naddr 2 5 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 5 2 2\nseti 1 0 2",
+    "expected": "24902281",
+    "label": "Large target sum from independent prime-factor divisor expansion"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 1,
+    "input": "#ip 2\nseti 10000000 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 3 1 5\neqrr 4 5 5\naddr 2 5 2\naddi 2 1 2\naddr 0 1 0\naddi 3 1 3\ngtrr 3 4 5\naddr 5 2 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 2 5 2\nseti 1 0 2",
+    "expected": "24902280",
+    "label": "Large target and all commutative operand orders reversed"
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "part": 2,
+    "input": "#ip 2\nseti 10000000 0 4\nseti 1 0 1\nseti 1 0 3\nmulr 3 1 5\neqrr 4 5 5\naddr 2 5 2\naddi 2 1 2\naddr 0 1 0\naddi 3 1 3\ngtrr 3 4 5\naddr 5 2 2\nseti 2 0 2\naddi 1 1 1\ngtrr 1 4 5\naddr 2 5 2\nseti 1 0 2",
+    "expected": "24902281",
+    "label": "Large target and all commutative operand orders reversed"
+  }
+]

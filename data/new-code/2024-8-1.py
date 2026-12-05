@@ -1,0 +1,20 @@
+PART = 1
+from pathlib import Path
+from collections import defaultdict
+from itertools import combinations
+g=Path("input.txt").read_text().strip().splitlines();h,w=len(g),len(g[0]);groups=defaultdict(list)
+for y,row in enumerate(g):
+    for x,c in enumerate(row):
+        if c!='.':groups[c].append((y,x))
+inside=lambda y,x:0<=y<h and 0<=x<w
+nodes=set()
+for points in groups.values():
+    for (y,x),(v,u) in combinations(points,2):
+        dy,dx=v-y,u-x
+        for sy,sx,ty,tx in ((y,x,-dy,-dx),(v,u,dy,dx)):
+            a,b=(sy+ty,sx+tx) if PART==1 else (sy,sx)
+            while inside(a,b):
+                nodes.add((a,b))
+                if PART==1:break
+                a,b=a+ty,b+tx
+print(len(nodes))

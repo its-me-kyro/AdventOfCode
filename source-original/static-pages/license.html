@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>License · Advent of Code Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-content { max-width: 680px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+    .page-content h1 { font-size: 1.9rem; margin-bottom: 1.5rem; }
+    .license-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">
+        <iconify-icon icon="mdi:snowflake" width="28" height="28"></iconify-icon>
+        <span>AoC Solutions</span>
+      </a>
+      <nav class="main-nav">
+        <a href="../index.html#explorer" class="nav-link">Explorer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener" class="nav-link">
+          <iconify-icon icon="mdi:github" width="20"></iconify-icon> Repo
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+          <iconify-icon icon="mdi:weather-night" id="theme-icon" width="22"></iconify-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <h1>MIT License</h1>
+    <div class="license-box">MIT License
+
+Copyright (c) 2026 Kyro
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <iconify-icon icon="mdi:snowflake" width="24"></iconify-icon>
+        <span>Advent of Code Solutions</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener">GitHub</a>
+        <a href="license.html">License</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="about.html">About</a>
+      </div>
+      <p class="footer-copy">
+        Made by <a href="https://github.com/its-me-kyro" target="_blank" rel="noopener">Kyro</a>
+        · &copy; <span id="year-now"></span> Kyro · MIT License
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const stored = localStorage.getItem("aoc-theme");
+      const theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+      const icon = document.getElementById("theme-icon");
+      if (icon) icon.setAttribute("icon", theme === "light" ? "mdi:white-balance-sunny" : "mdi:weather-night");
+      document.getElementById("theme-toggle")?.addEventListener("click", () => {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("aoc-theme", next);
+        icon.setAttribute("icon", next === "light" ? "mdi:white-balance-sunny" : "mdi:weather-night");
+      });
+      const y = document.getElementById("year-now");
+      if (y) y.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+PART = 1
+from pathlib import Path
+depth = score = count = 0
+garbage = cancel = False
+for c in Path("input.txt").read_text().rstrip("\r\n"):
+    if cancel:
+        cancel = False
+    elif garbage:
+        if c == "!":
+            cancel = True
+        elif c == ">":
+            garbage = False
+        else:
+            count += 1
+    elif c == "<":
+        garbage = True
+    elif c == "{":
+        depth += 1
+        score += depth
+    elif c == "}":
+        depth -= 1
+print(score if PART == 1 else count)

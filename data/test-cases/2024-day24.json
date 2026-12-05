@@ -1,0 +1,98 @@
+[
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "a: 0\nb: 1\n\nf XOR a -> z60\na OR b -> f\nf AND b -> z00\nz00 XOR f -> z02",
+    "expected": "1152921504606846977",
+    "label": "Shuffled gates, fanout, sparse and wide output"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "a: 0\nb: 1\n\na OR b -> z100\nz100 AND b -> z03\nb XOR b -> z01",
+    "expected": "1267650600228229401496703205384",
+    "label": "More than 64 exact output bits"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "y00: 1\nx00: 1\n\nx00 XOR y00 -> z00\nx00 AND y00 -> z01",
+    "expected": "2",
+    "label": "Generated 1-bit adder arithmetic"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "y01: 0\nx03: 1\nx01: 1\nx00: 1\ny02: 0\nx02: 1\ny00: 1\ny03: 0\n\ny03 XOR x03 -> rip\ny00 XOR x00 -> z00\ny00 AND x00 -> oga\ny03 AND x03 -> zyo\ny02 AND x02 -> lks\nppe OR lga -> idn\njxn OR zyo -> z04\ny02 XOR x02 -> cvt\noga XOR yyb -> z01\ncvt XOR idn -> z02\ny01 XOR x01 -> yyb\nami OR lks -> zre\noga AND yyb -> lga\ny01 AND x01 -> ppe\nidn AND cvt -> ami\nzre AND rip -> jxn\nzre XOR rip -> z03",
+    "expected": "16",
+    "label": "Generated 4-bit adder arithmetic"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "x06: 0\nx04: 1\ny09: 0\ny02: 1\ny11: 1\nx02: 0\ny01: 1\ny04: 0\nx10: 1\nx01: 0\nx08: 1\nx07: 1\ny07: 1\nx11: 0\ny00: 0\ny03: 0\ny06: 0\ny05: 0\nx03: 0\nx09: 1\ny08: 0\nx00: 1\nx05: 0\ny10: 0\n\nrdb AND fnh -> sxy\nx09 AND y09 -> fqh\nzlf AND ebk -> qgi\nqtw AND gka -> vhe\ny04 AND x04 -> ple\nhvb OR tya -> dnu\ny11 AND x11 -> oxc\nldj OR fqh -> vma\ny04 XOR x04 -> fnh\nmcy AND ggf -> beu\nqtw XOR gka -> z08\nmgz AND ecf -> tya\nx10 AND y10 -> jti\ny08 XOR x08 -> qtw\ny00 AND x00 -> jhc\nple OR sxy -> mgz\nxut AND bbe -> elb\nebk XOR zlf -> z02\nbft OR woh -> zlf\ndnu AND yvu -> hzu\ny07 XOR x07 -> ufi\nzfk OR vhe -> kgx\njti OR zia -> ggf\nrne AND vma -> zia\nqgi OR xow -> bbe\nrne XOR vma -> z10\nx06 AND y06 -> bqh\ny10 XOR x10 -> rne\nx01 AND y01 -> woh\nx03 XOR y03 -> xut\ny06 XOR x06 -> yvu\ny11 XOR x11 -> mcy\nxut XOR bbe -> z03\nkyq OR nmi -> gka\nx09 XOR y09 -> wcp\ny03 AND x03 -> wnk\nmgz XOR ecf -> z05\nyvu XOR dnu -> z06\nufi XOR kzm -> z07\nwcp AND kgx -> ldj\njhc XOR gck -> z01\ny05 XOR x05 -> ecf\nrdb XOR fnh -> z04\nx00 XOR y00 -> z00\nx07 AND y07 -> nmi\ngck AND jhc -> bft\ny05 AND x05 -> hvb\noxc OR beu -> z12\ny02 AND x02 -> xow\nggf XOR mcy -> z11\nelb OR wnk -> rdb\nkzm AND ufi -> kyq\nbqh OR hzu -> kzm\nx02 XOR y02 -> ebk\ny08 AND x08 -> zfk\nkgx XOR wcp -> z09\ny01 XOR x01 -> gck",
+    "expected": "4119",
+    "label": "Generated 12-bit adder arithmetic"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 1,
+    "input": "x13: 0\ny20: 0\nx27: 0\nx37: 0\nx21: 0\nx30: 0\ny18: 0\nx16: 0\ny19: 0\nx42: 0\ny41: 0\nx17: 0\ny23: 0\ny21: 0\nx43: 0\ny31: 0\nx28: 0\ny03: 1\ny29: 0\nx07: 0\ny13: 0\ny34: 0\ny30: 0\ny02: 0\ny22: 0\ny33: 0\ny14: 0\nx38: 0\nx15: 0\nx01: 0\ny25: 0\ny16: 0\nx19: 0\nx12: 0\nx31: 0\nx24: 0\ny36: 0\nx04: 1\nx40: 0\nx33: 0\nx44: 1\nx18: 0\nx22: 0\ny40: 0\ny12: 0\nx32: 0\ny15: 0\ny35: 0\ny17: 0\nx05: 1\ny28: 0\nx41: 0\nx09: 0\nx35: 0\nx03: 1\ny24: 0\nx08: 0\nx10: 0\ny04: 0\nx29: 0\nx23: 0\ny11: 0\ny39: 0\ny26: 0\nx11: 0\nx14: 0\ny09: 0\ny43: 0\ny10: 0\nx00: 0\nx26: 0\ny06: 0\ny42: 0\nx25: 0\ny01: 1\nx02: 1\ny32: 0\ny37: 0\ny00: 1\ny27: 0\ny44: 1\nx06: 0\ny08: 0\nx39: 0\nx36: 0\ny07: 0\nx34: 0\ny05: 0\nx20: 0\ny38: 0\n\nvpx XOR rto -> z20\nbwh XOR jmn -> z08\nx39 XOR y39 -> rbx\ny15 AND x15 -> vtf\nems OR vsq -> dvn\nddl OR zws -> bah\nx38 XOR y38 -> rnq\nx18 AND y18 -> syl\ny40 AND x40 -> xnn\ny39 AND x39 -> pxk\ny30 XOR x30 -> wcl\ny34 AND x34 -> ylw\nfna AND ddi -> oyv\ngak XOR rrh -> z36\njwy XOR dgt -> z33\nucw OR ddx -> zmj\nxvm OR cgb -> cvo\ngec AND idq -> ouc\nx18 XOR y18 -> dkt\nnmm XOR joy -> z37\ny22 AND x22 -> xvm\ny37 AND x37 -> gkd\nbwh AND jmn -> wyg\ncvo AND vym -> uhd\noin OR kjb -> z45\nx31 XOR y31 -> owv\nesr OR ifv -> wki\nvlm OR xnn -> lgf\nusg AND zds -> mzv\ny00 AND x00 -> gec\nfna XOR ddi -> z09\ntxl OR dwz -> gzz\nlgf AND kkc -> vkn\nx33 XOR y33 -> jwy\nx23 XOR y23 -> vym\nqnb OR jff -> rsf\nx13 XOR y13 -> rli\ndgk AND sft -> ucw\nwcl AND zmj -> bwl\ntnn AND hkr -> osc\nbah AND qjo -> bgb\nzrj OR ioy -> qqc\nuiu OR osc -> rbt\ny37 XOR x37 -> joy\nrsf XOR wis -> z21\ndvn XOR bad -> z44\nlvz XOR uwu -> z40\name AND rbt -> brl\njwy AND dgt -> gce\ny01 AND x01 -> cja\ny36 XOR x36 -> gak\nx21 XOR y21 -> wis\nx04 AND y04 -> dwz\ny28 XOR x28 -> dbt\nyse OR byq -> sft\ny06 AND x06 -> cig\nsft XOR dgk -> z29\nhgh XOR bna -> z03\ny25 AND x25 -> tme\nx27 XOR y27 -> ame\nzkk OR brl -> gbg\nbwl OR udv -> mrt\nwcl XOR zmj -> z30\nrbs AND qqr -> kxv\nx30 AND y30 -> udv\nffq OR zuz -> adj\ndbt XOR gbg -> z28\nmyc OR pxk -> lvz\nx16 AND y16 -> nja\nx42 XOR y42 -> qbb\ny26 AND x26 -> uiu\nx25 XOR y25 -> qzv\nuhd OR quc -> qqr\nlvd XOR gzz -> z05\nzds XOR usg -> z15\nmys OR vea -> jmn\nlel XOR lbc -> z04\ndmb XOR nvu -> z19\nqbv AND onw -> eln\ny05 AND x05 -> mmc\nmau XOR qzv -> z25\nbgb OR gje -> gpn\nlvd AND gzz -> pnn\nx29 XOR y29 -> dgk\ny07 XOR x07 -> pkz\ny44 AND x44 -> oin\nija XOR pkz -> z07\ny15 XOR x15 -> usg\nija AND pkz -> mys\ny35 XOR x35 -> gmp\nx08 XOR y08 -> bwh\nzqn OR gce -> hoa\ny32 AND x32 -> oda\ny14 AND x14 -> zwu\nfqy AND ogz -> sln\nvfg OR hth -> rrh\nadj XOR ppl -> z22\ny12 AND x12 -> unu\nbgr AND gmp -> hth\ny04 XOR x04 -> lbc\nogz XOR fqy -> z06\nrnq XOR dxf -> z38\nx12 XOR y12 -> bbf\ndkt AND vdn -> sao\ngmp XOR bgr -> z35\nrbx AND zya -> myc\ny38 AND x38 -> xjl\nmmc OR pnn -> ogz\nylw OR bfi -> bgr\nfei AND dny -> vsq\ndbt AND gbg -> byq\nvwr XOR bnj -> z02\nx03 AND y03 -> gjj\nnal OR vkn -> yfp\nqjo XOR bah -> z11\nmau AND qzv -> gdx\nwyg OR ynd -> fna\nqqc XOR whk -> z32\ny31 AND x31 -> zrj\nunu OR rux -> trs\ngec XOR idq -> z01\nx27 AND y27 -> zkk\ndeg XOR hoa -> z34\nx11 XOR y11 -> qjo\nx40 XOR y40 -> uwu\ntnn XOR hkr -> z26\neau OR rzi -> dny\nvpx AND rto -> qnb\nqbb AND yfp -> rzi\nuwu AND lvz -> vlm\ny35 AND x35 -> vfg\ny24 XOR x24 -> rbs\nmrt XOR owv -> z31\ny17 AND x17 -> ahg\nbbf AND gpn -> rux\ny08 AND x08 -> ynd\nx16 XOR y16 -> onw\nx01 XOR y01 -> idq\noyv OR oan -> gck\nx26 XOR y26 -> hkr\nx07 AND y07 -> vea\ntme OR gdx -> tnn\nrnq AND dxf -> toe\ntrs XOR rli -> z13\nx20 AND y20 -> jff\nfei XOR dny -> z43\ny36 AND x36 -> hgp\nlgf XOR kkc -> z41\ngpn XOR bbf -> z12\ncja OR ouc -> vwr\ny33 AND x33 -> zqn\nx41 AND y41 -> nal\nvtf OR mzv -> qbv\nwki AND plh -> fyk\nnja OR eln -> xqt\ny14 XOR x14 -> plh\nogh OR wpd -> hgh\nx32 XOR y32 -> whk\nxqt AND shz -> ifi\nwki XOR plh -> z14\nx19 XOR y19 -> dmb\nahg OR ifi -> vdn\nowv AND mrt -> ioy\ny44 XOR x44 -> bad\nhgp OR nej -> nmm\ntrs AND rli -> esr\nhgh AND bna -> uno\nuno OR gjj -> lel\ny24 AND x24 -> rxu\ny43 AND x43 -> ems\nqbb XOR yfp -> z42\nvwr AND bnj -> ogh\ny21 AND x21 -> ffq\nqqc AND whk -> gdn\ny13 AND x13 -> ifv\nrsf AND wis -> zuz\ngdn OR oda -> dgt\nx02 XOR y02 -> bnj\ngkd OR aga -> dxf\ny19 AND x19 -> yzy\ny17 XOR x17 -> shz\ngck XOR vep -> z10\nvym XOR cvo -> z23\nx28 AND y28 -> yse\ny42 AND x42 -> eau\nvep AND gck -> ddl\nrxu OR kxv -> mau\nrrh AND gak -> nej\ny03 XOR x03 -> bna\ny05 XOR x05 -> lvd\nppl AND adj -> cgb\nx43 XOR y43 -> fei\nsao OR syl -> nvu\nx20 XOR y20 -> rto\nx11 AND y11 -> gje\nrbx XOR zya -> z39\nx29 AND y29 -> ddx\nsln OR cig -> ija\ny22 XOR x22 -> ppl\ndkt XOR vdn -> z18\nx41 XOR y41 -> kkc\nzwu OR fyk -> zds\nlbc AND lel -> txl\nx00 XOR y00 -> z00\ny06 XOR x06 -> fqy\nx09 AND y09 -> oan\ny23 AND x23 -> quc\nbad AND dvn -> kjb\nnvu AND dmb -> lai\nlai OR yzy -> vpx\nnmm AND joy -> aga\ndeg AND hoa -> bfi\nonw XOR qbv -> z16\nx02 AND y02 -> wpd\nqqr XOR rbs -> z24\ntoe OR xjl -> zya\name XOR rbt -> z27\ny34 XOR x34 -> deg\nx10 XOR y10 -> vep\ny10 AND x10 -> zws\nxqt XOR shz -> z17\nx09 XOR y09 -> ddi",
+    "expected": "35184372088903",
+    "label": "Generated 45-bit adder arithmetic"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 2,
+    "input": "x02: 0\ny01: 0\nx03: 0\ny00: 1\nx00: 0\ny02: 0\ny03: 0\nx01: 0\n\ny02 AND x02 -> cvs\nnqm AND mnp -> anb\nloy AND mlv -> rqe\nx02 XOR y02 -> mnp\nmlv XOR loy -> bzz\nx00 XOR y00 -> z00\ny01 XOR x01 -> loy\nx03 AND y03 -> z01\nx01 AND y01 -> uch\nmnp XOR nqm -> z02\nbzz OR ega -> z04\nx03 XOR y03 -> enq\nenq XOR rlh -> z03\nanb OR cvs -> rlh\nuch OR rqe -> nqm\nenq AND rlh -> ega\ny00 AND x00 -> mlv",
+    "expected": "bzz,z01",
+    "label": "Generated 4-bit repair: 1 independent corrupted output pairs",
+    "args": [
+      "--swaps",
+      "1"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 2,
+    "input": "x01: 0\nx00: 0\ny00: 1\ny01: 0\nx03: 0\ny04: 0\nx04: 0\nx02: 0\ny03: 0\ny02: 0\n\nyda XOR ebn -> z01\nx03 XOR y03 -> qix\ngyi AND xhj -> dvr\ny04 XOR x04 -> gyi\nayn XOR zed -> z02\nx03 AND y03 -> wpi\nwpi OR uyq -> zed\nx04 AND y04 -> ewp\nx00 XOR y00 -> z00\ny02 XOR x02 -> xhj\ny01 AND x01 -> pyr\ngyi XOR xhj -> z04\ny01 XOR x01 -> yda\nnkr XOR qix -> ysb\nqix AND nkr -> uyq\ny00 AND x00 -> ebn\nx02 AND y02 -> z03\nyuy OR pyr -> ayn\ndvr OR ewp -> z05\nayn AND zed -> osp\nyda AND ebn -> yuy\nysb OR osp -> nkr",
+    "expected": "xhj,ysb,z03,zed",
+    "label": "Generated 5-bit repair: 2 independent corrupted output pairs",
+    "args": [
+      "--swaps",
+      "2"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 2,
+    "input": "x04: 0\ny00: 1\nx01: 0\ny01: 0\ny03: 0\ny02: 0\nx05: 0\ny04: 0\ny05: 0\nx03: 0\ny06: 0\nx02: 0\nx00: 0\nx06: 0\n\nqee OR jbu -> svg\nx00 XOR y00 -> acs\nyez AND lfl -> hov\noxp XOR nde -> z03\nspl OR huo -> oxp\nx02 AND y02 -> ccb\nbka AND acs -> ijh\njor OR hov -> bka\nx03 XOR y03 -> nde\nzjt OR ccb -> yez\nnde AND oxp -> prq\ngcu AND yyx -> qee\nx05 AND y05 -> icm\nivf OR prq -> z07\nx01 XOR y01 -> yyx\nx02 XOR y02 -> cpl\nvrz XOR knt -> z06\ny06 XOR x06 -> knt\nsvg AND cpl -> ivf\nlfl XOR yez -> z01\ny05 XOR x05 -> z00\ny01 AND x01 -> jbu\nx06 AND y06 -> spl\ny00 AND x00 -> gcu\nijh OR icm -> vrz\nyyx XOR gcu -> z04\nx04 XOR y04 -> lfl\nacs XOR bka -> z05\ncpl XOR svg -> z02\nknt AND vrz -> huo\ny03 AND x03 -> zjt\nx04 AND y04 -> jor",
+    "expected": "acs,ccb,oxp,prq,z00,z01,z04,z07",
+    "label": "Generated 7-bit repair: 4 independent corrupted output pairs"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 2,
+    "input": "x00: 0\ny00: 1\ny08: 0\nx06: 0\nx08: 0\ny10: 0\nx01: 0\nx05: 0\ny01: 0\ny04: 0\nx09: 0\ny02: 0\nx02: 0\ny06: 0\ny11: 0\nx10: 0\ny09: 0\nx03: 0\nx11: 0\ny07: 0\nx07: 0\ny05: 0\nx04: 0\ny03: 0\n\nx04 XOR y04 -> sst\nleb AND dny -> xuq\ndnz OR kkf -> z12\nx09 XOR y09 -> vei\ny03 AND x03 -> z05\ny01 AND x01 -> xbc\nmrz OR voo -> vby\nosb AND yct -> hhi\ny00 XOR x00 -> z00\ntlh AND vby -> kkf\ny06 XOR x06 -> dny\nxuc XOR vei -> z09\nx04 AND y04 -> tyc\nx08 AND y08 -> tng\nx08 XOR y08 -> yct\ny10 XOR x10 -> hoj\nx07 XOR y07 -> tlh\nkam XOR ctd -> z03\nleb XOR dny -> z06\nlwz AND nxf -> azs\ncum XOR xyi -> z11\nruv OR lwg -> kam\nhhi OR tng -> xuc\ny10 AND x10 -> qku\nosb XOR yct -> z08\nx02 AND y02 -> ruv\nhoj XOR edn -> z10\ny09 AND x09 -> qgq\nzwg OR jbl -> buv\nxuq OR qgq -> edn\nbuv AND sst -> ilt\ny02 XOR x02 -> zfr\nzfr XOR tis -> z02\nhoj AND edn -> ago\nlwz XOR nxf -> zwg\nx03 XOR y03 -> ctd\ny05 AND x05 -> med\nxyi AND cum -> rkq\ntlh XOR vby -> z07\nsst XOR buv -> z04\ny00 AND x00 -> xgj\nx07 AND y07 -> dnz\nzfr AND tis -> lwg\nxbc OR geo -> tis\ny11 XOR x11 -> sve\nkam AND ctd -> jbl\nmed OR azs -> leb\nrkq OR kmv -> osb\nvei AND xuc -> voo\nago OR qku -> cum\nx11 AND y11 -> kmv\ny01 XOR x01 -> xyi\ny06 AND x06 -> mrz\ny05 XOR x05 -> lwz\nxgj AND sve -> geo\nxgj XOR sve -> z01\ntyc OR ilt -> nxf",
+    "expected": "osb,sve,voo,xuq,xyi,z05,z12,zwg",
+    "label": "Generated 12-bit repair: 4 independent corrupted output pairs"
+  },
+  {
+    "year": 2024,
+    "day": 24,
+    "part": 2,
+    "input": "y43: 0\ny24: 0\nx42: 0\ny20: 0\nx40: 0\nx39: 0\nx15: 0\nx14: 0\ny00: 1\ny34: 0\nx32: 0\ny08: 0\ny06: 0\ny21: 0\ny35: 0\nx20: 0\ny22: 0\nx00: 0\ny37: 0\nx27: 0\nx17: 0\ny04: 0\nx18: 0\nx24: 0\nx36: 0\nx16: 0\ny36: 0\nx06: 0\nx43: 0\nx11: 0\ny18: 0\nx35: 0\ny02: 0\ny38: 0\ny05: 0\nx44: 0\ny27: 0\nx09: 0\nx38: 0\ny14: 0\ny44: 0\nx37: 0\nx03: 0\nx34: 0\nx02: 0\ny25: 0\ny19: 0\nx33: 0\nx25: 0\ny23: 0\nx23: 0\ny26: 0\nx41: 0\nx07: 0\ny12: 0\ny11: 0\ny01: 0\nx29: 0\ny33: 0\nx05: 0\ny30: 0\nx28: 0\ny29: 0\ny03: 0\nx26: 0\ny17: 0\nx01: 0\ny09: 0\ny39: 0\nx30: 0\ny10: 0\nx22: 0\nx12: 0\nx04: 0\ny42: 0\ny41: 0\ny07: 0\ny16: 0\ny13: 0\ny15: 0\nx19: 0\ny31: 0\nx31: 0\nx21: 0\ny32: 0\ny28: 0\nx13: 0\nx10: 0\nx08: 0\ny40: 0\n\nx42 AND y42 -> mpc\ny14 XOR x14 -> flo\ndqm AND kzs -> viv\nczv XOR byg -> z03\nxbn AND jzc -> ypo\ny16 XOR x16 -> mbv\nobs AND lrl -> oox\none OR zrq -> mxr\ny16 AND x16 -> cym\ny12 XOR x12 -> ndw\nmba OR ihh -> tgu\ny05 XOR x05 -> drv\nioj XOR hbk -> z17\nyox OR fml -> obs\nrsc AND fwq -> pzn\nskb XOR qcp -> fhf\nx38 XOR y38 -> fow\nrky AND gcv -> mzp\nviv OR udr -> gur\ny23 AND x23 -> pyf\nxeb XOR obw -> z39\nzhy OR kjp -> ikf\nykw OR til -> rky\nxie XOR xge -> z40\nwbn AND ugs -> ymv\ncym OR osj -> ioj\nx01 XOR y01 -> jyv\nyje AND egj -> saw\ny00 XOR x00 -> z00\nx07 AND y07 -> bcd\ny18 AND x18 -> gxr\nx38 AND y38 -> wmg\ny12 AND x12 -> wzc\nahi OR wva -> fhn\ndqm XOR kzs -> z35\nx34 XOR y34 -> ypc\ny09 AND x09 -> wrs\ny24 XOR x24 -> oqo\ncwx OR xix -> kuy\nlzj OR mjn -> xah\nmcz AND wqd -> hwl\nquj AND mbv -> osj\ntab XOR fow -> z38\nx20 AND y20 -> zhy\nx13 AND y13 -> wva\njbd XOR oof -> z45\ncrw XOR ikf -> z21\ntfd XOR mxr -> z22\nhuh AND rhw -> exf\nmld OR lna -> rsc\nxhs OR stt -> sdo\nx29 XOR y29 -> sop\nrhl XOR czk -> z42\nndw XOR cei -> z12\nsop AND wab -> z09\ny27 AND x27 -> mdg\nx01 AND y01 -> lna\niqz AND bev -> ahi\ny43 XOR x43 -> huh\nncl OR rvp -> egj\nfwq XOR rsc -> z02\nx44 AND y44 -> yzn\nx40 AND y40 -> lbf\ny30 XOR x30 -> fat\ny22 AND x22 -> ncl\newh XOR hqb -> z33\nhqb AND ewh -> ihh\ny36 XOR x36 -> ejh\nwgj OR imb -> rqm\ny07 XOR x07 -> vej\nfat XOR pvo -> z30\nxge AND xie -> mjm\ny10 AND x10 -> xix\nxel OR omj -> wab\nlbf OR mjm -> wbn\ny15 XOR x15 -> lmn\ntgu XOR ypc -> z34\nsop XOR wab -> z29\nezg OR yzn -> z20\nx03 AND y03 -> imb\nx11 AND y11 -> zxb\nujb OR mza -> gcg\nx25 AND y25 -> fml\nx13 XOR y13 -> bev\noox OR zbw -> xbn\nmdg OR ypo -> yih\ny36 AND x36 -> ajy\nsaw OR pyf -> vac\nbtc OR ymv -> czk\nndw AND cei -> nun\noof AND jbd -> kjp\npan AND ioe -> ilg\nhqy AND nuq -> mza\nx15 AND y15 -> bzb\ntab AND fow -> vsc\ny03 XOR x03 -> byg\nvje XOR lhm -> z25\nlyf XOR jyv -> z01\nzua OR ekq -> luz\ny06 AND x06 -> ujb\nhwh AND sac -> ezg\nfhn XOR flo -> z14\nkjd OR fus -> oof\ny19 XOR x19 -> mfq\nx21 AND y21 -> one\nx44 XOR y44 -> hwh\nquj XOR mbv -> z16\nejh AND gur -> bqp\nyih XOR tku -> z28\nqqy OR exf -> sac\nejh XOR gur -> z36\ny29 AND x29 -> bms\ny43 AND x43 -> qqy\nvac AND oqo -> zpo\njru OR mpc -> rhw\nvej XOR gcg -> z07\nx32 AND y32 -> byi\nwzc OR nun -> iqz\ny17 XOR x17 -> hbk\ny32 XOR x32 -> pan\nzeo AND mfq -> fus\nczk AND rhl -> jru\ncps AND kol -> wzp\nkuy XOR lbo -> z11\nx04 AND y04 -> mjn\ny31 XOR x31 -> gcv\nx33 AND y33 -> mba\nrky XOR gcv -> z31\nmxr AND tfd -> rvp\niwy AND kee -> cwx\ny08 AND x08 -> pnd\nbyg AND czv -> wgj\ny21 XOR x21 -> crw\ny26 XOR x26 -> lrl\nx37 AND y37 -> gia\ncrw AND ikf -> zrq\nx08 XOR y08 -> mcz\ny02 XOR x02 -> fwq\nezv OR zxb -> cei\ntgu AND ypc -> kay\ny14 AND x14 -> stt\nx41 AND y41 -> btc\npnd OR hwl -> skb\nluz XOR vql -> z18\ny35 AND x35 -> udr\nvwl OR mzp -> ioe\nbms OR fhf -> pvo\njyv AND lyf -> mld\nx20 XOR y20 -> jbd\nvac XOR oqo -> z24\nhlp XOR rqm -> z04\nlmn XOR sdo -> z15\niqz XOR bev -> z13\ngxr OR wpy -> zeo\neud OR zpo -> vje\ngcg AND vej -> gxl\nvje AND lhm -> yox\nilg OR byi -> hqb\ny34 AND x34 -> cog\nx33 XOR y33 -> ewh\ny37 XOR x37 -> cps\nhwh XOR sac -> z44\nhtz OR pzn -> czv\nxeb AND obw -> cct\nugs XOR wbn -> z41\nwzp OR gia -> tab\ny04 XOR x04 -> hlp\nflo AND fhn -> xhs\ncog OR kay -> dqm\ny42 XOR x42 -> rhl\nx25 XOR y25 -> lhm\nobs XOR lrl -> z26\nhqy XOR nuq -> z06\negj XOR yje -> z23\ny19 AND x19 -> kjd\nx39 XOR y39 -> xeb\nqcp AND skb -> wob\ny26 AND x26 -> zbw\nbzb OR qdl -> xie\nx05 AND y05 -> hix\nrqm AND hlp -> lzj\nx23 XOR y23 -> yje\nhix OR tdt -> hqy\nx09 XOR y09 -> qcp\ny22 XOR x22 -> tfd\nx40 XOR y40 -> quj\nogx OR cct -> xge\nsdo AND lmn -> qdl\ntku AND yih -> omj\nxbn XOR jzc -> z27\nx10 XOR y10 -> kee\nvql AND luz -> wpy\ny11 XOR x11 -> lbo\nkol XOR cps -> z37\ny24 AND x24 -> eud\nkee XOR iwy -> z10\nx06 XOR y06 -> vwl\ny28 AND x28 -> xel\nx17 AND y17 -> ekq\nwqd XOR mcz -> z08\nx18 XOR y18 -> vql\nioe XOR pan -> z32\npvo AND fat -> ykw\nxah XOR drv -> z05\ny02 AND x02 -> htz\nwmg OR vsc -> obw\ny41 XOR x41 -> ugs\ngxl OR bcd -> wqd\nbqp OR ajy -> kol\nlbo AND kuy -> ezv\ny00 AND x00 -> lyf\nhbk AND ioj -> zua\nx39 AND y39 -> ogx\nrhw XOR huh -> z43\nx30 AND y30 -> til\ny27 XOR x27 -> jzc\nwrs OR wob -> iwy\nx28 XOR y28 -> tku\nx35 XOR y35 -> kzs\nzeo XOR mfq -> z19\nx31 AND y31 -> nuq\ndrv AND xah -> tdt",
+    "expected": "fhf,nuq,quj,vwl,xie,z09,z20,z45",
+    "label": "Generated 45-bit repair: 4 independent corrupted output pairs"
+  }
+]

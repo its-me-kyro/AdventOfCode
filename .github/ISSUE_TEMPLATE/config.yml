@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Advent of Code
+    url: https://adventofcode.com/about
+    about: Read the official event FAQ. This repository is independent.

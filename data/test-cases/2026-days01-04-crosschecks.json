@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2026,
+    "day": 1,
+    "part": 1,
+    "input": "19\n7\n7\n25\n25\n25\n4\n4\n4\n4\n30\n30\n30\n30\n30\n12\n12\n12\n12\n12\n12",
+    "expected": "1440",
+    "label": "Six independent IDs with distinct frequencies"
+  },
+  {
+    "year": 2026,
+    "day": 1,
+    "part": 2,
+    "input": "19\n7\n7\n25\n25\n25\n4\n4\n4\n4\n30\n30\n30\n30\n30\n12\n12\n12\n12\n12\n12",
+    "expected": "3325",
+    "label": "Six independent IDs with distinct frequencies"
+  },
+  {
+    "year": 2026,
+    "day": 2,
+    "part": 1,
+    "input": "rorvgy",
+    "expected": "26",
+    "label": "Independent route with repeated red waypoint"
+  },
+  {
+    "year": 2026,
+    "day": 2,
+    "part": 2,
+    "input": "rorvgy",
+    "expected": "31",
+    "label": "All distinct permutations of a six-instruction route"
+  },
+  {
+    "year": 2026,
+    "day": 3,
+    "part": 1,
+    "input": "#..#.\n##.#.\n..###\n...##\n.#.#.",
+    "expected": "1",
+    "label": "Axis-aligned check via unordered corner quadruples"
+  },
+  {
+    "year": 2026,
+    "day": 3,
+    "part": 2,
+    "input": "#..#.\n##.#.\n..###\n...##\n.#.#.",
+    "expected": "3",
+    "label": "All-square check via unordered corner quadruples"
+  },
+  {
+    "year": 2026,
+    "day": 4,
+    "part": 1,
+    "input": "rg?gr?\nr??g\n?o?v??\n???",
+    "expected": "8",
+    "label": "Independent grouping by residue for each barcode"
+  },
+  {
+    "year": 2026,
+    "day": 4,
+    "part": 2,
+    "input": "rg?gr?\nr??g\n?o?v??\n???",
+    "expected": "14",
+    "label": "Independent grouping by residue for the joined barcode"
+  }
+]

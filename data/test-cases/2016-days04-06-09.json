@@ -1,0 +1,255 @@
+[
+  {
+    "year": 2016,
+    "day": 4,
+    "part": 1,
+    "input": "aaaaa-bbb-z-y-x-123[abxyz]\na-b-c-d-e-f-g-h-987[abcde]\nnot-a-real-room-404[oarel]\ntotally-real-room-200[decoy]\n",
+    "expected": "1514",
+    "label": "Official checksum ordering example"
+  },
+  {
+    "year": 2016,
+    "day": 4,
+    "part": 1,
+    "input": "abcdefgh-12[abcde]\nhgfedcba-13[abcdf]\n",
+    "expected": "12",
+    "label": "Custom tie-breaking and decoy case"
+  },
+  {
+    "year": 2016,
+    "day": 4,
+    "part": 2,
+    "input": "northpole-object-storage-0[abcde]\nijmockjgz-jwezxo-nojmvbz-343[jozmb]\nmnqsgonkd-mns-rsnqzfd-27[nsdmq]\n",
+    "expected": "343",
+    "label": "Custom real target, invalid decoy and similar neighbor"
+  },
+  {
+    "year": 2016,
+    "day": 4,
+    "part": 2,
+    "input": "northpole-object-storage-52[oetra]\n",
+    "expected": "52",
+    "label": "Custom complete alphabet rotations"
+  },
+  {
+    "year": 2016,
+    "day": 6,
+    "part": 1,
+    "input": "eedadn\ndrvtee\neandsr\nraavrd\natevrs\ntsrnev\nsdttsa\nrasrtv\nnssdts\nntnada\nsvetve\ntesnvt\nvntsnd\nvrdear\ndvrsen\nenarar\n",
+    "expected": "easter",
+    "label": "Public sample, most common"
+  },
+  {
+    "year": 2016,
+    "day": 6,
+    "part": 2,
+    "input": "eedadn\ndrvtee\neandsr\nraavrd\natevrs\ntsrnev\nsdttsa\nrasrtv\nnssdts\nntnada\nsvetve\ntesnvt\nvntsnd\nvrdear\ndvrsen\nenarar\n",
+    "expected": "advent",
+    "label": "Public sample input, least common"
+  },
+  {
+    "year": 2016,
+    "day": 6,
+    "part": 1,
+    "input": "bxa\nayb\nayc\n",
+    "expected": "aya",
+    "label": "Custom independent columns and lexical tie"
+  },
+  {
+    "year": 2016,
+    "day": 6,
+    "part": 2,
+    "input": "bxa\nayb\nayc\n",
+    "expected": "bxa",
+    "label": "Custom least present symbol, never a zero count"
+  },
+  {
+    "year": 2016,
+    "day": 7,
+    "part": 1,
+    "input": "abba[mnop]qrst\nabcd[bddb]xyyx\naaaa[qwer]tyui\nioxxoj[asdfgh]zxcvbn\n",
+    "expected": "2",
+    "label": "Official ABBA examples"
+  },
+  {
+    "year": 2016,
+    "day": 7,
+    "part": 2,
+    "input": "aba[bab]xyz\nxyx[xyx]xyx\naaa[kek]eke\nzazbz[bzb]cdb\n",
+    "expected": "3",
+    "label": "Part 2 ABA/BAB examples"
+  },
+  {
+    "year": 2016,
+    "day": 7,
+    "part": 1,
+    "input": "aab[ba]aa\nabba[xyxx]ioxx[noon]yy\nzxxz[]a\n",
+    "expected": "1",
+    "label": "Custom boundary and later inner veto"
+  },
+  {
+    "year": 2016,
+    "day": 7,
+    "part": 2,
+    "input": "ab[bab]a\naba[aaa]aba[zzxyxy]xyx\naba[bbb]c\n",
+    "expected": "1",
+    "label": "Custom boundary and later inner match"
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 1,
+    "input": "rect 3x2\nrotate column x=1 by 1\nrotate row y=0 by 4\nrotate column x=1 by 1\n",
+    "expected": "6",
+    "label": "Official small display example",
+    "args": [
+      "--width",
+      "7",
+      "--height",
+      "3"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 2,
+    "input": "rect 3x2\nrotate column x=1 by 1\nrotate row y=0 by 4\nrotate column x=1 by 1\n",
+    "expected": ".#..#.#\n#.#....\n.#.....",
+    "label": "Official small display raster",
+    "args": [
+      "--width",
+      "7",
+      "--height",
+      "3"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 1,
+    "input": "rect 2x2\nrotate row y=1 by 50\nrotate column x=0 by 6\n",
+    "expected": "4",
+    "label": "Default 50 by 6 screen with full wrap"
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 2,
+    "input": "rect 1x1\nrotate column x=0 by 7\n",
+    "expected": ".....\n#....\n.....\n.....\n.....\n.....",
+    "label": "Unknown glyph preserves exact raster",
+    "args": [
+      "--width",
+      "5",
+      "--height",
+      "6"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 2,
+    "input": "rotate row y=0 by 49\nrect 1x1\nrotate row y=0 by 1\nrotate row y=0 by 48\nrect 1x1\nrotate row y=0 by 2\nrotate row y=0 by 45\nrect 1x1\nrotate row y=0 by 5\nrotate row y=0 by 44\nrect 1x1\nrotate row y=0 by 6\nrotate row y=0 by 43\nrect 1x1\nrotate row y=0 by 7\nrotate row y=0 by 39\nrect 1x1\nrotate row y=0 by 11\nrotate row y=0 by 38\nrect 1x1\nrotate row y=0 by 12\nrotate row y=0 by 35\nrect 1x1\nrotate row y=0 by 15\nrotate row y=0 by 34\nrect 1x1\nrotate row y=0 by 16\nrotate row y=0 by 33\nrect 1x1\nrotate row y=0 by 17\nrotate row y=0 by 32\nrect 1x1\nrotate row y=0 by 18\nrotate row y=0 by 30\nrect 1x1\nrotate row y=0 by 20\nrotate row y=0 by 29\nrect 1x1\nrotate row y=0 by 21\nrotate row y=0 by 28\nrect 1x1\nrotate row y=0 by 22\nrotate row y=0 by 27\nrect 1x1\nrotate row y=0 by 23\nrotate row y=0 by 24\nrect 1x1\nrotate row y=0 by 26\nrotate row y=0 by 23\nrect 1x1\nrotate row y=0 by 27\nrotate row y=0 by 20\nrect 1x1\nrotate row y=0 by 30\nrotate row y=0 by 17\nrect 1x1\nrotate row y=0 by 33\nrotate row y=0 by 14\nrect 1x1\nrotate row y=0 by 36\nrotate row y=0 by 13\nrect 1x1\nrotate row y=0 by 37\nrotate row y=0 by 12\nrect 1x1\nrotate row y=0 by 38\nrotate row y=0 by 8\nrect 1x1\nrotate row y=0 by 42\nrotate row y=0 by 7\nrect 1x1\nrotate row y=0 by 43\nrotate row y=0 by 5\nrect 1x1\nrotate row y=0 by 45\nrotate row y=0 by 2\nrect 1x1\nrotate row y=0 by 48\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 47\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 3\nrotate row y=1 by 45\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 5\nrotate row y=1 by 42\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 8\nrotate row y=1 by 40\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 10\nrotate row y=1 by 37\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 13\nrotate row y=1 by 35\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 15\nrotate row y=1 by 30\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 20\nrotate row y=1 by 25\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 25\nrotate row y=1 by 22\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 28\nrotate row y=1 by 20\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 30\nrotate row y=1 by 17\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 33\nrotate row y=1 by 13\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 37\nrotate row y=1 by 7\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 43\nrotate row y=1 by 5\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 45\nrotate row y=1 by 3\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 47\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 47\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 3\nrotate row y=2 by 45\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 5\nrotate row y=2 by 44\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 6\nrotate row y=2 by 43\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 7\nrotate row y=2 by 40\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 10\nrotate row y=2 by 35\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 15\nrotate row y=2 by 34\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 16\nrotate row y=2 by 33\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 17\nrotate row y=2 by 30\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 20\nrotate row y=2 by 29\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 21\nrotate row y=2 by 28\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 22\nrotate row y=2 by 25\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 25\nrotate row y=2 by 20\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 30\nrotate row y=2 by 19\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 31\nrotate row y=2 by 18\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 32\nrotate row y=2 by 17\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 33\nrotate row y=2 by 13\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 37\nrotate row y=2 by 7\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 43\nrotate row y=2 by 5\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 45\nrotate row y=2 by 4\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 46\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 49\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 1\nrotate row y=3 by 48\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 2\nrotate row y=3 by 47\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 3\nrotate row y=3 by 45\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 5\nrotate row y=3 by 42\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 8\nrotate row y=3 by 40\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 10\nrotate row y=3 by 35\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 15\nrotate row y=3 by 30\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 20\nrotate row y=3 by 25\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 25\nrotate row y=3 by 23\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 27\nrotate row y=3 by 22\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 28\nrotate row y=3 by 20\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 30\nrotate row y=3 by 17\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 33\nrotate row y=3 by 13\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 37\nrotate row y=3 by 7\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 43\nrotate row y=3 by 5\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 45\nrotate row y=3 by 3\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 47\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 47\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 3\nrotate row y=4 by 45\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 5\nrotate row y=4 by 42\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 8\nrotate row y=4 by 40\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 10\nrotate row y=4 by 37\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 13\nrotate row y=4 by 35\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 15\nrotate row y=4 by 30\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 20\nrotate row y=4 by 25\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 25\nrotate row y=4 by 22\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 28\nrotate row y=4 by 20\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 30\nrotate row y=4 by 17\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 33\nrotate row y=4 by 13\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 37\nrotate row y=4 by 10\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 40\nrotate row y=4 by 7\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 43\nrotate row y=4 by 5\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 45\nrotate row y=4 by 3\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 47\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 47\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 3\nrotate row y=5 by 45\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 5\nrotate row y=5 by 44\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 6\nrotate row y=5 by 43\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 7\nrotate row y=5 by 39\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 11\nrotate row y=5 by 38\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 12\nrotate row y=5 by 35\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 15\nrotate row y=5 by 34\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 16\nrotate row y=5 by 33\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 17\nrotate row y=5 by 32\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 18\nrotate row y=5 by 30\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 20\nrotate row y=5 by 24\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 26\nrotate row y=5 by 23\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 27\nrotate row y=5 by 22\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 28\nrotate row y=5 by 20\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 30\nrotate row y=5 by 17\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 33\nrotate row y=5 by 14\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 36\nrotate row y=5 by 13\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 37\nrotate row y=5 by 12\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 38\nrotate row y=5 by 9\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 41\nrotate row y=5 by 8\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 42\nrotate row y=5 by 5\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 45\nrotate row y=5 by 2\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 48\n",
+    "expected": "ABCEFGHIJK",
+    "label": "Custom default-size OCR covers MIT-licensed known glyphs"
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 2,
+    "input": "rect 1x1\nrotate row y=0 by 44\nrect 1x1\nrotate row y=0 by 6\nrotate row y=0 by 43\nrect 1x1\nrotate row y=0 by 7\nrotate row y=0 by 40\nrect 1x1\nrotate row y=0 by 10\nrotate row y=0 by 39\nrect 1x1\nrotate row y=0 by 11\nrotate row y=0 by 38\nrect 1x1\nrotate row y=0 by 12\nrotate row y=0 by 35\nrect 1x1\nrotate row y=0 by 15\nrotate row y=0 by 34\nrect 1x1\nrotate row y=0 by 16\nrotate row y=0 by 33\nrect 1x1\nrotate row y=0 by 17\nrotate row y=0 by 29\nrect 1x1\nrotate row y=0 by 21\nrotate row y=0 by 28\nrect 1x1\nrotate row y=0 by 22\nrotate row y=0 by 27\nrect 1x1\nrotate row y=0 by 23\nrotate row y=0 by 25\nrect 1x1\nrotate row y=0 by 25\nrotate row y=0 by 22\nrect 1x1\nrotate row y=0 by 28\nrotate row y=0 by 20\nrect 1x1\nrotate row y=0 by 30\nrotate row y=0 by 15\nrect 1x1\nrotate row y=0 by 35\nrotate row y=0 by 14\nrect 1x1\nrotate row y=0 by 36\nrotate row y=0 by 13\nrect 1x1\nrotate row y=0 by 37\nrotate row y=0 by 12\nrect 1x1\nrotate row y=0 by 38\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 45\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 5\nrotate row y=1 by 42\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 8\nrotate row y=1 by 40\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 10\nrotate row y=1 by 37\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 13\nrotate row y=1 by 35\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 15\nrotate row y=1 by 32\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 18\nrotate row y=1 by 30\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 20\nrotate row y=1 by 25\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 25\nrotate row y=1 by 22\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 28\nrotate row y=1 by 20\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 30\nrotate row y=1 by 12\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 38\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 45\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 5\nrotate row y=2 by 42\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 8\nrotate row y=2 by 40\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 10\nrotate row y=2 by 37\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 13\nrotate row y=2 by 35\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 15\nrotate row y=2 by 32\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 18\nrotate row y=2 by 30\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 20\nrotate row y=2 by 25\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 25\nrotate row y=2 by 22\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 28\nrotate row y=2 by 19\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 31\nrotate row y=2 by 17\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 33\nrotate row y=2 by 13\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 37\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 45\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 5\nrotate row y=3 by 42\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 8\nrotate row y=3 by 40\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 10\nrotate row y=3 by 39\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 11\nrotate row y=3 by 38\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 12\nrotate row y=3 by 35\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 15\nrotate row y=3 by 34\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 16\nrotate row y=3 by 33\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 17\nrotate row y=3 by 29\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 21\nrotate row y=3 by 28\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 22\nrotate row y=3 by 25\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 25\nrotate row y=3 by 22\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 28\nrotate row y=3 by 18\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 32\nrotate row y=3 by 14\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 36\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 45\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 5\nrotate row y=4 by 42\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 8\nrotate row y=4 by 40\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 10\nrotate row y=4 by 35\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 15\nrotate row y=4 by 33\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 17\nrotate row y=4 by 27\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 23\nrotate row y=4 by 25\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 25\nrotate row y=4 by 22\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 28\nrotate row y=4 by 18\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 32\nrotate row y=4 by 15\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 35\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 49\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 1\nrotate row y=5 by 48\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 2\nrotate row y=5 by 47\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 3\nrotate row y=5 by 44\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 6\nrotate row y=5 by 43\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 7\nrotate row y=5 by 40\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 10\nrotate row y=5 by 35\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 15\nrotate row y=5 by 32\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 18\nrotate row y=5 by 30\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 20\nrotate row y=5 by 29\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 21\nrotate row y=5 by 28\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 22\nrotate row y=5 by 24\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 26\nrotate row y=5 by 23\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 27\nrotate row y=5 by 18\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 32\nrotate row y=5 by 15\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 35\nrotate row y=5 by 14\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 36\nrotate row y=5 by 13\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 37\nrotate row y=5 by 12\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 38\n",
+    "expected": "LOPRSUYZ",
+    "label": "Custom default-size OCR covers MIT-licensed known glyphs"
+  },
+  {
+    "year": 2016,
+    "day": 8,
+    "part": 2,
+    "input": "rect 1x1\nrotate row y=0 by 44\nrect 1x1\nrotate row y=0 by 6\nrotate row y=0 by 43\nrect 1x1\nrotate row y=0 by 7\nrotate row y=0 by 40\nrect 1x1\nrotate row y=0 by 10\nrotate row y=0 by 39\nrect 1x1\nrotate row y=0 by 11\nrotate row y=0 by 38\nrect 1x1\nrotate row y=0 by 12\nrotate row y=0 by 35\nrect 1x1\nrotate row y=0 by 15\nrotate row y=0 by 34\nrect 1x1\nrotate row y=0 by 16\nrotate row y=0 by 33\nrect 1x1\nrotate row y=0 by 17\nrotate row y=0 by 29\nrect 1x1\nrotate row y=0 by 21\nrotate row y=0 by 28\nrect 1x1\nrotate row y=0 by 22\nrotate row y=0 by 27\nrect 1x1\nrotate row y=0 by 23\nrotate row y=0 by 25\nrect 1x1\nrotate row y=0 by 25\nrotate row y=0 by 22\nrect 1x1\nrotate row y=0 by 28\nrotate row y=0 by 20\nrect 1x1\nrotate row y=0 by 30\nrotate row y=0 by 15\nrect 1x1\nrotate row y=0 by 35\nrotate row y=0 by 14\nrect 1x1\nrotate row y=0 by 36\nrotate row y=0 by 13\nrect 1x1\nrotate row y=0 by 37\nrotate row y=0 by 12\nrect 1x1\nrotate row y=0 by 38\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 45\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 5\nrotate row y=1 by 42\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 8\nrotate row y=1 by 40\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 10\nrotate row y=1 by 37\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 13\nrotate row y=1 by 35\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 15\nrotate row y=1 by 32\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 18\nrotate row y=1 by 30\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 20\nrotate row y=1 by 25\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 25\nrotate row y=1 by 22\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 28\nrotate row y=1 by 20\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 30\nrotate row y=1 by 12\nrotate column x=0 by 5\nrect 1x1\nrotate column x=0 by 1\nrotate row y=1 by 38\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 45\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 5\nrotate row y=2 by 42\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 8\nrotate row y=2 by 40\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 10\nrotate row y=2 by 37\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 13\nrotate row y=2 by 35\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 15\nrotate row y=2 by 32\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 18\nrotate row y=2 by 30\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 20\nrotate row y=2 by 25\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 25\nrotate row y=2 by 22\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 28\nrotate row y=2 by 19\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 31\nrotate row y=2 by 17\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 33\nrotate row y=2 by 13\nrotate column x=0 by 4\nrect 1x1\nrotate column x=0 by 2\nrotate row y=2 by 37\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 45\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 5\nrotate row y=3 by 42\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 8\nrotate row y=3 by 40\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 10\nrotate row y=3 by 39\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 11\nrotate row y=3 by 38\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 12\nrotate row y=3 by 35\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 15\nrotate row y=3 by 34\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 16\nrotate row y=3 by 33\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 17\nrotate row y=3 by 29\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 21\nrotate row y=3 by 28\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 22\nrotate row y=3 by 25\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 25\nrotate row y=3 by 22\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 28\nrotate row y=3 by 18\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 32\nrotate row y=3 by 14\nrotate column x=0 by 3\nrect 1x1\nrotate column x=0 by 3\nrotate row y=3 by 36\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 45\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 5\nrotate row y=4 by 42\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 8\nrotate row y=4 by 40\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 10\nrotate row y=4 by 35\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 15\nrotate row y=4 by 33\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 17\nrotate row y=4 by 27\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 23\nrotate row y=4 by 25\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 25\nrotate row y=4 by 22\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 28\nrotate row y=4 by 18\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 32\nrotate row y=4 by 15\nrotate column x=0 by 2\nrect 1x1\nrotate column x=0 by 4\nrotate row y=4 by 35\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 49\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 1\nrotate row y=5 by 48\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 2\nrotate row y=5 by 47\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 3\nrotate row y=5 by 44\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 6\nrotate row y=5 by 43\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 7\nrotate row y=5 by 40\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 10\nrotate row y=5 by 35\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 15\nrotate row y=5 by 32\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 18\nrotate row y=5 by 30\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 20\nrotate row y=5 by 29\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 21\nrotate row y=5 by 28\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 22\nrotate row y=5 by 24\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 26\nrotate row y=5 by 23\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 27\nrotate row y=5 by 18\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 32\nrotate row y=5 by 15\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 35\nrotate row y=5 by 14\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 36\nrotate row y=5 by 13\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 37\nrotate row y=5 by 12\nrotate column x=0 by 1\nrect 1x1\nrotate column x=0 by 5\nrotate row y=5 by 38\n",
+    "expected": "#.....##..###..###...###.#..#.#....####...........\n#....#..#.#..#.#..#.#....#..#.#.......#...........\n#....#..#.#..#.#..#.#....#..#..#.#...#............\n#....#..#.###..###...##..#..#...#...#.............\n#....#..#.#....#.#.....#.#..#...#..#..............\n####..##..#....#..#.###...##....#..####...........",
+    "label": "Explicit raster mode is byte-exact",
+    "args": [
+      "--raster"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 1,
+    "input": "ADVENT\n",
+    "expected": "6",
+    "label": "Official literal"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 1,
+    "input": "A(1x5)BC\n",
+    "expected": "7",
+    "label": "Official simple repeat"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 1,
+    "input": "X(8x2)(3x3)ABCY\n",
+    "expected": "18",
+    "label": "Official nested-looking literal"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "X(8x2)(3x3)ABCY\n",
+    "expected": "20",
+    "label": "Nested markers are recursive"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "(27x12)(20x12)(13x14)(7x10)(1x12)A\n",
+    "expected": "241920",
+    "label": "Deep official example"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "(25x3)(3x3)ABC(2x3)XY(5x2)PQRSTX(18x9)(3x2)TWO(5x7)SEVEN\n",
+    "expected": "445",
+    "label": "Multiple enclosing ranges"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 1,
+    "input": "A (1x1000000000000000000000000) B\nC\n",
+    "expected": "1000000000000000000000002",
+    "label": "Custom arbitrary precision and ignored whitespace"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "A (1x1000000000000000000000000) B\nC\n",
+    "expected": "1000000000000000000000002",
+    "label": "Custom arbitrary precision and ignored whitespace"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "(31x1000000000000000000000000)(2x1000000000000000000000000)AB",
+    "expected": "2000000000000000000000000000000000000000000000000",
+    "label": "Custom nested multiword integer multiplication"
+  },
+  {
+    "year": 2016,
+    "day": 9,
+    "part": 2,
+    "input": "Q(6x0)(1x6)AZ",
+    "expected": "2",
+    "label": "Custom zero factor without division"
+  }
+]

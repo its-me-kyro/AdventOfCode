@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Advent of Code solutions by Kyro — explore solutions by year, day, part, and language." />
+  <meta name="author" content="Kyro" />
+  <meta name="theme-color" content="#0f0f13" />
+  <title>Advent of Code Solutions · Kyro</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+
+  <!-- Syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" id="hljs-dark" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" id="hljs-light" disabled />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="Home">
+        <iconify-icon icon="mdi:snowflake" width="28" height="28"></iconify-icon>
+        <span>AoC Solutions</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="#explorer" class="nav-link">Explorer</a>
+        <a href="#stats" class="nav-link">Stats</a>
+        <a href="pages/about.html" class="nav-link">About</a>
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener" class="nav-link">
+          <iconify-icon icon="mdi:github" width="20"></iconify-icon>
+          Repo
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle light/dark theme">
+          <iconify-icon icon="mdi:weather-night" id="theme-icon" width="22" height="22"></iconify-icon>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+          <iconify-icon icon="mdi:menu" width="24"></iconify-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <p class="eyebrow">Advent of Code · Solutions Archive</p>
+        <h1>Explore solutions across years, days &amp; languages</h1>
+        <p class="hero-desc">
+          A clean, searchable collection of Advent of Code solutions.
+          Browse by year → day → part → language, copy code instantly,
+          and run the solutions with your own puzzle input.
+        </p>
+        <div class="hero-actions">
+          <a href="#explorer" class="btn btn-primary">
+            <iconify-icon icon="mdi:compass-outline" width="20"></iconify-icon>
+            Open Explorer
+          </a>
+          <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener" class="btn btn-secondary">
+            <iconify-icon icon="mdi:github" width="20"></iconify-icon>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stats" id="stats">
+        <div class="stat-card">
+          <span class="stat-value" id="stat-solutions">—</span>
+          <span class="stat-label">Solutions</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-years">—</span>
+          <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-languages">—</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-stars">—</span>
+          <span class="stat-label">Stars</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explorer -->
+  <section class="explorer" id="explorer">
+    <div class="container">
+      <div class="section-header">
+        <h2>Solution Explorer</h2>
+        <p>Filter by year, language, or search by day / keyword.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <div class="search-box">
+          <iconify-icon icon="mdi:magnify" width="20"></iconify-icon>
+          <input type="search" id="search-input" placeholder="Search day, part, language…" autocomplete="off" />
+        </div>
+
+        <div class="filter-group">
+          <label for="year-filter">Year</label>
+          <select id="year-filter">
+            <option value="all">All years</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="lang-filter">Language</label>
+          <select id="lang-filter">
+            <option value="all">All languages</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="part-filter">Part</label>
+          <select id="part-filter">
+            <option value="all">Both parts</option>
+            <option value="1">Part 1</option>
+            <option value="2">Part 2</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="results-meta">
+        <span id="results-count">0 solutions</span>
+      </div>
+
+      <div class="solution-grid" id="solution-grid" role="list">
+        <!-- Cards injected by JS -->
+      </div>
+
+      <div class="empty-state hidden" id="empty-state">
+        <iconify-icon icon="mdi:file-search-outline" width="48"></iconify-icon>
+        <p>No solutions match your filters.</p>
+        <button class="btn btn-secondary" id="reset-filters">Reset filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Modal / Detail View -->
+  <div class="modal-overlay hidden" id="solution-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title-area">
+          <h2 id="modal-title">Solution</h2>
+          <div class="modal-meta" id="modal-meta"></div>
+        </div>
+        <button class="icon-btn" id="close-modal" aria-label="Close">
+          <iconify-icon icon="mdi:close" width="24"></iconify-icon>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="code-toolbar">
+          <div class="lang-badge" id="modal-lang">
+            <iconify-icon icon="mdi:language-javascript" width="18"></iconify-icon>
+            <span>JavaScript</span>
+          </div>
+          <button class="btn btn-sm btn-primary" id="copy-code-btn">
+            <iconify-icon icon="mdi:content-copy" width="16"></iconify-icon>
+            <span>Copy Code</span>
+          </button>
+        </div>
+
+        <div class="code-container">
+          <pre><code id="code-block" class="language-javascript"></code></pre>
+        </div>
+
+        <div class="input-instructions" id="input-instructions">
+          <h3>
+            <iconify-icon icon="mdi:file-document-outline" width="20"></iconify-icon>
+            How to run with your input
+          </h3>
+          <div id="input-help-content"></div>
+        </div>
+
+        <div class="modal-footer-links">
+          <a id="github-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+            <iconify-icon icon="mdi:github" width="16"></iconify-icon>
+            View on GitHub
+          </a>
+          <a id="aoc-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+            <iconify-icon icon="mdi:open-in-new" width="16"></iconify-icon>
+            Puzzle on AoC
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <iconify-icon icon="mdi:snowflake" width="24"></iconify-icon>
+        <span>Advent of Code Solutions</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener">GitHub</a>
+        <a href="pages/license.html">License</a>
+        <a href="pages/privacy.html">Privacy</a>
+        <a href="pages/about.html">About</a>
+        <a href="https://adventofcode.com" target="_blank" rel="noopener">Advent of Code</a>
+      </div>
+
+      <p class="footer-copy">
+        Made by <a href="https://github.com/its-me-kyro" target="_blank" rel="noopener">Kyro</a>
+        · &copy; <span id="year-now"></span> Kyro · MIT License
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="js/solutions-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

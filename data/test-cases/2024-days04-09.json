@@ -1,0 +1,1282 @@
+[
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XMAS",
+    "expected": "1",
+    "label": "One forward horizontal word"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XMAS",
+    "expected": "0",
+    "label": "One forward horizontal word"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "M.S\n.A.\nM.S",
+    "expected": "0",
+    "label": "One cross with opposite diagonal directions"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "M.S\n.A.\nM.S",
+    "expected": "1",
+    "label": "One cross with opposite diagonal directions"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XMASAMX\nAAAAAAA\nSSSMSSS\nMMAMAMM\nSSSMSMS",
+    "expected": "2",
+    "label": "Overlapping forward and backward occurrences"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XMASAMX\nAAAAAAA\nSSSMSSS\nMMAMAMM\nSSSMSMS",
+    "expected": "1",
+    "label": "Overlapping forward and backward occurrences"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XSXASSSA\nAXMMXXAS\nAMSSASMM\nSAAXMAAM\nAMXXMMAS\nAXSXSXSX",
+    "expected": "1",
+    "label": "Seeded grid 0"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XSXASSSA\nAXMMXXAS\nAMSSASMM\nSAAXMAAM\nAMXXMMAS\nAXSXSXSX",
+    "expected": "0",
+    "label": "Seeded grid 0"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XXMXMASS\nXXXSSMSS\nAASSAXAA\nXXAMSASA\nMSMMAMSS\nMAAAXASX",
+    "expected": "1",
+    "label": "Seeded grid 1"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XXMXMASS\nXXXSSMSS\nAASSAXAA\nXXAMSASA\nMSMMAMSS\nMAAAXASX",
+    "expected": "0",
+    "label": "Seeded grid 1"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "MMSASMMS\nSMXMAAAM\nXXSAXXAM\nXXMXAASS\nXAXMMSAX\nSMAXXMAX",
+    "expected": "0",
+    "label": "Seeded grid 2"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "MMSASMMS\nSMXMAAAM\nXXSAXXAM\nXXMXAASS\nXAXMMSAX\nSMAXXMAX",
+    "expected": "0",
+    "label": "Seeded grid 2"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "SMMASMAS\nASASXMSA\nMAXSMAMX\nXAMASMSX\nMMXMSXAM\nASAAXMAX",
+    "expected": "1",
+    "label": "Seeded grid 3"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "SMMASMAS\nASASXMSA\nMAXSMAMX\nXAMASMSX\nMMXMSXAM\nASAAXMAX",
+    "expected": "0",
+    "label": "Seeded grid 3"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XSAXXXXM\nAAMSSMSM\nAXXASSSA\nAMSASXMS\nMMMMMSAS\nSMMSXXSS",
+    "expected": "0",
+    "label": "Seeded grid 4"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XSAXXXXM\nAAMSSMSM\nAXXASSSA\nAMSASXMS\nMMMMMSAS\nSMMSXXSS",
+    "expected": "0",
+    "label": "Seeded grid 4"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "XASSAXSS\nXMXMMSXX\nMASMXMSS\nSASSMXXA\nMSMSMAMX\nXAXXASXA",
+    "expected": "0",
+    "label": "Seeded grid 5"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "XASSAXSS\nXMXMMSXX\nMASMXMSS\nSASSMXXA\nMSMSMAMX\nXAXXASXA",
+    "expected": "0",
+    "label": "Seeded grid 5"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 1,
+    "input": "AXSASSSA\nXXMMXAMM\nAXXASSXX\nXASSMSXA\nAXSSXXMM\nAXXMMXMS",
+    "expected": "0",
+    "label": "Seeded grid 6"
+  },
+  {
+    "year": 2024,
+    "day": 4,
+    "part": 2,
+    "input": "AXSASSSA\nXXMMXAMM\nAXXASSXX\nXASSMSXA\nAXSSXXMM\nAXXMMXMS",
+    "expected": "0",
+    "label": "Seeded grid 6"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|2\n2|3\n7|8\n8|7\n\n1,2,3\n3,2,1\n3,4,1",
+    "expected": "6",
+    "label": "Induced rules leave outside cycle out of current update"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|2\n2|3\n7|8\n8|7\n\n1,2,3\n3,2,1\n3,4,1",
+    "expected": "2",
+    "label": "Induced rules leave outside cycle out of current update"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "2|3\n2|3\n3|5\n\n5,2,3\n1,2,5",
+    "expected": "2",
+    "label": "Repeated ordering rule contributes only one constraint"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "2|3\n2|3\n3|5\n\n5,2,3\n1,2,5",
+    "expected": "3",
+    "label": "Repeated ordering rule contributes only one constraint"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|2\n1|3\n1|4\n1|6\n2|4\n2|5\n3|4\n3|6\n4|5\n5|6\n\n6,4,2,1,5\n2,6,1,3,5\n6,2,3,5,1\n6,2,5,4,3",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 0"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|2\n1|3\n1|4\n1|6\n2|4\n2|5\n3|4\n3|6\n4|5\n5|6\n\n6,4,2,1,5\n2,6,1,3,5\n6,2,3,5,1\n6,2,5,4,3",
+    "expected": "14",
+    "label": "Exhaustive permutation oracle on seeded update set 0"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "2|6\n3|4\n3|5\n4|5\n4|6\n\n2,5,1,3,6\n4,5,3,1,2\n2,1,5,4,3\n4,1,3,5,6",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 1"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "2|6\n3|4\n3|5\n4|5\n4|6\n\n2,5,1,3,6\n4,5,3,1,2\n2,1,5,4,3\n4,1,3,5,6",
+    "expected": "15",
+    "label": "Exhaustive permutation oracle on seeded update set 1"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|2\n1|5\n1|6\n2|3\n2|4\n3|4\n3|5\n3|6\n4|5\n4|6\n\n3,1,2,6,5\n2,3,6,5,4\n3,6,2,4,1\n4,6,3,1,5",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 2"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|2\n1|5\n1|6\n2|3\n2|4\n3|4\n3|5\n3|6\n4|5\n4|6\n\n3,1,2,6,5\n2,3,6,5,4\n3,6,2,4,1\n4,6,3,1,5",
+    "expected": "11",
+    "label": "Exhaustive permutation oracle on seeded update set 2"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|5\n2|3\n2|4\n2|5\n4|5\n4|6\n\n2,6,1,5,4\n2,5,1,3,6\n6,1,4,3,5\n4,6,1,5,2",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 3"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|5\n2|3\n2|4\n2|5\n4|5\n4|6\n\n2,6,1,5,4\n2,5,1,3,6\n6,1,4,3,5\n4,6,1,5,2",
+    "expected": "19",
+    "label": "Exhaustive permutation oracle on seeded update set 3"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|2\n1|4\n2|3\n2|5\n2|6\n3|5\n3|6\n4|5\n\n2,1,4,5,3\n5,4,2,3,6\n5,2,1,3,6\n4,3,1,2,5",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 4"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|2\n1|4\n2|3\n2|5\n2|6\n3|5\n3|6\n4|5\n\n2,1,4,5,3\n5,4,2,3,6\n5,2,1,3,6\n4,3,1,2,5",
+    "expected": "12",
+    "label": "Exhaustive permutation oracle on seeded update set 4"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 1,
+    "input": "1|3\n1|5\n2|3\n3|4\n3|5\n4|6\n\n5,1,3,2,4\n3,2,4,1,6\n6,2,4,3,1\n4,6,5,2,3",
+    "expected": "0",
+    "label": "Exhaustive permutation oracle on seeded update set 5"
+  },
+  {
+    "year": 2024,
+    "day": 5,
+    "part": 2,
+    "input": "1|3\n1|5\n2|3\n3|4\n3|5\n4|6\n\n5,1,3,2,4\n3,2,4,1,6\n6,2,4,3,1\n4,6,5,2,3",
+    "expected": "13",
+    "label": "Exhaustive permutation oracle on seeded update set 5"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "^",
+    "expected": "1",
+    "label": "Immediate exit from single cell"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "^",
+    "expected": "0",
+    "label": "Immediate exit from single cell"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "#####\n#^###\n#####\n#...#\n#####",
+    "expected": "1",
+    "label": "Already looping with three unreachable legal placements"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "#####\n#^###\n#####\n#...#\n#####",
+    "expected": "3",
+    "label": "Already looping with three unreachable legal placements"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#...\n....#\n#.^..\n..#..\n.....",
+    "expected": "3",
+    "label": "Independent all-open-square obstruction oracle"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#...\n....#\n#.^..\n..#..\n.....",
+    "expected": "0",
+    "label": "Independent all-open-square obstruction oracle"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "#...##\n...#..\n..##.#\n.#^...\n.##...\n...#..",
+    "expected": "4",
+    "label": "Exhaustive obstruction test on seeded grid 0"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "#...##\n...#..\n..##.#\n.#^...\n.##...\n...#..",
+    "expected": "2",
+    "label": "Exhaustive obstruction test on seeded grid 0"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "...###\n..#...\n#....#\n..>.#.\n.#.###\n...##.",
+    "expected": "4",
+    "label": "Exhaustive obstruction test on seeded grid 1"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "...###\n..#...\n#....#\n..>.#.\n.#.###\n...##.",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 1"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#..#.\n.#...#\n#..#.#\n..v...\n##..#.\n......",
+    "expected": "3",
+    "label": "Exhaustive obstruction test on seeded grid 2"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#..#.\n.#...#\n#..#.#\n..v...\n##..#.\n......",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 2"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "#.#...\n##....\n#...##\n#.<..#\n.#...#\n##....",
+    "expected": "8",
+    "label": "Exhaustive obstruction test on seeded grid 3"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "#.#...\n##....\n#...##\n#.<..#\n.#...#\n##....",
+    "expected": "3",
+    "label": "Exhaustive obstruction test on seeded grid 3"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".....#\n..###.\n......\n.#^..#\n..#...\n..#.#.",
+    "expected": "5",
+    "label": "Exhaustive obstruction test on seeded grid 4"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".....#\n..###.\n......\n.#^..#\n..#...\n..#.#.",
+    "expected": "2",
+    "label": "Exhaustive obstruction test on seeded grid 4"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#....\n....#.\n.#.#.#\n.#>.#.\n#..#..\n...#.#",
+    "expected": "5",
+    "label": "Exhaustive obstruction test on seeded grid 5"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#....\n....#.\n.#.#.#\n.#>.#.\n#..#..\n...#.#",
+    "expected": "1",
+    "label": "Exhaustive obstruction test on seeded grid 5"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "..#...\n#.....\n#...##\n#.v..#\n..#...\n#.....",
+    "expected": "5",
+    "label": "Exhaustive obstruction test on seeded grid 6"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "..#...\n#.....\n#...##\n#.v..#\n..#...\n#.....",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 6"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".....#\n.....#\n.#.#..\n..<...\n..#...\n......",
+    "expected": "3",
+    "label": "Exhaustive obstruction test on seeded grid 7"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".....#\n.....#\n.#.#..\n..<...\n..#...\n......",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 7"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#...#\n.#..#.\n#...##\n.#^.#.\n..#...\n#.##.#",
+    "expected": "4",
+    "label": "Exhaustive obstruction test on seeded grid 8"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#...#\n.#..#.\n#...##\n.#^.#.\n..#...\n#.##.#",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 8"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": "...#..\n#.#...\n...#..\n..>...\n......\n#..##.",
+    "expected": "4",
+    "label": "Exhaustive obstruction test on seeded grid 9"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": "...#..\n#.#...\n...#..\n..>...\n......\n#..##.",
+    "expected": "0",
+    "label": "Exhaustive obstruction test on seeded grid 9"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#...#\n#..#..\n..#.##\n##v..#\n...#.#\n.#..##",
+    "expected": "3",
+    "label": "Exhaustive obstruction test on seeded grid 10"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#...#\n#..#..\n..#.##\n##v..#\n...#.#\n.#..##",
+    "expected": "1",
+    "label": "Exhaustive obstruction test on seeded grid 10"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 1,
+    "input": ".#.##.\n..##..\n#.#...\n..<.##\n.#.#..\n#..#.#",
+    "expected": "3",
+    "label": "Exhaustive obstruction test on seeded grid 11"
+  },
+  {
+    "year": 2024,
+    "day": 6,
+    "part": 2,
+    "input": ".#.##.\n..##..\n#.#...\n..<.##\n.#.#..\n#..#.#",
+    "expected": "2",
+    "label": "Exhaustive obstruction test on seeded grid 11"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "42: 99 99 0 42\n400: 4 0 0\n420: 4 2 0\n20: 2 3 4\n77: 7 7\n1: 1",
+    "expected": "63",
+    "label": "Zero resets, decimal zero and left-to-right operations"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "42: 99 99 0 42\n400: 4 0 0\n420: 4 2 0\n20: 2 3 4\n77: 7 7\n1: 1",
+    "expected": "960",
+    "label": "Zero resets, decimal zero and left-to-right operations"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "18446744073709551615: 18446744073709551615\n18446744073709551615: 1 18446744073709551615\n9223372036854775808: 922337203685477580 8",
+    "expected": "36893488147419103230",
+    "label": "Exact grand total above uint64 and large operands"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "18446744073709551615: 18446744073709551615\n18446744073709551615: 1 18446744073709551615\n9223372036854775808: 922337203685477580 8",
+    "expected": "46116860184273879038",
+    "label": "Exact grand total above uint64 and large operands"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "1: 0 2 4 0 2\n30: 1 6 5\n950: 9 4 0 5 5\n927: 8 8 4 6\n840: 3 6 9 3 0\n9: 9\n31: 5 6",
+    "expected": "39",
+    "label": "Enumerate every operation tree on seeded rows 0"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "1: 0 2 4 0 2\n30: 1 6 5\n950: 9 4 0 5 5\n927: 8 8 4 6\n840: 3 6 9 3 0\n9: 9\n31: 5 6",
+    "expected": "1829",
+    "label": "Enumerate every operation tree on seeded rows 0"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "4236: 7 6 3 5\n11: 2 5 1\n72: 6 1 9 3\n89: 0 3 1 4 2\n12: 6 2\n6: 6\n145: 0 5 0 9 4",
+    "expected": "29",
+    "label": "Enumerate every operation tree on seeded rows 1"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "4236: 7 6 3 5\n11: 2 5 1\n72: 6 1 9 3\n89: 0 3 1 4 2\n12: 6 2\n6: 6\n145: 0 5 0 9 4",
+    "expected": "101",
+    "label": "Enumerate every operation tree on seeded rows 1"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "4: 3\n9: 9\n8: 8\n148: 1 3 1 7\n54: 9 6 1\n2: 2\n13: 2 6",
+    "expected": "73",
+    "label": "Enumerate every operation tree on seeded rows 2"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "4: 3\n9: 9\n8: 8\n148: 1 3 1 7\n54: 9 6 1\n2: 2\n13: 2 6",
+    "expected": "73",
+    "label": "Enumerate every operation tree on seeded rows 2"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "13: 8 0 6 6\n8: 0 8\n0: 0 1\n4805: 8 0 6 4 0\n4: 1 0 3\n87: 8 7\n2: 6 0 1",
+    "expected": "12",
+    "label": "Enumerate every operation tree on seeded rows 3"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "13: 8 0 6 6\n8: 0 8\n0: 0 1\n4805: 8 0 6 4 0\n4: 1 0 3\n87: 8 7\n2: 6 0 1",
+    "expected": "99",
+    "label": "Enumerate every operation tree on seeded rows 3"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "6: 5\n15: 2 5 8\n314: 0 4 6 7 4\n100: 1 8 9\n1003: 3 6 9 5 8\n8032: 8 0 3 2\n55: 1 1 5 9",
+    "expected": "15",
+    "label": "Enumerate every operation tree on seeded rows 4"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "6: 5\n15: 2 5 8\n314: 0 4 6 7 4\n100: 1 8 9\n1003: 3 6 9 5 8\n8032: 8 0 3 2\n55: 1 1 5 9",
+    "expected": "9364",
+    "label": "Enumerate every operation tree on seeded rows 4"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "2: 1\n15: 2 6 3\n6: 9 0 6\n16: 5 0 3\n2: 2\n240: 1 4 6 0\n4: 3",
+    "expected": "23",
+    "label": "Enumerate every operation tree on seeded rows 5"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "2: 1\n15: 2 6 3\n6: 9 0 6\n16: 5 0 3\n2: 2\n240: 1 4 6 0\n4: 3",
+    "expected": "263",
+    "label": "Enumerate every operation tree on seeded rows 5"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "767: 9 5 8 6\n10: 3 6 1\n8: 7 1 0\n876: 3 9 5 7\n4: 4\n446: 6 5 4 6\n5: 4",
+    "expected": "22",
+    "label": "Enumerate every operation tree on seeded rows 6"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "767: 9 5 8 6\n10: 3 6 1\n8: 7 1 0\n876: 3 9 5 7\n4: 4\n446: 6 5 4 6\n5: 4",
+    "expected": "468",
+    "label": "Enumerate every operation tree on seeded rows 6"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 1,
+    "input": "274: 9 3 3\n1: 1\n5: 5\n43: 4 1 1\n4: 0 2 9 4\n3: 3\n17: 4 4",
+    "expected": "13",
+    "label": "Enumerate every operation tree on seeded rows 7"
+  },
+  {
+    "year": 2024,
+    "day": 7,
+    "part": 2,
+    "input": "274: 9 3 3\n1: 1\n5: 5\n43: 4 1 1\n4: 0 2 9 4\n3: 3\n17: 4 4",
+    "expected": "13",
+    "label": "Enumerate every operation tree on seeded rows 7"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "A.A..",
+    "expected": "1",
+    "label": "Nonprimitive horizontal displacement; all five points count in Part 2"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "A.A..",
+    "expected": "5",
+    "label": "Nonprimitive horizontal displacement; all five points count in Part 2"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "A...B\n.....\n..A..\n.....\n.....",
+    "expected": "1",
+    "label": "Intermediate diagonal points count, isolated frequency does not"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "A...B\n.....\n..A..\n.....\n.....",
+    "expected": "5",
+    "label": "Intermediate diagonal points count, isolated frequency does not"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "A......\n..c....\n.......\n..c..c.\nA......\nBBA....",
+    "expected": "1",
+    "label": "Full grid cross-product oracle 0"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "A......\n..c....\n.......\n..c..c.\nA......\nBBA....",
+    "expected": "22",
+    "label": "Full grid cross-product oracle 0"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": ".c....A\n......c\n...cBA.\nA.AB..A\n...AcBA\nA.c..BB",
+    "expected": "20",
+    "label": "Full grid cross-product oracle 1"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": ".c....A\n......c\n...cBA.\nA.AB..A\n...AcBA\nA.c..BB",
+    "expected": "41",
+    "label": "Full grid cross-product oracle 1"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "...BcAA\n.......\n....A.A\ncc..B..\nc.Ac...\n...ABA.",
+    "expected": "14",
+    "label": "Full grid cross-product oracle 2"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "...BcAA\n.......\n....A.A\ncc..B..\nc.Ac...\n...ABA.",
+    "expected": "40",
+    "label": "Full grid cross-product oracle 2"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": ".A..AA.\n.c....c\nAB..c..\n...c...\nBcB....\n....c.A",
+    "expected": "12",
+    "label": "Full grid cross-product oracle 3"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": ".A..AA.\n.c....c\nAB..c..\n...c...\nBcB....\n....c.A",
+    "expected": "37",
+    "label": "Full grid cross-product oracle 3"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "..c....\n..c...c\n...AAB.\nBB.ABBc\nA....Bc\n..AAA.A",
+    "expected": "24",
+    "label": "Full grid cross-product oracle 4"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "..c....\n..c...c\n...AAB.\nBB.ABBc\nA....Bc\n..AAA.A",
+    "expected": "41",
+    "label": "Full grid cross-product oracle 4"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": ".BBc...\n....A..\n.c...B.\n...cA.B\n.BA..AA\n.c.....",
+    "expected": "12",
+    "label": "Full grid cross-product oracle 5"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": ".BBc...\n....A..\n.c...B.\n...cA.B\n.BA..AA\n.c.....",
+    "expected": "36",
+    "label": "Full grid cross-product oracle 5"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "..c..c.\nABc.c..\nB..A...\nB.A....\n.......\n..c..c.",
+    "expected": "11",
+    "label": "Full grid cross-product oracle 6"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "..c..c.\nABc.c..\nB..A...\nB.A....\n.......\n..c..c.",
+    "expected": "37",
+    "label": "Full grid cross-product oracle 6"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "..B.B..\nA...c..\n.....B.\nB..cA..\nA..AB..\nc..B...",
+    "expected": "7",
+    "label": "Full grid cross-product oracle 7"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "..B.B..\nA...c..\n.....B.\nB..cA..\nA..AB..\nc..B...",
+    "expected": "33",
+    "label": "Full grid cross-product oracle 7"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": ".B.....\ncB.....\nBccc.cc\nB...BA.\n.c.cBB.\nBB.....",
+    "expected": "20",
+    "label": "Full grid cross-product oracle 8"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": ".B.....\ncB.....\nBccc.cc\nB...BA.\n.c.cBB.\nBB.....",
+    "expected": "40",
+    "label": "Full grid cross-product oracle 8"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 1,
+    "input": "..c....\n..A..A.\ncB..AcA\nA..c...\nAAABA..\n....A.B",
+    "expected": "18",
+    "label": "Full grid cross-product oracle 9"
+  },
+  {
+    "year": 2024,
+    "day": 8,
+    "part": 2,
+    "input": "..c....\n..A..A.\ncB..AcA\nA..c...\nAAABA..\n....A.B",
+    "expected": "38",
+    "label": "Full grid cross-product oracle 9"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "2333133121414131402",
+    "expected": "1928",
+    "label": "Published numeric example"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "2333133121414131402",
+    "expected": "2858",
+    "label": "Published numeric example"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "12034",
+    "expected": "20",
+    "label": "Zero-length file combines adjacent gaps for a length-four file"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "12034",
+    "expected": "20",
+    "label": "Zero-length file combines adjacent gaps for a length-four file"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "09209081",
+    "expected": "351",
+    "label": "Several empty files and large free spans"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "09209081",
+    "expected": "373",
+    "label": "Several empty files and large free spans"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "0",
+    "expected": "0",
+    "label": "Disk with no occupied blocks"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "0",
+    "expected": "0",
+    "label": "Disk with no occupied blocks"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "1111199",
+    "expected": "190",
+    "label": "Exact earlier gaps and non-fitting files"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "1111199",
+    "expected": "247",
+    "label": "Exact earlier gaps and non-fitting files"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "10101",
+    "expected": "5",
+    "label": "Disk with no free blocks"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "10101",
+    "expected": "5",
+    "label": "Disk with no free blocks"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "0471249850222",
+    "expected": "1016",
+    "label": "Literal disk oracle on seeded input 0"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "0471249850222",
+    "expected": "1304",
+    "label": "Literal disk oracle on seeded input 0"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "428662707996169988060529",
+    "expected": "9109",
+    "label": "Literal disk oracle on seeded input 1"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "428662707996169988060529",
+    "expected": "12482",
+    "label": "Literal disk oracle on seeded input 1"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "33",
+    "expected": "0",
+    "label": "Literal disk oracle on seeded input 2"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "33",
+    "expected": "0",
+    "label": "Literal disk oracle on seeded input 2"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "684913374760",
+    "expected": "800",
+    "label": "Literal disk oracle on seeded input 3"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "684913374760",
+    "expected": "860",
+    "label": "Literal disk oracle on seeded input 3"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "9697736443791447",
+    "expected": "3255",
+    "label": "Literal disk oracle on seeded input 4"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "9697736443791447",
+    "expected": "3523",
+    "label": "Literal disk oracle on seeded input 4"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "185358",
+    "expected": "70",
+    "label": "Literal disk oracle on seeded input 5"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "185358",
+    "expected": "85",
+    "label": "Literal disk oracle on seeded input 5"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "233",
+    "expected": "9",
+    "label": "Literal disk oracle on seeded input 6"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "233",
+    "expected": "9",
+    "label": "Literal disk oracle on seeded input 6"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "5214103969487658059403761529",
+    "expected": "8415",
+    "label": "Literal disk oracle on seeded input 7"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "5214103969487658059403761529",
+    "expected": "10068",
+    "label": "Literal disk oracle on seeded input 7"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "935715824884290628329",
+    "expected": "6404",
+    "label": "Literal disk oracle on seeded input 8"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "935715824884290628329",
+    "expected": "10324",
+    "label": "Literal disk oracle on seeded input 8"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "750800",
+    "expected": "0",
+    "label": "Literal disk oracle on seeded input 9"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "750800",
+    "expected": "0",
+    "label": "Literal disk oracle on seeded input 9"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "169778762813160663617340558",
+    "expected": "14104",
+    "label": "Literal disk oracle on seeded input 10"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "169778762813160663617340558",
+    "expected": "15839",
+    "label": "Literal disk oracle on seeded input 10"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "2692606",
+    "expected": "423",
+    "label": "Literal disk oracle on seeded input 11"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "2692606",
+    "expected": "447",
+    "label": "Literal disk oracle on seeded input 11"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "806395859643896165",
+    "expected": "9396",
+    "label": "Literal disk oracle on seeded input 12"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "806395859643896165",
+    "expected": "12760",
+    "label": "Literal disk oracle on seeded input 12"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "125812256064704426167085033",
+    "expected": "9160",
+    "label": "Literal disk oracle on seeded input 13"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "125812256064704426167085033",
+    "expected": "17403",
+    "label": "Literal disk oracle on seeded input 13"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "1971338512551978",
+    "expected": "1697",
+    "label": "Literal disk oracle on seeded input 14"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "1971338512551978",
+    "expected": "1995",
+    "label": "Literal disk oracle on seeded input 14"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "41538330838329581",
+    "expected": "3992",
+    "label": "Literal disk oracle on seeded input 15"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "41538330838329581",
+    "expected": "5146",
+    "label": "Literal disk oracle on seeded input 15"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "3009366",
+    "expected": "159",
+    "label": "Literal disk oracle on seeded input 16"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "3009366",
+    "expected": "159",
+    "label": "Literal disk oracle on seeded input 16"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "50737661508",
+    "expected": "2328",
+    "label": "Literal disk oracle on seeded input 17"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "50737661508",
+    "expected": "3077",
+    "label": "Literal disk oracle on seeded input 17"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 1,
+    "input": "4413868",
+    "expected": "472",
+    "label": "Literal disk oracle on seeded input 18"
+  },
+  {
+    "year": 2024,
+    "day": 9,
+    "part": 2,
+    "input": "4413868",
+    "expected": "960",
+    "label": "Literal disk oracle on seeded input 18"
+  }
+]

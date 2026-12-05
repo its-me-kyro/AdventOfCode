@@ -1,0 +1,108 @@
+name: Open verified puzzle draft
+
+on:
+  workflow_run:
+    workflows: [Verify]
+    types: [completed]
+    branches: ["solutions/**"]
+
+permissions: {}
+
+concurrency:
+  group: cce-puzzle-draft-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: >-
+      ${{ vars.AOC_AUTO_PR_ENABLED == 'true' &&
+          !github.event.repository.fork &&
+          github.event.workflow_run.conclusion == 'success' &&
+          github.event.workflow_run.event == 'push' &&
+          github.event.workflow_run.head_repository.full_name == github.repository }}
+    name: Open one draft for the verified branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: write
+    steps:
+      # Deliberately no checkout, action, artifact, cache, or branch-code execution
+      # in a job with permission to create pull requests.
+      - name: Check trusted event metadata and open a draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          VERIFIED_SHA: ${{ github.event.workflow_run.head_sha }}
+          VERIFIED_PATH: ${{ github.event.workflow_run.path }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ "$VERIFIED_PATH" != ".github/workflows/verify.yml" ||
+                ! "$HEAD_BRANCH" =~ ^solutions/(20[0-9]{2})-day-(0[1-9]|1[0-9]|2[0-5])$ ||
+                ! "$VERIFIED_SHA" =~ ^[a-f0-9]{40}$ ]]; then
+            echo 'Not an eligible verified puzzle branch.'
+            exit 0
+          fi
+          # Derive values after validating the ref; no event field becomes shell code.
+          year="${HEAD_BRANCH:10:4}"
+          day_text="${HEAD_BRANCH:19:2}"
+          day=$((10#$day_text))
+          repo="$GITHUB_REPOSITORY"
+          if [[ "$BASE_BRANCH" == "$HEAD_BRANCH" ]]; then exit 0; fi
+
+          branch_sha="$(gh api "repos/$repo/git/ref/heads/$HEAD_BRANCH" --jq '.object.sha')"
+          if [[ "$branch_sha" != "$VERIFIED_SHA" ]]; then
+            echo 'Branch has moved since verification; wait for its current run.'
+            exit 0
+          fi
+          # A base snapshot by SHA avoids encoding arbitrary branch-name characters in API paths.
+          base_ref="$(jq -nr --arg ref "$BASE_BRANCH" '$ref|@uri')"
+          base_sha="$(gh api "repos/$repo/branches/$base_ref" --jq '.commit.sha')"
+          verify_file="repos/$repo/contents/.github/workflows/verify.yml"
+          trusted_verify="$(gh api "$verify_file?ref=$base_sha" --jq '.sha')"
+          branch_verify="$(gh api "$verify_file?ref=$VERIFIED_SHA" --jq '.sha')"
+          if [[ ! "$trusted_verify" =~ ^[a-f0-9]{40}$ || "$branch_verify" != "$trusted_verify" ]]; then
+            echo 'The Verify workflow differs from the trusted default branch; open this PR manually.'
+            exit 0
+          fi
+          inventory="repos/$repo/contents/data/released-inventory.json"
+          day_count() {
+            gh api -H 'Accept: application/vnd.github.raw+json' "$inventory?ref=$1" \
+              | jq -er --arg year "$year" '(.years[$year] // 0) | select(type == "number" and . >= 0 and . <= 25 and . == floor)'
+          }
+          base_count="$(day_count "$base_sha")"
+          head_count="$(day_count "$VERIFIED_SHA")"
+          # Each automatic draft represents a single next day, not a correction or unrelated push.
+          if (( day != base_count + 1 || day != head_count )); then
+            echo 'This branch does not add exactly the next puzzle day; use a manual PR if needed.'
+            exit 0
+          fi
+
+          owner="${repo%%/*}"
+          existing="$(gh api --method GET "repos/$repo/pulls" \
+            --raw-field state=all --raw-field "head=$owner:$HEAD_BRANCH" --jq 'length')"
+          if (( existing > 0 )); then
+            echo 'A pull request already exists for this branch, including closed drafts.'
+            exit 0
+          fi
+          title="[Puzzle] $year Day $day_text"
+          issue="$(gh api --paginate "repos/$repo/issues?state=all&per_page=100" \
+            | jq -rs --arg title "$title" --arg marker "<!-- cce-released:$year-$day_text -->" \
+              '[.[][] | select((.pull_request | not) and
+                (.title == $title or ((.body // "") | contains($marker)))) | .number] | first // empty')"
+          related='If there is a tracking issue, link it before requesting review.'
+          if [[ "$issue" =~ ^[1-9][0-9]*$ ]]; then related="Related: #$issue"; fi
+          body="$(printf 'Adds work for [Advent of Code %s Day %s](https://adventofcode.com/%s/day/%s).\n\n%s\n\nVerify passed on `%s`. Review explanations, credits and test details before marking this draft ready.\n' "$year" "$day" "$year" "$day" "$related" "$VERIFIED_SHA")"
+
+          # Narrow the race between validation and the write.
+          branch_sha="$(gh api "repos/$repo/git/ref/heads/$HEAD_BRANCH" --jq '.object.sha')"
+          if [[ "$branch_sha" != "$VERIFIED_SHA" ]]; then exit 0; fi
+          gh api --method POST "repos/$repo/pulls" \
+            --raw-field "base=$BASE_BRANCH" --raw-field "head=$HEAD_BRANCH" \
+            --raw-field "title=Add $year Day $day_text solutions" \
+            --raw-field "body=$body" --field draft=true --jq '.html_url'

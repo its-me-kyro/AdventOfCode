@@ -1,0 +1,9 @@
+from pathlib import Path
+nums=list(map(int,Path('input.txt').read_text().split()))
+for i,a in enumerate(nums):
+    seen=set()
+    for b in nums[i+1:]:
+        c=2020-a-b
+        if c in seen:
+            print(a*b*c);raise SystemExit
+        seen.add(b)

@@ -1,0 +1,594 @@
+[
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 1,
+    "input": ".....\n.S-7.\n.|.|.\n.L-J.\n.....",
+    "expected": "4",
+    "label": "Public short pipe loop"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 2,
+    "input": ".....\n.S-7.\n.|.|.\n.L-J.\n.....",
+    "expected": "1",
+    "label": "Public short pipe loop"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 1,
+    "input": "..F7.\n.FJ|.\nSJ.L7\n|F--J\nLJ...",
+    "expected": "8",
+    "label": "Public winding loop"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 2,
+    "input": "...........\n.S-------7.\n.|F-----7|.\n.||.....||.\n.||.....||.\n.|L-7.F-J|.\n.|..|.|..|.\n.L--J.L--J.\n...........",
+    "expected": "4",
+    "label": "Public enclosed-area example"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 1,
+    "input": "F---S7\n|F7..|\n|LJ..|\nL----J",
+    "expected": "8",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 2,
+    "input": "F---S7\n|F7..|\n|LJ..|\nL----J",
+    "expected": "8",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 1,
+    "input": "F--7\n|..|\n|.-|\nS..|\nL--J",
+    "expected": "7",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 2,
+    "input": "F--7\n|..|\n|.-|\nS..|\nL--J",
+    "expected": "6",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 1,
+    "input": "F7\nLS",
+    "expected": "2",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 10,
+    "part": 2,
+    "input": "F7\nLS",
+    "expected": "0",
+    "label": "Analytic rectangle, including disconnected junk and varying start shapes"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "...#......\n.......#..\n#.........\n..........\n......#...\n.#........\n.........#\n..........\n.......#..\n#...#.....",
+    "expected": "374",
+    "label": "Public galaxy positions with puzzle defaults"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "...#......\n.......#..\n#.........\n..........\n......#...\n.#........\n.........#\n..........\n.......#..\n#...#.....",
+    "expected": "82000210",
+    "label": "Public galaxy positions with puzzle defaults"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "...#......\n.......#..\n#.........\n..........\n......#...\n.#........\n.........#\n..........\n.......#..\n#...#.....",
+    "expected": "1030",
+    "label": "Public expansion-factor 10 example",
+    "args": [
+      "--factor",
+      "10"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "...#......\n.......#..\n#.........\n..........\n......#...\n.#........\n.........#\n..........\n.......#..\n#...#.....",
+    "expected": "8410",
+    "label": "Public expansion-factor 100 example",
+    "args": [
+      "--factor",
+      "100"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "#....#\n......\n......\n..#...",
+    "expected": "26",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "#....#\n......\n......\n..#...",
+    "expected": "10000006",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "#\n.\n#",
+    "expected": "3",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "#\n.\n#",
+    "expected": "1000001",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": ".#.",
+    "expected": "0",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": ".#.",
+    "expected": "0",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "...\n...",
+    "expected": "0",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "...\n...",
+    "expected": "0",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "#..#\n#..#",
+    "expected": "24",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "#..#\n#..#",
+    "expected": "8000008",
+    "label": "Independent literal pairwise gap sum"
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 1,
+    "input": "#..#",
+    "expected": "3",
+    "label": "Factor one leaves original coordinates unchanged",
+    "args": [
+      "--factor",
+      "1"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 11,
+    "part": 2,
+    "input": "#..#",
+    "expected": "20000000000000001",
+    "label": "Exact distance above the IEEE-754 safe integer range",
+    "args": [
+      "--factor",
+      "10000000000000000"
+    ]
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "???.### 1,1,3\n.??..??...?##. 1,1,3\n?#?#?#?#?#?#?#? 1,3,1,6\n????.#...#... 4,1,1\n????.######..#####. 1,6,5\n?###???????? 3,2,1",
+    "expected": "21",
+    "label": "Public six-line spring sample"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "???.### 1,1,3\n.??..??...?##. 1,1,3\n?#?#?#?#?#?#?#? 1,3,1,6\n????.#...#... 4,1,1\n????.######..#####. 1,6,5\n?###???????? 3,2,1",
+    "expected": "525152",
+    "label": "Public six-line spring sample"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "?? 1",
+    "expected": "2",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "?? 1",
+    "expected": "252",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "#? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "#? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "?.# 1,1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "?.# 1,1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": ".. 1",
+    "expected": "0",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": ".. 1",
+    "expected": "0",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "? 2",
+    "expected": "0",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "? 2",
+    "expected": "0",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "?#? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "?#? 1",
+    "expected": "1",
+    "label": "Independent exhaustive substitution before and after unfolding"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 1,
+    "input": "???????????????????????????????????????? 1,1,1,1,1,1,1,1,1,1",
+    "expected": "44352165",
+    "label": "Closed-form nonadjacent singleton placement, unfolded answer exceeds 64 bits"
+  },
+  {
+    "year": 2023,
+    "day": 12,
+    "part": 2,
+    "input": "???????????????????????????????????????? 1,1,1,1,1,1,1,1,1,1",
+    "expected": "145612232411930963623597884202487422611540",
+    "label": "Closed-form nonadjacent singleton placement, unfolded answer exceeds 64 bits"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "#.##..##.\n..#.##.#.\n##......#\n##......#\n..#.##.#.\n..##..##.\n#.#.##.#.\n\n#...##..#\n#....#..#\n..##..###\n#####.##.\n#####.##.\n..##..###\n#....#..#",
+    "expected": "405",
+    "label": "Public two-pattern reflection example"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "#.##..##.\n..#.##.#.\n##......#\n##......#\n..#.##.#.\n..##..##.\n#.#.##.#.\n\n#...##..#\n#....#..#\n..##..###\n#####.##.\n#####.##.\n..##..###\n#....#..#",
+    "expected": "400",
+    "label": "Public two-pattern reflection example"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "..#.#...\n..#.#...\n##.##.##\n.#...#.#\n####.##.",
+    "expected": "100",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "..#.#...\n..#.#...\n##.##.##\n.#...#.#\n####.##.",
+    "expected": "1",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "..#.#\n..###\n##..#\n..#.#\n###..\n...##\n..#.#\n..##.",
+    "expected": "1",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "..#.#\n..###\n##..#\n..#.#\n###..\n...##\n..#.#\n..##.",
+    "expected": "100",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "#......##..\n#......##..\n#..#.#.#...\n....#.....#\n.#.##.#..##",
+    "expected": "100",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "#......##..\n#......##..\n#..#.#.#...\n....#.....#\n.#.##.#..##",
+    "expected": "10",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "###..\n....#\n.....\n..#.#\n...##\n..#..\n....#\n###..\n##...\n....#\n...##",
+    "expected": "1",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "###..\n....#\n.....\n..#.#\n...##\n..#..\n....#\n###..\n##...\n....#\n...##",
+    "expected": "1000",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "###..#..#\n###..#..#\n...#.###.\n##..##.#.\n.#..#....",
+    "expected": "100",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "###..#..#\n###..#..#\n...#.###.\n##..##.#.\n.#..#....",
+    "expected": "1",
+    "label": "Independent repeated-slice comparison and exhaustive one-tile smudge repair"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 1,
+    "input": "##.#.\n##.##\n##...\n..#..\n...##\n####.\n..#..\n..##.\n##...",
+    "expected": "1",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 13,
+    "part": 2,
+    "input": "##.#.\n##.##\n##...\n..#..\n...##\n####.\n..#..\n..##.\n##...",
+    "expected": "100",
+    "label": "Transpose changes the axis and weight"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "O....#....\nO.OO#....#\n.....##...\nOO.#O....O\n.O.....O#.\nO.#..O.#.#\n..O..#O..O\n.......O..\n#....###..\n#OO..#....",
+    "expected": "136",
+    "label": "Public north tilt and one-billion spin cycle example"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "O....#....\nO.OO#....#\n.....##...\nOO.#O....O\n.O.....O#.\nO.#..O.#.#\n..O..#O..O\n.......O..\n#....###..\n#OO..#....",
+    "expected": "64",
+    "label": "Public north tilt and one-billion spin cycle example"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "O.O\n.##",
+    "expected": "4",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "O.O\n.##",
+    "expected": "3",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "#\nO\n.\nO",
+    "expected": "5",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "#\nO\n.\nO",
+    "expected": "3",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "....\n....",
+    "expected": "0",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "....\n....",
+    "expected": "0",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "O",
+    "expected": "1",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "O",
+    "expected": "1",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": "..O..\n.O#O.\n.O.O.\nO....",
+    "expected": "22",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": "..O..\n.O#O.\n.O.O.\nO....",
+    "expected": "11",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 1,
+    "input": ".O.\n#..\n..O",
+    "expected": "6",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  },
+  {
+    "year": 2023,
+    "day": 14,
+    "part": 2,
+    "input": ".O.\n#..\n..O",
+    "expected": "4",
+    "label": "Independent one-cell slide simulator with an explicit orbit"
+  }
+]

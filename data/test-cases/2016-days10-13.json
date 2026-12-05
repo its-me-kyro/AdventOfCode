@@ -1,0 +1,205 @@
+[
+  {
+    "year": 2016,
+    "day": 10,
+    "part": 1,
+    "input": "value 5 goes to bot 2\nbot 2 gives low to bot 1 and high to bot 0\nvalue 3 goes to bot 1\nbot 1 gives low to output 1 and high to bot 0\nbot 0 gives low to output 2 and high to output 0\nvalue 2 goes to bot 2\n",
+    "expected": "2",
+    "label": "Official sample with comparison values 2 and 5",
+    "args": [
+      "--chips",
+      "2",
+      "5"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 10,
+    "part": 1,
+    "input": "value 61 goes to bot 42\nbot 7 gives low to output 1 and high to output 2\nvalue 5 goes to bot 7\nvalue 17 goes to bot 42\nbot 42 gives low to output 0 and high to bot 7\n",
+    "expected": "42",
+    "label": "Custom chain using default comparison values 17 and 61"
+  },
+  {
+    "year": 2016,
+    "day": 10,
+    "part": 2,
+    "input": "value 5 goes to bot 2\nbot 2 gives low to bot 1 and high to bot 0\nvalue 3 goes to bot 1\nbot 1 gives low to output 1 and high to bot 0\nbot 0 gives low to output 2 and high to output 0\nvalue 2 goes to bot 2\n",
+    "expected": "30",
+    "label": "Official sample routing, product independently calculated as 5 × 2 × 3"
+  },
+  {
+    "year": 2016,
+    "day": 10,
+    "part": 2,
+    "input": "value 61 goes to bot 42\nbot 7 gives low to output 1 and high to output 2\nvalue 5 goes to bot 7\nvalue 17 goes to bot 42\nbot 42 gives low to output 0 and high to bot 7\n",
+    "expected": "5185",
+    "label": "Custom chain, bins 0–2 contain 17, 5 and 61"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 1,
+    "input": "Floor one: a hydrogen-compatible microchip and a lithium-compatible microchip.\nFloor two: a hydrogen generator.\nFloor three: a lithium generator.\nFloor four: empty.\n",
+    "expected": "11",
+    "label": "Official sample layout in original wording"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 1,
+    "input": "Floor one: an argon generator and an argon-compatible microchip.\nFloor two: empty.\nFloor three: empty.\nFloor four: empty.\n",
+    "expected": "3",
+    "label": "Custom one matched pair on the ground floor"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 1,
+    "input": "Floor one: an argon generator and an argon-compatible microchip.\nFloor two: a neon generator and a neon-compatible microchip.\nFloor three: empty.\nFloor four: empty.\n",
+    "expected": "11",
+    "label": "Custom matched pairs on separate floors"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 2,
+    "input": "Floor one: an argon generator and an argon-compatible microchip.\nFloor two: empty.\nFloor three: empty.\nFloor four: empty.\n",
+    "expected": "27",
+    "label": "Custom one matched pair plus the default two extra pairs, independently checked with labelled BFS"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 2,
+    "input": "Floor one: an argon generator and an argon-compatible microchip.\nFloor two: a neon generator and a neon-compatible microchip.\nFloor three: empty.\nFloor four: empty.\n",
+    "expected": "35",
+    "label": "Custom staggered matched pairs plus the default two extra pairs, independently checked with labelled BFS"
+  },
+  {
+    "year": 2016,
+    "day": 11,
+    "part": 2,
+    "input": "Floor one: a hydrogen-compatible microchip and a lithium-compatible microchip.\nFloor two: a hydrogen generator.\nFloor three: a lithium generator.\nFloor four: empty.\n",
+    "expected": "11",
+    "label": "Official sample layout with extra pairs disabled (default extras make that sample unsafe)",
+    "args": [
+      "--extra-pairs",
+      "0"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 1,
+    "input": "cpy 41 a\ninc a\ninc a\ndec a\njnz a 2\ndec a\n",
+    "expected": "42",
+    "label": "Official sample; register c is unused"
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 1,
+    "input": "cpy 2 b\ncpy c a\ninc a\ndec b\njnz b -2\njnz c 2\ndec a\n",
+    "expected": "1",
+    "label": "Custom relative jumps and register-c initialization"
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 1,
+    "input": "cpy 9007199254740993 a\n",
+    "expected": "9007199254740993",
+    "label": "Custom exact integer above JavaScript safe Number range"
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 2,
+    "input": "cpy 41 a\ninc a\ninc a\ndec a\njnz a 2\ndec a\n",
+    "expected": "42",
+    "label": "Official sample; register c is unused"
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 2,
+    "input": "cpy 2 b\ncpy c a\ninc a\ndec b\njnz b -2\njnz c 2\ndec a\n",
+    "expected": "3",
+    "label": "Custom relative jumps and register-c initialization"
+  },
+  {
+    "year": 2016,
+    "day": 12,
+    "part": 2,
+    "input": "cpy 9007199254740993 a\n",
+    "expected": "9007199254740993",
+    "label": "Custom exact integer above JavaScript safe Number range"
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 1,
+    "input": "10\n",
+    "expected": "11",
+    "label": "Official example to location (7,4)",
+    "args": [
+      "--target",
+      "7",
+      "4"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 1,
+    "input": "10\n",
+    "expected": "0",
+    "label": "Custom starting coordinate as target",
+    "args": [
+      "--target",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 1,
+    "input": "31\n",
+    "expected": "74",
+    "label": "Custom designer number, default target (31,39); independently checked by frontier expansion"
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 2,
+    "input": "10\n",
+    "expected": "151",
+    "label": "Custom full 50-step limit for the sample maze, independently checked by frontier expansion"
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 2,
+    "input": "10\n",
+    "expected": "5",
+    "label": "Custom two-step limit, includes starting location",
+    "args": [
+      "--steps",
+      "2"
+    ]
+  },
+  {
+    "year": 2016,
+    "day": 13,
+    "part": 2,
+    "input": "10\n",
+    "expected": "1",
+    "label": "Custom zero-step limit, includes starting location",
+    "args": [
+      "--steps",
+      "0"
+    ]
+  }
+]

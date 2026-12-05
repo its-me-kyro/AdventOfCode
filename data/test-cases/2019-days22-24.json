@@ -1,0 +1,398 @@
+[
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "deal with increment 7\ndeal into new stack\ndeal into new stack",
+    "expected": "6",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "8"
+    ],
+    "label": "Public small-deck sequence"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "deal with increment 7\ndeal into new stack\ndeal into new stack",
+    "expected": "4",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "8"
+    ],
+    "label": "Public small-deck sequence"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "cut 6\ndeal with increment 7\ndeal into new stack",
+    "expected": "3",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "4"
+    ],
+    "label": "Public small-deck cut and increment"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "cut 6\ndeal with increment 7\ndeal into new stack",
+    "expected": "1",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "4"
+    ],
+    "label": "Public small-deck cut and increment"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "deal with increment 7\ndeal with increment 9\ncut -2",
+    "expected": "5",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "1"
+    ],
+    "label": "Public small-deck negative cut"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "deal with increment 7\ndeal with increment 9\ncut -2",
+    "expected": "3",
+    "args": [
+      "--size",
+      "10",
+      "--rounds",
+      "1",
+      "--query",
+      "1"
+    ],
+    "label": "Public small-deck negative cut"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "deal into new stack\ncut -23\ndeal with increment 5\ncut 101",
+    "expected": "8",
+    "args": [
+      "--size",
+      "12",
+      "--rounds",
+      "11",
+      "--query",
+      "5"
+    ],
+    "label": "Repeated shuffle on a composite deck size"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "deal into new stack\ncut -23\ndeal with increment 5\ncut 101",
+    "expected": "8",
+    "args": [
+      "--size",
+      "12",
+      "--rounds",
+      "11",
+      "--query",
+      "5"
+    ],
+    "label": "Repeated shuffle on a composite deck size"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "deal into new stack\ndeal with increment 17\ncut -37\ndeal into new stack",
+    "expected": "9",
+    "args": [
+      "--size",
+      "23",
+      "--rounds",
+      "0",
+      "--query",
+      "9"
+    ],
+    "label": "Zero repetitions preserve the initial deck"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "deal into new stack\ndeal with increment 17\ncut -37\ndeal into new stack",
+    "expected": "9",
+    "args": [
+      "--size",
+      "23",
+      "--rounds",
+      "0",
+      "--query",
+      "9"
+    ],
+    "label": "Zero repetitions preserve the initial deck"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "cut -123456789",
+    "expected": "2449",
+    "args": [],
+    "label": "Default deck and queried card, direct rotation"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "cut -123456789",
+    "expected": "16649389371908",
+    "args": [],
+    "label": "Default large deck and repetition count, direct rotation"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 1,
+    "input": "cut 1",
+    "expected": "6",
+    "args": [
+      "--size",
+      "18446744073709551557",
+      "--rounds",
+      "18446744073709551549",
+      "--query",
+      "18446744073709551555"
+    ],
+    "label": "Portable unsigned 64-bit modular arithmetic near the limit"
+  },
+  {
+    "year": 2019,
+    "day": 22,
+    "part": 2,
+    "input": "cut 1",
+    "expected": "18446744073709551547",
+    "args": [
+      "--size",
+      "18446744073709551557",
+      "--rounds",
+      "18446744073709551549",
+      "--query",
+      "18446744073709551555"
+    ],
+    "label": "Portable unsigned 64-bit modular arithmetic near the limit"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 1,
+    "input": "3,100,1001,100,10,102,104,255,104,0,4,102,3,101,1008,101,-1,103,1005,103,12,3,102,104,255,4,101,4,102,1105,1,12",
+    "expected": "10",
+    "args": [],
+    "label": "Default 50 virtual nodes; first address sends y=10"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 2,
+    "input": "3,100,1001,100,10,102,104,255,104,0,4,102,3,101,1008,101,-1,103,1005,103,12,3,102,104,255,4,101,4,102,1105,1,12",
+    "expected": "59",
+    "args": [],
+    "label": "Default 50 virtual nodes; NAT retains last initial packet and then repeats its y"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 1,
+    "input": "3,100,1005,100,11,104,1,104,31,104,42,3,101,1008,101,-1,103,1005,103,11,3,102,1005,100,34,104,1,4,101,4,102,1105,1,11,104,255,4,101,4,102,1105,1,11",
+    "expected": "42",
+    "args": [
+      "--nodes",
+      "2"
+    ],
+    "label": "Two-node forwarding and NAT relay"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 2,
+    "input": "3,100,1005,100,11,104,1,104,31,104,42,3,101,1008,101,-1,103,1005,103,11,3,102,1005,100,34,104,1,4,101,4,102,1105,1,11,104,255,4,101,4,102,1105,1,11",
+    "expected": "42",
+    "args": [
+      "--nodes",
+      "2"
+    ],
+    "label": "Two-node forwarding and NAT relay"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 1,
+    "input": "3,100,104,255,104,0,104,5,3,101,1008,101,-1,103,1005,103,8,3,102,1001,104,1,104,1008,104,1,103,1005,103,46,1008,104,2,103,1005,103,55,104,255,104,0,104,7,1105,1,8,104,255,104,0,104,6,1105,1,8,104,255,104,0,104,5,1105,1,8",
+    "expected": "5",
+    "args": [
+      "--nodes",
+      "1"
+    ],
+    "label": "Synthetic state machine sends y=5 first"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 2,
+    "input": "3,100,104,255,104,0,104,5,3,101,1008,101,-1,103,1005,103,8,3,102,1001,104,1,104,1008,104,1,103,1005,103,46,1008,104,2,103,1005,103,55,104,255,104,0,104,7,1105,1,8,104,255,104,0,104,6,1105,1,8,104,255,104,0,104,5,1105,1,8",
+    "expected": "7",
+    "args": [
+      "--nodes",
+      "1"
+    ],
+    "label": "NAT y sequence 5,6,5,7,7 distinguishes consecutive repeats"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 1,
+    "input": "109,900,203,0,104,255,204,0,3,101,3,101,104,81,3,101,1008,101,-1,103,1005,103,14,3,102,104,255,4,101,4,102,1105,1,14",
+    "expected": "81",
+    "args": [
+      "--nodes",
+      "1"
+    ],
+    "label": "Relative-mode IO and partial triple spanning empty reads"
+  },
+  {
+    "year": 2019,
+    "day": 23,
+    "part": 2,
+    "input": "109,900,203,0,104,255,204,0,3,101,3,101,104,81,3,101,1008,101,-1,103,1005,103,14,3,102,104,255,4,101,4,102,1105,1,14",
+    "expected": "81",
+    "args": [
+      "--nodes",
+      "1"
+    ],
+    "label": "Relative-mode IO and partial triple spanning empty reads"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 1,
+    "input": "....#\n#..#.\n#..##\n..#..\n#....",
+    "expected": "2129920",
+    "args": [],
+    "label": "Public first-repeat grid"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n#..#.\n#..##\n..#..\n#....",
+    "expected": "99",
+    "args": [
+      "--minutes",
+      "10"
+    ],
+    "label": "Public ten-minute recursive-grid example"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 1,
+    "input": ".....\n.....\n.....\n.....\n.....",
+    "expected": "0",
+    "args": [],
+    "label": "Empty grid repeats immediately"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": ".....\n.....\n.....\n.....\n.....",
+    "expected": "0",
+    "args": [],
+    "label": "Empty grid with 200-minute default"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n..#..\n.....\n.....\n#....",
+    "expected": "3",
+    "args": [
+      "--minutes",
+      "0"
+    ],
+    "label": "Independent target-driven depth oracle"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n..#..\n.....\n.....\n#....",
+    "expected": "16",
+    "args": [
+      "--minutes",
+      "1"
+    ],
+    "label": "Independent target-driven depth oracle"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n..#..\n.....\n.....\n#....",
+    "expected": "31",
+    "args": [
+      "--minutes",
+      "2"
+    ],
+    "label": "Independent target-driven depth oracle"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n..#..\n.....\n.....\n#....",
+    "expected": "93",
+    "args": [
+      "--minutes",
+      "10"
+    ],
+    "label": "Independent target-driven depth oracle"
+  },
+  {
+    "year": 2019,
+    "day": 24,
+    "part": 2,
+    "input": "....#\n#..#.\n#..##\n..#..\n#....",
+    "expected": "1922",
+    "args": [],
+    "label": "Default 200 minutes, independent target-driven oracle"
+  }
+]

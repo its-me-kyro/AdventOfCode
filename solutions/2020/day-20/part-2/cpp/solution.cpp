@@ -1,0 +1,15 @@
+// 2020 Day 20 Part 2: Jurassic Jigsaw
+// Original story: https://adventofcode.com/2020/day/20
+// Problem: Assemble image and count roughness after monsters.
+// Approach: Backtrack tile orientations matching edges, strip borders, scan all image orientations for pattern and subtract covered pixels.
+// Provenance: New AI-authored implementation; see validation notes
+// Version: 26.5.1
+
+#include <bits/stdc++.h>
+using namespace std;
+constexpr int PART = 2;
+int main() {
+ifstream in("input.txt");
+if(!in) return 1;
+using Grid=vector<string>;map<long long,Grid>tiles;string l;long long id=0;while(getline(in,l)){if(!l.empty()&&l.back()=='\r')l.pop_back();if(l.empty())continue;if(l.rfind("Tile ",0)==0){id=stoll(l.substr(5));continue;}tiles[id].push_back(l);}auto rev=[](string s){reverse(s.begin(),s.end());return s;};auto canonical=[&](string s){return min(s,rev(s));};auto edges=[](const Grid&g){array<string,4>a{g.front(),"",g.back(),""};for(auto r:g){a[1]+=r.back();a[3]+=r.front();}return a;};auto rotate=[](Grid g){Grid a(g[0].size(),string(g.size(),' '));for(int y=0;y<(int)g.size();y++)for(int x=0;x<(int)g[0].size();x++)a[x][g.size()-1-y]=g[y][x];return a;};auto orientations=[&](Grid g){vector<Grid>out;for(int f=0;f<2;f++){auto a=g;if(f)for(auto&r:a)reverse(r.begin(),r.end());for(int i=0;i<4;i++){out.push_back(a);a=rotate(a);}}return out;};map<string,set<long long>>ids;for(auto &[i,g]:tiles)for(auto e:edges(g))ids[canonical(e)].insert(i);auto outer=[&](string e){return ids[canonical(e)].size()==1;};if(PART==1){long long ans=1;for(auto &[i,g]:tiles){int n=0;for(auto e:edges(g))n+=outer(e);if(n==2)ans*=i;}cout<<ans<<'\n';return 0;}int n=sqrt(tiles.size());vector<Grid>board;set<long long>used;map<long long,vector<Grid>>opts;for(auto &[i,g]:tiles)opts[i]=orientations(g);function<bool()>place=[&](){if((int)board.size()==n*n)return true;int y=board.size()/n,x=board.size()%n;string top=y?edges(board[board.size()-n])[2]:"",left=x?edges(board.back())[1]:"";for(auto &[i,os]:opts){if(used.count(i)||(y&&!ids[canonical(top)].count(i))||(x&&!ids[canonical(left)].count(i)))continue;for(auto &g:os){auto [a,b,c,d]=edges(g);if((y&&a!=top)||(x&&d!=left)||outer(a)!=(y==0)||outer(b)!=(x==n-1)||outer(c)!=(y==n-1)||outer(d)!=(x==0))continue;board.push_back(g);used.insert(i);if(place())return true;board.pop_back();used.erase(i);}}return false;};if(!place())return 1;Grid image;int size=board[0].size();for(int y=0;y<n;y++)for(int r=1;r<size-1;r++){string s;for(int x=0;x<n;x++)s+=board[y*n+x][r].substr(1,size-2);image.push_back(s);}vector<string>monster={"                  # ","#    ##    ##    ###"," #  #  #  #  #  #   "};vector<pair<int,int>>p;for(int y=0;y<3;y++)for(int x=0;x<(int)monster[y].size();x++)if(monster[y][x]=='#')p.push_back({x,y});size_t best=0;for(auto g:orientations(image)){set<pair<int,int>>hit;for(int y=0;y+2<(int)g.size();y++)for(int x=0;x+19<(int)g[0].size();x++){bool ok=true;for(auto [i,j]:p)ok&=g[y+j][x+i]=='#';if(ok)for(auto [i,j]:p)hit.insert({x+i,y+j});}best=max(best,hit.size());}long long total=0;for(auto r:image)total+=count(r.begin(),r.end(),'#');cout<<total-best<<'\n';
+}

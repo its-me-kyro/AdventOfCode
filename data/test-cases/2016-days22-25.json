@@ -1,0 +1,322 @@
+[
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 10T 8T 2T 80%\n/dev/grid/node-x0-y1 11T 6T 5T 54%\n/dev/grid/node-x0-y2 32T 28T 4T 87%\n/dev/grid/node-x1-y0 9T 7T 2T 77%\n/dev/grid/node-x1-y1 8T 0T 8T 0%\n/dev/grid/node-x1-y2 11T 7T 4T 63%\n/dev/grid/node-x2-y0 10T 6T 4T 60%\n/dev/grid/node-x2-y1 9T 8T 1T 88%\n/dev/grid/node-x2-y2 9T 6T 3T 66%",
+    "expected": "7",
+    "label": "3×3 worked example"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 10T 8T 2T 80%\n/dev/grid/node-x0-y1 11T 6T 5T 54%\n/dev/grid/node-x0-y2 32T 28T 4T 87%\n/dev/grid/node-x1-y0 9T 7T 2T 77%\n/dev/grid/node-x1-y1 8T 0T 8T 0%\n/dev/grid/node-x1-y2 11T 7T 4T 63%\n/dev/grid/node-x2-y0 10T 6T 4T 60%\n/dev/grid/node-x2-y1 9T 8T 1T 88%\n/dev/grid/node-x2-y2 9T 6T 3T 66%",
+    "expected": "7",
+    "label": "3×3 worked example"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 9T 7T 2T 77%\n/dev/grid/node-x1-y0 9T 7T 2T 77%\n/dev/grid/node-x0-y1 9T 7T 2T 77%\n/dev/grid/node-x1-y1 9T 0T 9T 0%",
+    "expected": "3",
+    "label": "mobile loads cannot merge"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 9T 7T 2T 77%\n/dev/grid/node-x1-y0 9T 7T 2T 77%\n/dev/grid/node-x0-y1 9T 7T 2T 77%\n/dev/grid/node-x1-y1 9T 0T 9T 0%",
+    "expected": "3",
+    "label": "mobile loads cannot merge"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 12T 3T 9T 25%\n/dev/grid/node-x1-y0 12T 4T 8T 33%",
+    "expected": "2",
+    "label": "no empty nodes; merge into origin"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 12T 3T 9T 25%\n/dev/grid/node-x1-y0 12T 4T 8T 33%",
+    "expected": "1",
+    "label": "no empty nodes; merge into origin"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 9T 0T 9T 0%\n/dev/grid/node-x1-y0 9T 8T 1T 88%\n/dev/grid/node-x0-y1 9T 0T 9T 0%\n/dev/grid/node-x1-y1 9T 7T 2T 77%",
+    "expected": "4",
+    "label": "multiple empty nodes"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 9T 0T 9T 0%\n/dev/grid/node-x1-y0 9T 8T 1T 88%\n/dev/grid/node-x0-y1 9T 0T 9T 0%\n/dev/grid/node-x1-y1 9T 7T 2T 77%",
+    "expected": "1",
+    "label": "multiple empty nodes"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 8T 7T 1T 87%\n/dev/grid/node-x1-y0 8T 7T 1T 87%",
+    "expected": "0",
+    "label": "unreachable goal"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 8T 7T 1T 87%\n/dev/grid/node-x1-y0 8T 7T 1T 87%",
+    "expected": "-1",
+    "label": "unreachable goal"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 1,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 8T 7T 1T 87%\n/dev/grid/node-x2-y0 8T 0T 8T 0%\n/dev/grid/node-x3-y0 8T 7T 1T 87%",
+    "expected": "2",
+    "label": "viable pairs need not be neighbors; actual moves do"
+  },
+  {
+    "year": 2016,
+    "day": 22,
+    "part": 2,
+    "input": "Filesystem Size Used Avail Use%\n/dev/grid/node-x0-y0 8T 7T 1T 87%\n/dev/grid/node-x2-y0 8T 0T 8T 0%\n/dev/grid/node-x3-y0 8T 7T 1T 87%",
+    "expected": "-1",
+    "label": "viable pairs need not be neighbors; actual moves do"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "cpy 2 a\ntgl a\ntgl a\ntgl a\ncpy 1 a\ndec a\ndec a",
+    "expected": "3",
+    "label": "original toggle example"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "cpy 2 a\ntgl a\ntgl a\ntgl a\ncpy 1 a\ndec a\ndec a",
+    "expected": "3",
+    "label": "original toggle example"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "tgl 1\njnz 7 2\ninc 7\ndec 9\ninc a",
+    "expected": "8",
+    "label": "skip toggled invalid copy and invalid register writes"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "tgl 1\njnz 7 2\ninc 7\ndec 9\ninc a",
+    "expected": "13",
+    "label": "skip toggled invalid copy and invalid register writes"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "tgl 0\ninc a\ntgl -2\ntgl 99\ndec a",
+    "expected": "7",
+    "label": "self-toggle and out-of-range toggle"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "tgl 0\ninc a\ntgl -2\ntgl 99\ndec a",
+    "expected": "12",
+    "label": "self-toggle and out-of-range toggle"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "cpy 4 d\ncpy 3 c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "19",
+    "label": "optimized multiplication of distinct counters"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "cpy 4 d\ncpy 3 c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "24",
+    "label": "optimized multiplication of distinct counters"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "cpy 3 c\ninc a\ndec c\njnz c -2",
+    "expected": "10",
+    "label": "optimized addition"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "cpy 3 c\ninc a\ndec c\njnz c -2",
+    "expected": "15",
+    "label": "optimized addition"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "tgl 3\ncpy 4 d\ncpy 3 c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "-5",
+    "label": "live toggle changes a multiplication loop"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "tgl 3\ncpy 4 d\ncpy 3 c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "0",
+    "label": "live toggle changes a multiplication loop"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 1,
+    "input": "cpy 2 d\ncpy a c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "28",
+    "label": "aliased multiplier cannot be collapsed"
+  },
+  {
+    "year": 2016,
+    "day": 23,
+    "part": 2,
+    "input": "cpy 2 d\ncpy a c\ninc a\ndec c\njnz c -2\ndec d\njnz d -5",
+    "expected": "48",
+    "label": "aliased multiplier cannot be collapsed"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 1,
+    "input": "###########\n#0.1.....2#\n#.#######.#\n#4.......3#\n###########",
+    "expected": "14",
+    "label": "worked duct example"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 2,
+    "input": "###########\n#0.1.....2#\n#.#######.#\n#4.......3#\n###########",
+    "expected": "20",
+    "label": "worked duct example"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 1,
+    "input": "#######\n#0.2.5#\n#######",
+    "expected": "4",
+    "label": "nonconsecutive labels"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 2,
+    "input": "#######\n#0.2.5#\n#######",
+    "expected": "8",
+    "label": "nonconsecutive labels"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 1,
+    "input": "#0#1#",
+    "expected": "-1",
+    "label": "unreachable marker"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 2,
+    "input": "#0#1#",
+    "expected": "-1",
+    "label": "unreachable marker"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 1,
+    "input": "#0#",
+    "expected": "0",
+    "label": "no additional markers"
+  },
+  {
+    "year": 2016,
+    "day": 24,
+    "part": 2,
+    "input": "#0#",
+    "expected": "0",
+    "label": "no additional markers"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "out 0\nout 1\njnz 1 -2",
+    "expected": "1",
+    "label": "productive exact cycle with positive minimum"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "cpy a b\ndec b\ndec b\njnz b 4\nout 0\nout 1\njnz 1 -2\nout 1",
+    "expected": "2",
+    "label": "wrong starting output rejects first candidate"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "cpy a b\ndec b\ndec b\njnz b 4\nout 0\nout 1\njnz 1 -2\njnz 1 0",
+    "expected": "2",
+    "label": "silent cycle rejects first candidate"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "cpy a b\ndec b\njnz b 7\ncpy 64 c\nout 0\nout 1\ndec c\njnz c -3\njnz 1 5\nout 0\nout 1\njnz 1 -2",
+    "expected": "2",
+    "label": "finite 128-bit alternating prefix is not enough"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "tgl 1\njnz 9 a\nout 0\nout 1\njnz 1 -2",
+    "expected": "1",
+    "label": "self-modifying setup before productive cycle"
+  },
+  {
+    "year": 2016,
+    "day": 25,
+    "part": 1,
+    "input": "cpy 1 b\nout 0\nout b\njnz 1 -2",
+    "expected": "1",
+    "label": "out can read a register"
+  }
+]

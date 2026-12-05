@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Advent of Code Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-content { max-width: 680px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+    .page-content h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+    .page-content .updated { color: var(--text-muted); font-size: 0.875rem; margin-bottom: 2rem; }
+    .page-content h2 { font-size: 1.2rem; margin: 1.75rem 0 0.6rem; }
+    .page-content p, .page-content li { color: var(--text-secondary); margin-bottom: 0.7rem; line-height: 1.65; }
+    .page-content ul { padding-left: 1.25rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">
+        <iconify-icon icon="mdi:snowflake" width="28" height="28"></iconify-icon>
+        <span>AoC Solutions</span>
+      </a>
+      <nav class="main-nav">
+        <a href="../index.html#explorer" class="nav-link">Explorer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener" class="nav-link">
+          <iconify-icon icon="mdi:github" width="20"></iconify-icon> Repo
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+          <iconify-icon icon="mdi:weather-night" id="theme-icon" width="22"></iconify-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 2026</p>
+
+    <p>
+      This website is a static site that displays Advent of Code solutions. It is designed to collect
+      as little information as possible.
+    </p>
+
+    <h2>Information we store locally</h2>
+    <ul>
+      <li>
+        <strong>Theme preference</strong> — Your choice of light or dark mode is saved in
+        <code>localStorage</code> under the key <code>aoc-theme</code>. This data never leaves your browser.
+      </li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <p>The site loads a small number of resources from third-party CDNs to keep the project lightweight:</p>
+    <ul>
+      <li>Google Fonts (typography)</li>
+      <li>Iconify (icons)</li>
+      <li>cdnjs / Highlight.js (syntax highlighting)</li>
+    </ul>
+    <p>
+      These providers may receive standard technical data such as your IP address and browser user-agent
+      when the resources are requested. Their own privacy policies apply to that data.
+    </p>
+
+    <h2>GitHub</h2>
+    <p>
+      Links to the source repository and raw solution files point to GitHub
+      (<a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener">its-me-kyro/AdventOfCode</a>).
+      Visiting those links is subject to GitHub’s privacy policy.
+    </p>
+
+    <h2>Analytics &amp; tracking</h2>
+    <p>
+      This website does <strong>not</strong> currently use analytics, advertising trackers, or cookies
+      beyond the local theme preference described above. If analytics are added in the future, this
+      policy will be updated accordingly.
+    </p>
+
+    <h2>Puzzle inputs</h2>
+    <p>
+      The site never collects or stores your personal Advent of Code puzzle inputs. You are responsible
+      for keeping your own <code>input.txt</code> files private and out of public repositories.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy can be raised via the
+      <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener">GitHub repository</a>
+      issues or by contacting the repository owner
+      <a href="https://github.com/its-me-kyro" target="_blank" rel="noopener">@its-me-kyro</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <iconify-icon icon="mdi:snowflake" width="24"></iconify-icon>
+        <span>Advent of Code Solutions</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/its-me-kyro/AdventOfCode" target="_blank" rel="noopener">GitHub</a>
+        <a href="license.html">License</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="about.html">About</a>
+      </div>
+      <p class="footer-copy">
+        Made by <a href="https://github.com/its-me-kyro" target="_blank" rel="noopener">Kyro</a>
+        · &copy; <span id="year-now"></span> Kyro · MIT License
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const stored = localStorage.getItem("aoc-theme");
+      const theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+      const icon = document.getElementById("theme-icon");
+      if (icon) icon.setAttribute("icon", theme === "light" ? "mdi:white-balance-sunny" : "mdi:weather-night");
+      document.getElementById("theme-toggle")?.addEventListener("click", () => {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("aoc-theme", next);
+        icon.setAttribute("icon", next === "light" ? "mdi:white-balance-sunny" : "mdi:weather-night");
+      });
+      const y = document.getElementById("year-now");
+      if (y) y.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

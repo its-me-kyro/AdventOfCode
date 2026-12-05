@@ -1,0 +1,490 @@
+[
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 1,
+    "input": "3,4,1,5",
+    "expected": "12",
+    "label": "Public 5-position example",
+    "args": [
+      "--size",
+      "5"
+    ]
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 1,
+    "input": "0,256,13,19,1",
+    "expected": "61710",
+    "label": "Independent whole-ring rotation with wrapping"
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 1,
+    "input": "2, 6, 1, 4",
+    "expected": "0",
+    "label": "Independent whole-ring rotation with wrapping",
+    "args": [
+      "--size",
+      "6"
+    ]
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 2,
+    "input": "",
+    "expected": "a2582a3a0e66e6e86e3812dcb672a272",
+    "label": "Public dense-hash example"
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 2,
+    "input": "AoC 2017",
+    "expected": "33efeb34ea91902bb2f59c9920caa6cd",
+    "label": "Public dense-hash example"
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 2,
+    "input": "1,2,3",
+    "expected": "3efbe78a8d82f29979031a4aa0b16a9d",
+    "label": "Public dense-hash example"
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 2,
+    "input": "1,2,4",
+    "expected": "63960835bcdc130f0b66d7ff4f6a5a8e",
+    "label": "Public dense-hash example"
+  },
+  {
+    "year": 2017,
+    "day": 10,
+    "part": 2,
+    "input": "é ",
+    "expected": "d7acf06cf2f987195d29c3f9c2a3530e",
+    "label": "Independent UTF-8 and trailing-space byte preservation"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "ne,ne,ne",
+    "expected": "3",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "ne,ne,ne",
+    "expected": "3",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "ne,ne,sw,sw",
+    "expected": "0",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "ne,ne,sw,sw",
+    "expected": "2",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "ne,ne,s,s",
+    "expected": "2",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "ne,ne,s,s",
+    "expected": "2",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "se,sw,se,sw,sw",
+    "expected": "3",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "se,sw,se,sw,sw",
+    "expected": "3",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "n,n,n,n,s,s,s,s,s",
+    "expected": "1",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "n,n,n,n,s,s,s,s,s",
+    "expected": "4",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 1,
+    "input": "ne,sw,nw,se,s,n",
+    "expected": "0",
+    "label": "Public route or synthetic return path"
+  },
+  {
+    "year": 2017,
+    "day": 11,
+    "part": 2,
+    "input": "ne,sw,nw,se,s,n",
+    "expected": "1",
+    "label": "Maximum verified along route prefixes"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 1,
+    "input": "0 <-> 2\n1 <-> 1\n2 <-> 0, 3, 4\n3 <-> 2, 4\n4 <-> 2, 3, 6\n5 <-> 6\n6 <-> 4, 5",
+    "expected": "6",
+    "label": "Public pipe network"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 2,
+    "input": "0 <-> 2\n1 <-> 1\n2 <-> 0, 3, 4\n3 <-> 2, 4\n4 <-> 2, 3, 6\n5 <-> 6\n6 <-> 4, 5",
+    "expected": "2",
+    "label": "Public pipe network"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 1,
+    "input": "0 <-> 9, 2\n2 <-> 10\n9 <-> 9\n17 <-> 42\n50 <-> 50",
+    "expected": "4",
+    "label": "Sparse labels, self loops and bidirectional edges"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 2,
+    "input": "0 <-> 9, 2\n2 <-> 10\n9 <-> 9\n17 <-> 42\n50 <-> 50",
+    "expected": "3",
+    "label": "Sparse labels, self loops and bidirectional edges"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 1,
+    "input": "8 <-> 8\n11 <-> 12",
+    "expected": "0",
+    "label": "No node zero, two separate components"
+  },
+  {
+    "year": 2017,
+    "day": 12,
+    "part": 2,
+    "input": "8 <-> 8\n11 <-> 12",
+    "expected": "2",
+    "label": "No node zero, two separate components"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "0: 3\n1: 2\n4: 4\n6: 4",
+    "expected": "24",
+    "label": "Public firewall example"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "0: 3\n1: 2\n4: 4\n6: 4",
+    "expected": "10",
+    "label": "Public firewall example"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "7: 1\n0: 3",
+    "expected": "7",
+    "label": "Stationary scanner and impossible delay"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "7: 1\n0: 3",
+    "expected": "-1",
+    "label": "Stationary scanner and impossible delay"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "0: 2\n1: 2",
+    "expected": "0",
+    "label": "Complementary parity layers cover all delays"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "0: 2\n1: 2",
+    "expected": "-1",
+    "label": "Complementary parity layers cover all delays"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "0: 1000010\n1: 2",
+    "expected": "0",
+    "label": "Large scanner period forces the residual scan"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "0: 1000010\n1: 2",
+    "expected": "2",
+    "label": "Large scanner period forces the residual scan"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "0: 2\n1: 3\n3: 3",
+    "expected": "0",
+    "label": "Different periods jointly exclude all delays"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "0: 2\n1: 3\n3: 3",
+    "expected": "-1",
+    "label": "Different periods jointly exclude all delays"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "",
+    "expected": "0",
+    "label": "No layers"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "",
+    "expected": "0",
+    "label": "No layers"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "9: 2\n6: 2\n7: 7\n18: 5\n5: 5\n17: 6\n3: 3\n24: 5",
+    "expected": "132",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "9: 2\n6: 2\n7: 7\n18: 5\n5: 5\n17: 6\n3: 3\n24: 5",
+    "expected": "-1",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "14: 5\n15: 6\n20: 7\n21: 6\n19: 7\n9: 5\n23: 3\n18: 2",
+    "expected": "36",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "14: 5\n15: 6\n20: 7\n21: 6\n19: 7\n9: 5\n23: 3\n18: 2",
+    "expected": "3",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "23: 7\n21: 3\n24: 4\n9: 5\n19: 6\n6: 7\n3: 2\n16: 6",
+    "expected": "96",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "23: 7\n21: 3\n24: 4\n9: 5\n19: 6\n6: 7\n3: 2\n16: 6",
+    "expected": "2",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "20: 7\n18: 3\n2: 5\n21: 4\n12: 4\n19: 6\n16: 5\n1: 4",
+    "expected": "128",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "20: 7\n18: 3\n2: 5\n21: 4\n12: 4\n19: 6\n16: 5\n1: 4",
+    "expected": "7",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "7: 7\n22: 7\n14: 5\n23: 6\n16: 2\n11: 5\n18: 4\n20: 2",
+    "expected": "144",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "7: 7\n22: 7\n14: 5\n23: 6\n16: 2\n11: 5\n18: 4\n20: 2",
+    "expected": "1",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "13: 7\n4: 2\n19: 3\n14: 6\n0: 3\n22: 7\n9: 4\n21: 5",
+    "expected": "8",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "13: 7\n4: 2\n19: 3\n14: 6\n0: 3\n22: 7\n9: 4\n21: 5",
+    "expected": "7",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "10: 6\n19: 4\n14: 6\n21: 7\n20: 7\n1: 4\n12: 5\n3: 3",
+    "expected": "60",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "10: 6\n19: 4\n14: 6\n21: 7\n20: 7\n1: 4\n12: 5\n3: 3",
+    "expected": "2",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 1,
+    "input": "4: 2\n12: 3\n10: 4\n0: 6\n5: 6\n19: 2\n6: 6\n11: 3",
+    "expected": "44",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 13,
+    "part": 2,
+    "input": "4: 2\n12: 3\n10: 4\n0: 6\n5: 6\n19: 2\n6: 6\n11: 3",
+    "expected": "-1",
+    "label": "Independent periodic scanner simulation"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 1,
+    "input": "flqrgnkx",
+    "expected": "8108",
+    "label": "Public disk example"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 2,
+    "input": "flqrgnkx",
+    "expected": "1242",
+    "label": "Public disk example"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 1,
+    "input": "winter-track",
+    "expected": "8184",
+    "label": "Independently hashed and counted disjoint-set reference"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 2,
+    "input": "winter-track",
+    "expected": "1126",
+    "label": "Independently hashed and counted disjoint-set reference"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 1,
+    "input": " leading",
+    "expected": "8202",
+    "label": "Independently hashed and counted disjoint-set reference"
+  },
+  {
+    "year": 2017,
+    "day": 14,
+    "part": 2,
+    "input": " leading",
+    "expected": "1102",
+    "label": "Independently hashed and counted disjoint-set reference"
+  }
+]

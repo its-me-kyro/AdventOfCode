@@ -1,0 +1,14 @@
+const text=require("node:fs").readFileSync("input.txt","utf8");
+const PART=2;
+let rows=text.trim().split(/\r?\n/).map(l=>l.split(':')[1].trim().split(/\s+/));
+if(PART===2)rows=rows.map(r=>[r.join('')]);
+function wins(t,d){
+ let lo=0n,hi=t/2n;
+ if(hi*(t-hi)<=d)return 0n;
+ while(lo<hi){
+  const m=(lo+hi)/2n;
+  if(m*(t-m)>d)hi=m;else lo=m+1n;
+ }
+ return t-2n*lo+1n;
+}
+console.log(rows[0].reduce((a,t,i)=>a*wins(BigInt(t),BigInt(rows[1][i])),1n).toString());

@@ -1,0 +1,56 @@
+name: Verify
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cce-verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Build and test the archive
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check required runtimes
+        run: |
+          node --version
+          python3 --version
+          g++ --version
+          javac -version
+          rustc --version
+      - name: Check GitHub helpers
+        run: python3 scripts/github-automation-test.py
+      - name: Check the committed GitHub Pages files and evidence
+        run: |
+          node scripts/build.mjs
+          changed="$(git status --porcelain --untracked-files=all -- data/catalog.js data/coverage.json solutions/)"
+          if [[ -n "$changed" ]]; then
+            printf '%s\n' "$changed"
+            echo 'Build locally, run the fixtures, rebuild, and commit the generated Pages files.'
+            exit 1
+          fi
+          node scripts/check.mjs --complete
+      - name: Test the runner contract
+        run: python3 scripts/test-runner-contract.py
+      - name: Test Credits features
+        run: node scripts/test-credits.mjs
+      - name: Execute all solutions against their fixtures
+        run: python3 scripts/test-solutions.py --require-all --jobs 4 --timeout 240
+      - name: Verify complete coverage and generated archives
+        run: |
+          node scripts/build.mjs
+          node scripts/check.mjs --complete

@@ -1,0 +1,536 @@
+[
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 1,
+    "input": "0123456789",
+    "expected": "1",
+    "label": "Single ascending track"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 2,
+    "input": "0123456789",
+    "expected": "1",
+    "label": "Single ascending track"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 1,
+    "input": "0123456789\n1234567899",
+    "expected": "2",
+    "label": "Two tracks shared by adjacent trailheads"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 2,
+    "input": "0123456789\n1234567899",
+    "expected": "10",
+    "label": "Two tracks shared by adjacent trailheads"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 1,
+    "input": "012345\n123456\n234567\n345678\n456789\n567899",
+    "expected": "2",
+    "label": "Height contours with branching, merging, and two endpoints"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 2,
+    "input": "012345\n123456\n234567\n345678\n456789\n567899",
+    "expected": "252",
+    "label": "Height contours with branching, merging, and two endpoints"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 1,
+    "input": "0999\n8999\n9990",
+    "expected": "0",
+    "label": "Disconnected peaks"
+  },
+  {
+    "year": 2024,
+    "day": 10,
+    "part": 2,
+    "input": "0999\n8999\n9990",
+    "expected": "0",
+    "label": "Disconnected peaks"
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 1,
+    "input": "125 17",
+    "expected": "55312",
+    "label": "Published starting stones, default blink count"
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 1,
+    "input": "0 1 10 99 999",
+    "expected": "7",
+    "label": "Exercise all three rewrite rules",
+    "args": [
+      "--blinks",
+      "1"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 1,
+    "input": "1000 2024 0 0 1",
+    "expected": "82",
+    "label": "Literal list simulation with duplicates and padded right half",
+    "args": [
+      "--blinks",
+      "7"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 1,
+    "input": "98765432123456789876543212345678987654321",
+    "expected": "61",
+    "label": "Arbitrary-size engraving with explicitly expanded short run",
+    "args": [
+      "--blinks",
+      "11"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 1,
+    "input": "77 77 0",
+    "expected": "3",
+    "label": "Zero blinks preserves duplicates",
+    "args": [
+      "--blinks",
+      "0"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 2,
+    "input": "125 17",
+    "expected": "65601038650482",
+    "label": "Published starting stones, default blink count"
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 2,
+    "input": "0 1 10 99 999",
+    "expected": "7",
+    "label": "Exercise all three rewrite rules",
+    "args": [
+      "--blinks",
+      "1"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 2,
+    "input": "1000 2024 0 0 1",
+    "expected": "82",
+    "label": "Literal list simulation with duplicates and padded right half",
+    "args": [
+      "--blinks",
+      "7"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 2,
+    "input": "98765432123456789876543212345678987654321",
+    "expected": "61",
+    "label": "Arbitrary-size engraving with explicitly expanded short run",
+    "args": [
+      "--blinks",
+      "11"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 11,
+    "part": 2,
+    "input": "77 77 0",
+    "expected": "3",
+    "label": "Zero blinks preserves duplicates",
+    "args": [
+      "--blinks",
+      "0"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "Q",
+    "expected": "4",
+    "label": "One plot"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "Q",
+    "expected": "4",
+    "label": "One plot"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "AB\nBA",
+    "expected": "16",
+    "label": "Corner contact does not join regions"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "AB\nBA",
+    "expected": "16",
+    "label": "Corner contact does not join regions"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "AAA\nABA\nAAA",
+    "expected": "132",
+    "label": "An inner fence contributes four more sides"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "AAA\nABA\nAAA",
+    "expected": "68",
+    "label": "An inner fence contributes four more sides"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "AAAAAAA\nABABAAB\nABAABBB\nAAAAAAA",
+    "expected": "854",
+    "label": "Two holes and narrow bays"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "AAAAAAA\nABABAAB\nABAABBB\nAAAAAAA",
+    "expected": "414",
+    "label": "Two holes and narrow bays"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "ZZZZZ",
+    "expected": "60",
+    "label": "One thin strip"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "ZZZZZ",
+    "expected": "20",
+    "label": "One thin strip"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "CACBDB\nBABDAC\nCBDCCC\nABBCBB\nCDBDCD",
+    "expected": "192",
+    "label": "Independent signed-boundary-run oracle, seed 0"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "CACBDB\nBABDAC\nCBDCCC\nABBCBB\nCDBDCD",
+    "expected": "156",
+    "label": "Independent signed-boundary-run oracle, seed 0"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "BCBADC\nDCCBDA\nCADCCB\nAADBDD\nBBDABB",
+    "expected": "176",
+    "label": "Independent signed-boundary-run oracle, seed 1"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "BCBADC\nDCCBDA\nCADCCB\nAADBDD\nBBDABB",
+    "expected": "132",
+    "label": "Independent signed-boundary-run oracle, seed 1"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "CBCCAB\nBCAADC\nAABBDA\nBCCCDB\nABBCCA",
+    "expected": "192",
+    "label": "Independent signed-boundary-run oracle, seed 2"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "CBCCAB\nBCAADC\nAABBDA\nBCCCDB\nABBCCA",
+    "expected": "140",
+    "label": "Independent signed-boundary-run oracle, seed 2"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 1,
+    "input": "CBADBD\nBADCAB\nDDCCCC\nACDCDA\nAAABBA",
+    "expected": "216",
+    "label": "Independent signed-boundary-run oracle, seed 3"
+  },
+  {
+    "year": 2024,
+    "day": 12,
+    "part": 2,
+    "input": "CBADBD\nBADCAB\nDDCCCC\nACDCDA\nAAABBA",
+    "expected": "176",
+    "label": "Independent signed-boundary-run oracle, seed 3"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+1, Y+0\nButton B: X+0, Y+1\nPrize: X=100, Y=7\n\nButton A: X+1, Y+0\nButton B: X+0, Y+1\nPrize: X=101, Y=0",
+    "expected": "307",
+    "label": "Exactly 100 presses allowed, greater than 100 excluded"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+1, Y+1\nButton B: X+3, Y+3\nPrize: X=12, Y=12\n\nButton A: X+4, Y+4\nButton B: X+1, Y+1\nPrize: X=9, Y=9\n\nButton A: X+5, Y+5\nButton B: X+7, Y+7\nPrize: X=1, Y=1\n\nButton A: X+2, Y+2\nButton B: X+4, Y+4\nPrize: X=20, Y=22\n\nButton A: X+0, Y+0\nButton B: X+4, Y+4\nPrize: X=12, Y=12\n\nButton A: X+0, Y+0\nButton B: X+0, Y+0\nPrize: X=0, Y=0",
+    "expected": "14",
+    "label": "Degenerate collinear machines and off-line prizes"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+3, Y+1\nButton B: X+1, Y+3\nPrize: X=11, Y=9\n\nButton A: X+1, Y+3\nButton B: X+3, Y+1\nPrize: X=15, Y=13\n\nButton A: X+2, Y+2\nButton B: X+0, Y+3\nPrize: X=3, Y=7",
+    "expected": "24",
+    "label": "Opposite determinant signs and fractional solutions"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+6, Y+3\nButton B: X+5, Y+4\nPrize: X=821, Y=466\n\nButton A: X+5, Y+2\nButton B: X+2, Y+7\nPrize: X=331, Y=783\n\nButton A: X+4, Y+4\nButton B: X+5, Y+6\nPrize: X=526, Y=584\n\nButton A: X+8, Y+2\nButton B: X+8, Y+1\nPrize: X=536, Y=131\n\nButton A: X+5, Y+4\nButton B: X+7, Y+4\nPrize: X=117, Y=84\n\nButton A: X+5, Y+1\nButton B: X+7, Y+7\nPrize: X=435, Y=199\n\nButton A: X+8, Y+1\nButton B: X+6, Y+5\nPrize: X=923, Y=298\n\nButton A: X+0, Y+7\nButton B: X+6, Y+7\nPrize: X=186, Y=630\n\nButton A: X+0, Y+4\nButton B: X+6, Y+8\nPrize: X=349, Y=660\n\nButton A: X+3, Y+3\nButton B: X+5, Y+7\nPrize: X=394, Y=506\n\nButton A: X+8, Y+2\nButton B: X+6, Y+0\nPrize: X=952, Y=82\n\nButton A: X+1, Y+4\nButton B: X+6, Y+6\nPrize: X=463, Y=484\n\nButton A: X+8, Y+2\nButton B: X+4, Y+2\nPrize: X=620, Y=226\n\nButton A: X+1, Y+6\nButton B: X+6, Y+0\nPrize: X=413, Y=492\n\nButton A: X+2, Y+2\nButton B: X+0, Y+1\nPrize: X=140, Y=145\n\nButton A: X+5, Y+5\nButton B: X+8, Y+4\nPrize: X=708, Y=624\n\nButton A: X+1, Y+8\nButton B: X+3, Y+6\nPrize: X=267, Y=660\n\nButton A: X+2, Y+6\nButton B: X+1, Y+4\nPrize: X=104, Y=382\n\nButton A: X+0, Y+2\nButton B: X+8, Y+8\nPrize: X=848, Y=970",
+    "expected": "1831",
+    "label": "Brute-force search of 19 capped machines, seed 0"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+1, Y+1\nButton B: X+6, Y+6\nPrize: X=351, Y=351\n\nButton A: X+0, Y+7\nButton B: X+5, Y+0\nPrize: X=461, Y=189\n\nButton A: X+2, Y+3\nButton B: X+3, Y+3\nPrize: X=293, Y=360\n\nButton A: X+0, Y+4\nButton B: X+5, Y+6\nPrize: X=361, Y=696\n\nButton A: X+6, Y+2\nButton B: X+3, Y+2\nPrize: X=294, Y=180\n\nButton A: X+3, Y+5\nButton B: X+3, Y+8\nPrize: X=321, Y=571\n\nButton A: X+5, Y+6\nButton B: X+3, Y+3\nPrize: X=138, Y=141\n\nButton A: X+4, Y+4\nButton B: X+0, Y+7\nPrize: X=153, Y=236\n\nButton A: X+3, Y+7\nButton B: X+2, Y+1\nPrize: X=257, Y=596\n\nButton A: X+8, Y+1\nButton B: X+6, Y+1\nPrize: X=140, Y=20\n\nButton A: X+3, Y+6\nButton B: X+5, Y+0\nPrize: X=340, Y=528\n\nButton A: X+2, Y+4\nButton B: X+8, Y+0\nPrize: X=152, Y=0\n\nButton A: X+7, Y+4\nButton B: X+6, Y+7\nPrize: X=153, Y=169\n\nButton A: X+6, Y+7\nButton B: X+6, Y+7\nPrize: X=151, Y=175\n\nButton A: X+5, Y+3\nButton B: X+1, Y+2\nPrize: X=345, Y=291\n\nButton A: X+0, Y+2\nButton B: X+1, Y+4\nPrize: X=31, Y=296\n\nButton A: X+7, Y+4\nButton B: X+0, Y+6\nPrize: X=546, Y=462\n\nButton A: X+0, Y+0\nButton B: X+1, Y+5\nPrize: X=19, Y=90\n\nButton A: X+7, Y+5\nButton B: X+8, Y+0\nPrize: X=584, Y=0",
+    "expected": "1941",
+    "label": "Brute-force search of 19 capped machines, seed 1"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 1,
+    "input": "Button A: X+6, Y+7\nButton B: X+2, Y+0\nPrize: X=268, Y=224\n\nButton A: X+4, Y+6\nButton B: X+6, Y+7\nPrize: X=368, Y=540\n\nButton A: X+4, Y+6\nButton B: X+5, Y+3\nPrize: X=213, Y=189\n\nButton A: X+1, Y+6\nButton B: X+4, Y+7\nPrize: X=123, Y=517\n\nButton A: X+1, Y+0\nButton B: X+7, Y+5\nPrize: X=376, Y=220\n\nButton A: X+5, Y+6\nButton B: X+1, Y+3\nPrize: X=508, Y=729\n\nButton A: X+2, Y+4\nButton B: X+3, Y+5\nPrize: X=167, Y=295\n\nButton A: X+6, Y+5\nButton B: X+3, Y+7\nPrize: X=496, Y=561\n\nButton A: X+0, Y+5\nButton B: X+4, Y+5\nPrize: X=332, Y=640\n\nButton A: X+6, Y+3\nButton B: X+8, Y+7\nPrize: X=258, Y=138\n\nButton A: X+2, Y+1\nButton B: X+8, Y+2\nPrize: X=539, Y=141\n\nButton A: X+2, Y+1\nButton B: X+2, Y+3\nPrize: X=262, Y=339\n\nButton A: X+1, Y+1\nButton B: X+3, Y+2\nPrize: X=33, Y=27\n\nButton A: X+7, Y+1\nButton B: X+0, Y+1\nPrize: X=140, Y=80\n\nButton A: X+8, Y+1\nButton B: X+7, Y+1\nPrize: X=313, Y=43\n\nButton A: X+2, Y+6\nButton B: X+4, Y+6\nPrize: X=436, Y=888\n\nButton A: X+2, Y+2\nButton B: X+7, Y+6\nPrize: X=374, Y=344\n\nButton A: X+2, Y+1\nButton B: X+0, Y+7\nPrize: X=86, Y=239\n\nButton A: X+1, Y+2\nButton B: X+4, Y+6\nPrize: X=63, Y=110",
+    "expected": "2471",
+    "label": "Brute-force search of 19 capped machines, seed 2"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+1, Y+0\nButton B: X+0, Y+1\nPrize: X=100, Y=7",
+    "expected": "40000000000307",
+    "label": "Identity axes with an uncapped large prize"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+1, Y+1\nButton B: X+3, Y+3\nPrize: X=2, Y=2",
+    "expected": "3333333333334",
+    "label": "Only presses of cheap three-step button needed"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+4, Y+4\nButton B: X+1, Y+1\nPrize: X=9, Y=9",
+    "expected": "7500000000007",
+    "label": "Degenerate case favors inexpensive large steps plus remainder"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+0, Y+0\nButton B: X+4, Y+4\nPrize: X=12, Y=12",
+    "expected": "2500000000003",
+    "label": "One zero button and a single reachable large target"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+2, Y+2\nButton B: X+4, Y+4\nPrize: X=20, Y=22",
+    "expected": "0",
+    "label": "Degenerate off-line prize cannot be reached after offset"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+2, Y+0\nButton B: X+0, Y+2\nPrize: X=1, Y=0",
+    "expected": "0",
+    "label": "Fractional solution excluded"
+  },
+  {
+    "year": 2024,
+    "day": 13,
+    "part": 2,
+    "input": "Button A: X+0, Y+1\nButton B: X+1, Y+0\nPrize: X=9, Y=7",
+    "expected": "40000000000030",
+    "label": "Negative determinant, A is vertical"
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 1,
+    "input": "p=2,5 v=-2,-6\np=7,0 v=-1,6\np=5,2 v=7,-6\np=5,0 v=-5,0\np=0,0 v=3,1\np=5,2 v=7,-8\np=7,1 v=-4,4\np=9,1 v=-1,-6\np=1,4 v=-4,5\np=9,5 v=-7,-8\np=10,1 v=-3,3\np=9,5 v=-7,-6\np=1,6 v=-3,-7\np=2,2 v=-8,-8\np=10,0 v=0,5\np=3,1 v=-5,-6\np=1,5 v=-1,1\np=0,0 v=7,-7\np=7,1 v=0,1\np=4,6 v=3,0\np=8,1 v=-7,-8",
+    "expected": "126",
+    "label": "Independent per-step quadrant simulation",
+    "args": [
+      "--width",
+      "11",
+      "--height",
+      "7",
+      "--seconds",
+      "100"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 1,
+    "input": "p=62,55 v=-1,-8\np=61,25 v=0,-3\np=37,79 v=-1,-5\np=22,75 v=0,2\np=57,28 v=7,5\np=59,10 v=2,-6\np=17,81 v=0,-4\np=42,70 v=7,6\np=97,91 v=4,8\np=59,96 v=-6,-1\np=38,49 v=-1,2\np=90,48 v=-2,0\np=48,100 v=1,-7\np=46,17 v=-2,-4\np=17,6 v=0,-6\np=7,27 v=4,-6\np=70,101 v=-8,-2\np=94,74 v=4,-3\np=99,84 v=-1,7\np=68,81 v=7,0\np=67,75 v=0,7",
+    "expected": "560",
+    "label": "Independent per-step quadrant simulation"
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 1,
+    "input": "p=3,7 v=6,3\np=5,2 v=3,-8\np=7,5 v=-3,2\np=0,0 v=1,6\np=0,6 v=0,6\np=7,6 v=7,-8\np=4,6 v=-1,4\np=5,0 v=0,2\np=2,5 v=0,-7\np=2,8 v=4,-7\np=6,3 v=8,2\np=5,1 v=-8,-5\np=7,4 v=1,7\np=2,0 v=-8,-4\np=0,0 v=6,7\np=8,4 v=-2,-5\np=3,7 v=3,3\np=3,3 v=3,-5\np=2,4 v=-8,3\np=2,3 v=7,0\np=0,0 v=5,4",
+    "expected": "240",
+    "label": "Independent per-step quadrant simulation",
+    "args": [
+      "--width",
+      "9",
+      "--height",
+      "9",
+      "--seconds",
+      "0"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 1,
+    "input": "p=4,0 v=0,-2\np=0,1 v=-5,8\np=1,2 v=-4,-6\np=2,0 v=0,1\np=0,0 v=-4,-1\np=1,2 v=8,3\np=0,0 v=6,0\np=4,0 v=-7,-4\np=1,0 v=-2,-6\np=4,1 v=1,7\np=0,2 v=8,8\np=2,0 v=8,3\np=2,1 v=0,3\np=4,1 v=4,-4\np=1,2 v=-6,7\np=0,0 v=-8,8\np=1,2 v=1,-2\np=2,2 v=2,1\np=3,2 v=-6,-2\np=3,1 v=-1,1\np=0,0 v=8,-5",
+    "expected": "54",
+    "label": "Independent per-step quadrant simulation",
+    "args": [
+      "--width",
+      "5",
+      "--height",
+      "3",
+      "--seconds",
+      "8"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 2,
+    "input": "p=10,8 v=-4,-4\np=1,11 v=4,5\np=10,1 v=-4,-1\np=2,8 v=-5,-2\np=6,9 v=3,-2\np=7,4 v=8,8\np=10,6 v=-4,4\np=10,2 v=-7,-1\np=6,4 v=2,8\np=10,1 v=-6,3\np=2,8 v=-7,2\np=8,0 v=5,5\np=1,8 v=1,2\np=0,12 v=1,7\np=9,3 v=4,-1\np=10,6 v=-2,6\np=9,9 v=-1,2",
+    "expected": "59",
+    "label": "Independently planted tree, sole compact frame across the full board period",
+    "args": [
+      "--width",
+      "11",
+      "--height",
+      "13"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 2,
+    "input": "p=10,8 v=-4,-4\np=1,11 v=4,5\np=10,1 v=-4,-1\np=2,8 v=-5,-2\np=6,9 v=3,-2\np=7,4 v=8,8\np=10,6 v=-4,4\np=10,2 v=-7,-1\np=6,4 v=2,8\np=10,1 v=-6,3\np=2,8 v=-7,2\np=8,0 v=5,5\np=1,8 v=1,2\np=0,12 v=1,7\np=9,3 v=4,-1\np=10,6 v=-2,6\np=9,9 v=-1,2",
+    "expected": "...........\n...........\n...........\n...........\n...........\n...........\n.....#.....\n....###....\n...#####...\n..#######..\n.....#.....\n...........\n...........",
+    "label": "Direct verification of the recovered tree silhouette",
+    "args": [
+      "--width",
+      "11",
+      "--height",
+      "13",
+      "--raster"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 2,
+    "input": "p=10,8 v=-4,-4\np=1,11 v=4,5\np=10,1 v=-4,-1\np=2,8 v=-5,-2\np=6,9 v=3,-2\np=7,4 v=8,8\np=10,6 v=-4,4\np=10,2 v=-7,-1\np=6,4 v=2,8\np=10,1 v=-6,3\np=2,8 v=-7,2\np=8,0 v=5,5\np=1,8 v=1,2\np=0,12 v=1,7\np=9,3 v=4,-1\np=10,6 v=-2,6\np=9,9 v=-1,2",
+    "expected": "...........\n...........\n...........\n...........\n...........\n...........\n.....#.....\n....###....\n...#####...\n..#######..\n.....#.....\n...........\n...........",
+    "label": "Known-time raster diagnostic",
+    "args": [
+      "--width",
+      "11",
+      "--height",
+      "13",
+      "--at",
+      "59",
+      "--raster"
+    ]
+  },
+  {
+    "year": 2024,
+    "day": 14,
+    "part": 2,
+    "input": "p=4,76 v=6,-3\np=25,0 v=-1,-2\np=70,102 v=-7,-6\np=52,53 v=4,4\np=46,79 v=-8,1\np=77,77 v=1,-7\np=99,27 v=-2,-1\np=46,26 v=-4,-5\np=28,53 v=7,0\np=50,81 v=-4,5\np=81,80 v=5,1\np=71,3 v=-7,2\np=47,78 v=-4,-7\np=3,1 v=6,-6\np=28,79 v=7,-3\np=44,78 v=-4,-7\np=47,80 v=-4,-3",
+    "expected": "10377",
+    "label": "Independently planted tree, sole compact frame across the full board period"
+  }
+]

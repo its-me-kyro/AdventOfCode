@@ -1,0 +1,218 @@
+[
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 1,
+    "input": "H => HO\nH => OH\nO => HH\n\nHOH",
+    "expected": "4",
+    "label": "Official one-step sample, de-duplicates equivalent products"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 1,
+    "input": "H => HO\nH => OH\nO => HH\n\nHOHOHO",
+    "expected": "7",
+    "label": "Official repeated molecule sample"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 1,
+    "input": "AA => B\n\nAAA",
+    "expected": "2",
+    "label": "Find both overlapping replacement positions"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 2,
+    "input": "e => H\ne => O\nH => HO\nH => OH\nO => HH\n\nHOH",
+    "expected": "3",
+    "label": "Three-step textbook example"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 2,
+    "input": "e => H\ne => O\nH => HO\nH => OH\nO => HH\n\nHOHOHO",
+    "expected": "6",
+    "label": "Six-step textbook example"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 2,
+    "input": "e => A\nA => B\nB => A\nB => CDE\nA => CDE\nC => F\n\nFDE",
+    "expected": "3",
+    "label": "Exact minimum with unary cycle and long rule"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 2,
+    "input": "e => Al\nAl => ThRnFAr\nF => FL\n\nThRnFLAr",
+    "expected": "3",
+    "label": "Multi-letter atoms and cost-preserving binarization"
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "part": 2,
+    "input": "e => AB\nA => AA\nB => BB\n\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "expected": "319",
+    "label": "Long sparse chart exercise with homogeneous ambiguous expansions"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 1,
+    "input": "jio a, +2\ninc b\ninc b",
+    "expected": "2",
+    "label": "Different starting registers and jump-if-one"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 1,
+    "input": "inc a\ninc b\ninc b\ninc b\nhlf b\ntpl b\njie b, +2\njmp +3\ninc b",
+    "expected": "3",
+    "label": "Odd half floors and odd conditional falls through"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 1,
+    "input": "inc b\ninc b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\n",
+    "expected": "348898422018240358142341014",
+    "label": "Unbounded register arithmetic"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 1,
+    "input": "inc b\njie b, +2\njmp -2\njmp +4",
+    "expected": "2",
+    "label": "Taken even backward loop and exit"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 2,
+    "input": "jio a, +2\ninc b\ninc b",
+    "expected": "1",
+    "label": "Different starting registers and jump-if-one"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 2,
+    "input": "inc a\ninc b\ninc b\ninc b\nhlf b\ntpl b\njie b, +2\njmp +3\ninc b",
+    "expected": "3",
+    "label": "Odd half floors and odd conditional falls through"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 2,
+    "input": "inc b\ninc b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\ntpl b\n",
+    "expected": "348898422018240358142341014",
+    "label": "Unbounded register arithmetic"
+  },
+  {
+    "year": 2015,
+    "day": 23,
+    "part": 2,
+    "input": "inc b\njie b, +2\njmp -2\njmp +4",
+    "expected": "2",
+    "label": "Taken even backward loop and exit"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 1,
+    "input": "1\n2\n3\n4\n5\n7\n8\n9\n10\n11",
+    "expected": "99",
+    "label": "Official example weights; fewest packages beats lower product"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 1,
+    "input": "1\n1\n2\n2\n3\n3",
+    "expected": "3",
+    "label": "Treat duplicated weights as distinct packages"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 1,
+    "input": "4\n5\n8\n9\n9\n10\n11\n14\n14\n15\n18",
+    "expected": "2100",
+    "label": "Exhaustive cross-check excludes lower product 1980: remainder cannot split"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 2,
+    "input": "1\n2\n3\n4\n5\n7\n8\n9\n10\n11",
+    "expected": "44",
+    "label": "Four-compartment example"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 2,
+    "input": "1\n1\n1\n1\n4\n4\n4\n4",
+    "expected": "4",
+    "label": "Four equal groups with duplicate weights"
+  },
+  {
+    "year": 2015,
+    "day": 24,
+    "part": 2,
+    "input": "1\n2\n3\n3\n4\n4\n6\n8\n12\n14\n16\n17\n18",
+    "expected": "168",
+    "label": "Exhaustive cross-check excludes lower product 144: remainder cannot split"
+  },
+  {
+    "year": 2015,
+    "day": 25,
+    "part": 1,
+    "input": "row 1, column 1",
+    "expected": "20151125",
+    "label": "Official initial grid cell"
+  },
+  {
+    "year": 2015,
+    "day": 25,
+    "part": 1,
+    "input": "row 2, column 1",
+    "expected": "31916031",
+    "label": "Official second grid cell"
+  },
+  {
+    "year": 2015,
+    "day": 25,
+    "part": 1,
+    "input": "4 2",
+    "expected": "32451966",
+    "label": "Official grid cell and compact coordinate input"
+  },
+  {
+    "year": 2015,
+    "day": 25,
+    "part": 1,
+    "input": "6,6",
+    "expected": "27995004",
+    "label": "Official diagonal sequence cell"
+  },
+  {
+    "year": 2015,
+    "day": 25,
+    "part": 1,
+    "input": "10000000000000000033 1000000000000000000012",
+    "expected": "19610522",
+    "label": "Large exact index cross-checked with Python modular exponentiation"
+  }
+]

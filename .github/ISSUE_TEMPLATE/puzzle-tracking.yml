@@ -1,0 +1,30 @@
+name: Track a released puzzle
+description: Pick up a released puzzle that isn't tracked yet, or propose coverage for a language.
+title: '[Puzzle] YYYY Day DD'
+body:
+  - type: markdown
+    attributes:
+      value: Search open and closed issues before opening a new one. If the watcher has already made an issue, comment there instead.
+  - type: input
+    id: day
+    attributes:
+      label: Official puzzle link
+      placeholder: 'https://adventofcode.com/YYYY/day/D'
+    validations:
+      required: true
+  - type: checkboxes
+    id: languages
+    attributes:
+      label: Scope
+      options:
+        - label: Python
+        - label: JavaScript
+        - label: C++
+        - label: Another language, explanation, or tests
+  - type: textarea
+    id: plan
+    attributes:
+      label: What can you contribute?
+      description: Mention the parts and languages, without posting personal input, answers, or session cookies.
+    validations:
+      required: true
