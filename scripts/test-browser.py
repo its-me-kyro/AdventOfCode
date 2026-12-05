@@ -1,6 +1,7 @@
 """Browser smoke test; set CCE_TEST_URL for real navigation, or inject local assets."""
 from playwright.sync_api import sync_playwright
 from pathlib import Path
+from urllib.parse import urlsplit
 import re, zipfile, os
 root=Path(__file__).resolve().parents[1]
 with sync_playwright() as p:
@@ -24,6 +25,17 @@ with sync_playwright() as p:
             assert z.testzip() is None
             expected={k:v for k,v in catalog.items() if k.split('/')[0] in years};assert set(z.namelist())==set(expected);assert all(z.read(k).decode()==v for k,v in expected.items())
         print('PASS ZIP',info.value.suggested_filename,len(expected))
+    # Verify the exact UI targets without clicking GitHub's account-level Star action.
+    github = page.locator('#star-repository').get_attribute('href')
+    parsed_repo=urlsplit(github)
+    assert parsed_repo.scheme=='https' and parsed_repo.netloc=='github.com'
+    assert not (parsed_repo.query or parsed_repo.fragment) and re.fullmatch(r'/[\w.-]+/[\w.-]+',parsed_repo.path)
+    guide = github + '/blob/HEAD/CONTRIBUTING.md'
+    for locator, expected in [('#star-repository', github), ('#contribute-link', guide)]:
+        action=page.locator(locator)
+        assert action.is_visible()
+        assert action.get_attribute('href')==expected and action.get_attribute('target')=='_blank'
+        assert 'noopener' in action.get_attribute('rel').split()
     years = page.evaluate('Object.keys(window.AOC_DATA.counts)')
     assert page.locator('.station').count()==len(years)
     download('[data-action="download-2020"]',{'2020'})
@@ -64,7 +76,14 @@ with sync_playwright() as p:
     page.locator('#credits-year').select_option('')
     assert page.locator('#credits-rows .credit-puzzle').count()==page.evaluate(
         'AOC_DATA.records.reduce((n,r)=>n+r.parts.reduce((s,p)=>s+p.files.length,0),0)')
-    assert page.locator('main a[href="CONTRIBUTING.md"]').count()==1
+    credit_link=page.get_by_role('link',name='Contribute a solution',exact=True)
+    assert credit_link.get_attribute('href')==guide and credit_link.get_attribute('target')=='_blank'
+    for width in (320,390,768):
+        page.set_viewport_size({'width':width,'height':844})
+        assert page.locator('#star-repository').is_visible() and page.locator('#contribute-link').is_visible()
+        assert credit_link.is_visible() and page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    page.set_viewport_size({'width':390,'height':844})
+    print('PASS GitHub repository and contribution links on desktop and mobile')
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     page.locator('#credits-year').select_option('2020')
     page.locator('#credits-query').fill('Rambunctious Recitation')
