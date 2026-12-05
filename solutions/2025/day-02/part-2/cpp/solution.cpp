@@ -3,7 +3,7 @@
 // Problem: Include any repeated shorter digit sequence at least twice.
 // Approach: Generate repetitions of all feasible base lengths, exclude leading zero and deduplicate invalid IDs before summing.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

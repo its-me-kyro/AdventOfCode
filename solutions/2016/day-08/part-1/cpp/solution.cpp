@@ -3,7 +3,7 @@
 // Problem: Find number of lit screen pixels.
 // Approach: Maintain Boolean matrix and implement rect plus modular row/column rotations.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

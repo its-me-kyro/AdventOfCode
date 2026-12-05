@@ -3,7 +3,7 @@
 // Problem: Count jumps before exiting offset array.
 // Approach: Read offset, increment its cell, then jump by old value.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const raw = require('fs').readFileSync('input.txt', 'utf8').trim();

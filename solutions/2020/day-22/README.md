@@ -1,6 +1,6 @@
 # 2020 · Day 22: Crab Combat
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/22

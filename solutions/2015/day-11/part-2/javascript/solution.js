@@ -3,7 +3,7 @@
 // Problem: Find next valid password after that.
 // Approach: Resume from the first result.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 const letters = [...fs.readFileSync('input.txt', 'utf8').trim()].map(c => c.charCodeAt(0) - 97);

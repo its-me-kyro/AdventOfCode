@@ -3,7 +3,7 @@
 // Problem: Find loop length.
 // Approach: Store first step for each state and subtract on repeat.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const raw = require('fs').readFileSync('input.txt', 'utf8').trim();

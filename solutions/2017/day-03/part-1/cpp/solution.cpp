@@ -3,7 +3,7 @@
 // Problem: Find Manhattan distance of an integer in square spiral.
 // Approach: Find enclosing odd-square ring and distance to nearest side midpoint.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

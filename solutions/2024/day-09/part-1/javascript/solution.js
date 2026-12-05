@@ -3,7 +3,7 @@
 // Problem: Find checksum after moving individual blocks left.
 // Approach: Expand disk runs, two pointers swap rightmost file block into leftmost gap.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const digits=[...require('node:fs').readFileSync('input.txt','utf8').trim()].map(Number);

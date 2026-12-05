@@ -3,7 +3,7 @@
 // Problem: Find largest Manhattan distance between scanner positions.
 // Approach: Compare aligned scanner translations pairwise.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

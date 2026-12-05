@@ -3,7 +3,7 @@
 # Problem: Use first visible seat in each direction, threshold five.
 # Approach: Precompute visible-neighbor lists and iterate until stable.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

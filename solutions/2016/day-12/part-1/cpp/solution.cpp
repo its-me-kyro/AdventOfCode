@@ -3,7 +3,7 @@
 // Problem: Run assembunny and return register a.
 // Approach: Interpret cpy inc dec jnz with register/immediate operands.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <fstream>

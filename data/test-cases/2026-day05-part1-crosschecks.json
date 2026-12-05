@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 1,
+    "input": "[9] [*9] [/2] [1->9] [oct] [bksp]\n",
+    "expected": "4268",
+    "label": "Day 5 Part 1 public example"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 1,
+    "input": "[1] [1->0] [bksp]\n",
+    "expected": "123",
+    "label": "Repeated states and replacement to zero"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 1,
+    "input": "[5->42] [0->5] [bksp]\n",
+    "expected": "51",
+    "label": "Replacement can turn zero into a nonzero value"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 1,
+    "input": "[0] [*99] [/5] [0->0] [oct] [bksp]\n",
+    "expected": "0",
+    "label": "Only zero can be reached"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 1,
+    "input": "[99] [*9999999999999999]\n",
+    "expected": "9900000000000198000000000000990297",
+    "label": "Multiplication and append, exact beyond JS Number"
+  }
+]

@@ -3,7 +3,7 @@
 // Problem: Count bag colors eventually containing shiny gold.
 // Approach: Reverse edges and BFS from target.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

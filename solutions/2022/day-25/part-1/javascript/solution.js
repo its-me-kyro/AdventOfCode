@@ -3,7 +3,7 @@
 // Problem: Sum balanced base-five SNAFU numbers.
 // Approach: Decode digits 2,1,0,-1,-2; encode sum by repeated division with carry for remainders 3/4.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs'), digits='=-012', cols=[];
 for(const row of fs.readFileSync('input.txt','utf8').trim().split(/\r?\n/)){

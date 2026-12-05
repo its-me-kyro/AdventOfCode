@@ -3,7 +3,7 @@
 // Problem: Start a at one.
 // Approach: Repeat the interpreter with changed initial state.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cstdint>

@@ -3,7 +3,7 @@
 # Problem: Recover most common letter in each column.
 # Approach: Transpose lines and count column frequencies.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import Counter
 from pathlib import Path

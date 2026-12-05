@@ -3,7 +3,7 @@
 // Problem: Use a=12.
 // Approach: Optimize recognized addition/multiplication loops while preserving toggled semantics.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <fstream>

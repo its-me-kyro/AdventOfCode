@@ -3,7 +3,7 @@
 // Problem: Decode on the diamond keypad.
 // Approach: Use a coordinate map of valid diamond keys with identical movement logic.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

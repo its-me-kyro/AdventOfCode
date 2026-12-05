@@ -3,7 +3,7 @@
 // Problem: Use two actors for 26 minutes.
 // Approach: Compute best score for each mask then maximize disjoint mask pair, using subset maxima.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs');
 const graph=new Map(), rates=new Map();

@@ -1,6 +1,6 @@
 # 2024 · Day 07: Bridge Repair
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/7

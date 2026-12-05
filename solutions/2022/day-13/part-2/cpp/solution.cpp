@@ -3,7 +3,7 @@
 // Problem: Find product of divider packet indices after sorting.
 // Approach: Sort all packets with same comparator and locate inserted dividers by identity.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cctype>

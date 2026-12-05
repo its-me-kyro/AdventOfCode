@@ -3,7 +3,7 @@
 # Problem: Run forty steps.
 # Approach: Use same pair-count model with large integers.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import Counter
 from pathlib import Path

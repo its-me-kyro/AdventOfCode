@@ -3,7 +3,7 @@
 // Problem: Count increases in depth readings.
 // Approach: Compare adjacent values.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 import java.nio.file.*;
 public class Solution {

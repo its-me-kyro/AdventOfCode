@@ -3,7 +3,7 @@
 // Problem: Repair one jmp/nop to terminate.
 // Approach: Try each swap or use reverse reachability to exit; simulate repaired program.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

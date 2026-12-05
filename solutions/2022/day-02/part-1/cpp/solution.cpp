@@ -3,7 +3,7 @@
 // Problem: Score moves from strategy guide.
 // Approach: Map shapes to 0–2, compute outcome modulo three and add shape score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

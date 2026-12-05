@@ -2902,5 +2902,16 @@
       "1": "An independently generated 12-bit adder with shuffled gates evaluates to 4119. A separate fixture sets the 100th output bit, checking exact decimal output beyond 64 bits.",
       "2": "An independently generated 45-bit adder was corrupted by four known output swaps. Its recovered wire set is fhf,nuq,quj,vwl,xie,z09,z20,z45. Additional generated cases exercise swaps between sum and internal wires, internal-to-internal swaps, and small fixtures with a reduced --swaps setting."
     }
+  },
+  "2026-5": {
+    "story": "On a stop at a factory to collect supplies for the train, you find the Elves trying to cook lunch with a microwave whose controls do arithmetic instead of behaving like an ordinary keypad.",
+    "examples": {
+      "1": "With the organizer’s public example controls, the distinct displays reachable in zero to three presses sum to 4,268. On a custom keypad with only an append-7 button, the sum is 861.",
+      "2": "On an independently constructed keypad with only an append-7 button, zero, 7, 77, 777, and 7,777 are reachable. Appending again would exceed four digits. Their sum is 8,638. The organizer’s Part 1 example controls give 35,332,647 under Part 2 rules in an independent calculation."
+    },
+    "explanations": {
+      "1": "Start with 0 in both the frontier and the visited set. Each breadth-first layer adds one button press. For each display in a layer, evaluate the controls for appending digits, multiplying, floor-dividing, replacing digits in the decimal display, reading its octal representation as decimal digits, or deleting the last digit. Only unseen results go into the next layer. A state previously discovered with fewer presses never needs re-expansion: every following button works the same regardless of how the state was reached. Stop after three layers and sum the visited set, including the initial zero.",
+      "2": "Treat each display value from 0 through 9,999 as a vertex. Each available button is a directed edge to the value it produces, but an overflowing result is not a legal intermediate state, even if another button could later shrink it. Use a queue and a visited set, starting at zero. Enqueue only valid new values. Every state in the queue is reachable, and when it is exhausted there is no edge from a reached state to another legal unseen state. There are at most 10,000 states; each is expanded at most once, so the number of button evaluations is bounded by 10,000 times the number of controls."
+    }
   }
 }

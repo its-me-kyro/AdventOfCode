@@ -3,7 +3,7 @@
 # Problem: Sum targets reachable with left-to-right addition/multiplication.
 # Approach: DFS or DP over index and accumulator, respecting order.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

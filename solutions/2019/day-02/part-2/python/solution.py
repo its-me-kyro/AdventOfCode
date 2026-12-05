@@ -3,7 +3,7 @@
 # Problem: Find noun/verb producing target output.
 # Approach: Enumerate 0–99 pairs on fresh memory, return 100*noun+verb.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

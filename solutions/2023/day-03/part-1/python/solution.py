@@ -3,7 +3,7 @@
 # Problem: Sum numbers adjacent to any symbol.
 # Approach: Parse number spans and inspect their surrounding bounding rectangles.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

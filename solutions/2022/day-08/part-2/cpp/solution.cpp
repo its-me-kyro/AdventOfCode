@@ -3,7 +3,7 @@
 // Problem: Find maximum scenic score.
 // Approach: Compute viewing distance in each direction to first equal-or-higher tree; multiply.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=2;
 #include <algorithm>

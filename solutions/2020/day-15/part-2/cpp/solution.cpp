@@ -3,7 +3,7 @@
 // Problem: Find 30 millionth number.
 // Approach: Use dense integer array of last turns for speed, updating in O(n).
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

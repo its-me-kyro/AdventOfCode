@@ -3,7 +3,7 @@
 // Problem: Connect until all boxes form one circuit, multiply X coordinates of last connection.
 // Approach: Continue Kruskal union operations until one component remains and return product for successful final edge.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

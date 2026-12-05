@@ -3,7 +3,7 @@
 # Problem: Find common letters of IDs differing at one position.
 # Approach: Index strings with one position removed, or compare Hamming distance one.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

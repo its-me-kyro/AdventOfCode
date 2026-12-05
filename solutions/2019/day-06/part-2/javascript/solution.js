@@ -3,7 +3,7 @@
 // Problem: Find minimum transfers from YOU to SAN.
 // Approach: BFS between their parents in undirected orbit graph.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const TRANSFER=true;
 

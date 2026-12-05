@@ -3,7 +3,7 @@
 // Problem: Count container subsets totaling 150 liters.
 // Approach: Enumerate index subsets or subset-sum DP counting ways.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

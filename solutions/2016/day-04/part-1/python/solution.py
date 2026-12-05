@@ -3,7 +3,7 @@
 # Problem: Sum sector IDs of real rooms.
 # Approach: Sort letter frequencies descending then alphabetically; compare checksum.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import Counter
 from pathlib import Path

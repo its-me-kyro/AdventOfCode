@@ -3,7 +3,7 @@
 // Problem: Find three entries totaling 2020.
 // Approach: Fix one value and run two-sum on remaining values.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

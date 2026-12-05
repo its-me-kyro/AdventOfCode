@@ -3,7 +3,7 @@
 // Problem: Count all accepted x/m/a/s values from 1 to 4000.
 // Approach: Recursively split hyperrectangles on thresholds, sum accepted volumes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text=require('fs').readFileSync('input.txt','utf8');

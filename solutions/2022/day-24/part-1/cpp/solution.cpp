@@ -3,7 +3,7 @@
 // Problem: Find earliest arrival through moving hazards.
 // Approach: Precompute blocked sets modulo lcm(interior width,height); BFS on location and time phase including wait.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=1;
 #include <array>

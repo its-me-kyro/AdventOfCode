@@ -3,7 +3,7 @@
 // Problem: Count triangles containing a t-prefixed computer.
 // Approach: Intersect neighbor sets for ordered edges, count each triangle once.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs');
 const PART=1;

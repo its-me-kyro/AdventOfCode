@@ -3,7 +3,7 @@
 // Problem: Dance one billion times.
 // Approach: Detect arrangement cycle or exponentiate commuting position and label permutations.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const fs=require('node:fs');

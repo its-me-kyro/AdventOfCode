@@ -3,7 +3,7 @@
 // Problem: Count redistributions before a bank configuration repeats.
 // Approach: Track tuple states; redistribute max bank to following positions with lowest-index tie break.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <fstream>

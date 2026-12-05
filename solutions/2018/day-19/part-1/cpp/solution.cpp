@@ -3,7 +3,7 @@
 // Problem: Run six-register machine with bound instruction pointer.
 // Approach: Implement 16 operations and pointer binding semantics.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 

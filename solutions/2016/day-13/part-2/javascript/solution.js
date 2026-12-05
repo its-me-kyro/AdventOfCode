@@ -3,7 +3,7 @@
 // Problem: Count locations reachable within 50 steps.
 // Approach: Bound BFS at distance 50 and count visited nodes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs=require('node:fs');

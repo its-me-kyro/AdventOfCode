@@ -3,7 +3,7 @@
 // Problem: Count houses visited by Santa.
 // Approach: Walk grid from origin and insert positions in a set.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const moves = fs.readFileSync("input.txt", "utf8").trim();

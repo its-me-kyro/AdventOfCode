@@ -3,7 +3,7 @@
 // Problem: Run eighteen rounds.
 // Approach: Repeat the exact symmetry-rule tile assembly for eighteen rounds and count the final lit pixels.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

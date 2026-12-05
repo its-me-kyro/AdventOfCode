@@ -1,5 +1,11 @@
 # Changelog
 
+## 26.6 — 2026-12-05
+
+- Added both parts of 2026 Day 5, Rhythmic Factory, with Python, JavaScript and C++ implementations, explanations, and reproducible examples.
+- Credited [@its-me-kyro](https://github.com/its-me-kyro) on all six Day 5 solutions.
+- Updated the coverage notice to distinguish a fully verified snapshot from an incomplete one.
+
 ## 26.5.1 — 2026-12-05
 
 - Added GitHub issue and pull request templates, validation checks, and release-issue tracking.

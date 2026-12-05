@@ -3,7 +3,7 @@
 // Problem: Count uncanceled garbage characters.
 // Approach: Increment count only inside garbage excluding terminators and canceled characters.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 let depth = 0, score = 0, count = 0, garbage = false, cancel = false;

@@ -3,7 +3,7 @@
 // Problem: Move whole files in descending ID order.
 // Approach: Track file and free spans, move to earliest fitting earlier gap, update intervals.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <fstream>

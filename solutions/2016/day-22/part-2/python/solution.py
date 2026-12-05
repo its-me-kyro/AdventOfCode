@@ -3,7 +3,7 @@
 # Problem: Move goal data to origin.
 # Approach: Search empty-node/goal positions when capacity invariants justify reduction; otherwise track full storage states.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import deque
 from itertools import permutations

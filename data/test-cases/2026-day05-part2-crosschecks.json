@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[7]\n",
+    "expected": "8638",
+    "label": "single repeated digit, including four-digit boundary"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[1] [2]\n",
+    "expected": "28065",
+    "label": "all one-to-four-digit numbers from two digits"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[9] [*1111]\n",
+    "expected": "11106",
+    "label": "overflow is ignored, not truncated"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[9] [*1112] [/8]\n",
+    "expected": "2380427",
+    "label": "an oversized intermediate cannot later be divided"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[12]\r\n[12->99999]   [bksp]\r\n",
+    "expected": "2692",
+    "label": "oversized append and replacement are ignored"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[8] [oct] [bksp]\n",
+    "expected": "5349505",
+    "label": "octal digit overflow and repeated octal conversion"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[0->3] [3->0] [3] [bksp]\n",
+    "expected": "3702",
+    "label": "decimal replacement includes display zero and all repeated occurrences"
+  },
+  {
+    "year": 2026,
+    "day": 5,
+    "part": 2,
+    "input": "[9] [*9] [/2] [1->9] [oct] [bksp]\n",
+    "expected": "35332647",
+    "label": "part 1 published example button set evaluated with part 2 rules"
+  }
+]

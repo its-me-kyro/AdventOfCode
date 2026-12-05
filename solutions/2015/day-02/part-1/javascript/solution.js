@@ -3,7 +3,7 @@
 // Problem: Calculate wrapping paper for boxes.
 // Approach: Sum 2(lw+wh+hl) plus smallest face area.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 let total = 0;

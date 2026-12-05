@@ -3,7 +3,7 @@
 // Problem: Use 2017 total hash rounds.
 // Approach: Memoize stretched hashes and keep the same lookahead test.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 // MD5 routine adapted from the MIT-licensed Code Express 2015 Day 4 solution,
 // based on the digest construction in RFC 1321. Only used for this local puzzle.

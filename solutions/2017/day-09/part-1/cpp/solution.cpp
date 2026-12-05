@@ -3,7 +3,7 @@
 // Problem: Calculate nested group score.
 // Approach: Scan characters with garbage and cancellation state, add depth at group opens.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <fstream>

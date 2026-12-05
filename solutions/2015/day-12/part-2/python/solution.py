@@ -3,7 +3,7 @@
 # Problem: Ignore any object containing a value red.
 # Approach: Return zero for such dictionaries; still traverse arrays.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 import json
 from pathlib import Path

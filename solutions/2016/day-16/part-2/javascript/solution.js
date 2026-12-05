@@ -3,7 +3,7 @@
 // Problem: Use size 35651584.
 // Approach: Use bytearrays or parity over power-of-two blocks to reduce memory.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("node:fs");
 const seed=fs.readFileSync("input.txt","utf8").trim();

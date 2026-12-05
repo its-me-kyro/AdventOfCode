@@ -3,7 +3,7 @@
 // Problem: Compute diagnostic checksum of Turing machine.
 // Approach: Parse transition table; simulate sparse tape and count ones after specified steps.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <fstream>

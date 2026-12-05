@@ -3,7 +3,7 @@
 // Problem: Assemble image and count roughness after monsters.
 // Approach: Backtrack tile orientations matching edges, strip borders, scan all image orientations for pattern and subtract covered pixels.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

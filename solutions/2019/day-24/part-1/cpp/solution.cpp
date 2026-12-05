@@ -3,7 +3,7 @@
 // Problem: Find biodiversity of first repeated bug grid.
 // Approach: Simulate cellular rules using bitmask, detect repeat and return mask.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <array>

@@ -3,7 +3,7 @@
 # Problem: Find index of 64th valid key.
 # Approach: Cache MD5 strings; test first triplet against matching quintuple within next 1000 hashes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from argparse import ArgumentParser
 from hashlib import md5

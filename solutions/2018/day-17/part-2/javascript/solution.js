@@ -3,7 +3,7 @@
 // Problem: Count retained still water.
 // Approach: Count settled cells, not flowing cells.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 

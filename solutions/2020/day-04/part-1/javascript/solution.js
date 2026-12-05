@@ -3,7 +3,7 @@
 // Problem: Count passports containing required fields.
 // Approach: Split blank-line records and test required key subset.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

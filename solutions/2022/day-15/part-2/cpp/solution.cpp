@@ -3,7 +3,7 @@
 // Problem: Find unique uncovered coordinate in bounded region.
 // Approach: Intersect radius+1 perimeter lines and boundary edges, validate candidates against every sensor.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cstdlib>

@@ -3,7 +3,7 @@
 // Problem: Require a run of exactly two.
 // Approach: Group equal adjacent digits and check run length two.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const EXACT=true;
 

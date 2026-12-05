@@ -3,7 +3,7 @@
 # Problem: Count start-to-end paths visiting small caves at most once.
 # Approach: DFS with small-cave visited mask; memoize states if graph has finite paths.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import defaultdict, deque
 from pathlib import Path

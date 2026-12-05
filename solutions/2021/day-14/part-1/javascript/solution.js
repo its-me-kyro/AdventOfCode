@@ -3,7 +3,7 @@
 // Problem: Find element frequency spread after ten steps.
 // Approach: Count adjacent pairs and expand each pair into two; count inserted elements.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs');
 const part=1;

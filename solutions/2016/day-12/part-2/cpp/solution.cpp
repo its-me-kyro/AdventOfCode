@@ -3,7 +3,7 @@
 // Problem: Initialize c to one.
 // Approach: Run same interpreter with changed register state.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <fstream>

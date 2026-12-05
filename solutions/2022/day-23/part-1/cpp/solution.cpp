@@ -3,7 +3,7 @@
 // Problem: Count empty ground after ten rounds of elf moves.
 // Approach: Propose moves by rotating direction priorities, cancel contested targets, update simultaneously.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=1;
 #include <algorithm>

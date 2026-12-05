@@ -3,7 +3,7 @@
 // Problem: Allow removal of one level.
 // Approach: Test original and each single deletion for safety.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

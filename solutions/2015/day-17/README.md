@@ -1,6 +1,6 @@
 # 2015 · Day 17: No Such Thing as Too Much
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/17

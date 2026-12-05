@@ -3,7 +3,7 @@
 // Problem: Count all distinct fresh IDs represented by ranges.
 // Approach: Sum lengths of merged inclusive intervals.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

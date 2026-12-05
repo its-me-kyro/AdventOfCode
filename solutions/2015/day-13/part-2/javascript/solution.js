@@ -3,7 +3,7 @@
 // Problem: Include a neutral extra guest.
 // Approach: Add zero-weight edges to self and repeat.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 const edges = new Map();

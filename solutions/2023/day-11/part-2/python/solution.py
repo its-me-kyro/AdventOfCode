@@ -3,7 +3,7 @@
 # Problem: Use expansion factor one million.
 # Approach: Parameterize factor and use sorted coordinate prefix sums for efficiency.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import argparse

@@ -3,7 +3,7 @@
 // Problem: Compute final password walking flat map.
 // Approach: Parse turns/steps, wrap across nonvoid row/column extents, stop at walls.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=1;
 #include <algorithm>

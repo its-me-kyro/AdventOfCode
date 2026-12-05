@@ -1,6 +1,6 @@
 # 2020 · Day 18: Operation Order
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/18

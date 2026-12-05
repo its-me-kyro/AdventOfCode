@@ -3,7 +3,7 @@
 // Problem: Find maximum distance after 2503 seconds.
 // Approach: Compute full fly/rest cycles plus remaining flying seconds.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 const duration = process.argv[2] === '--seconds' ? Number(process.argv[3]) : 2503;

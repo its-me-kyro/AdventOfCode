@@ -3,7 +3,7 @@
 // Problem: Count bugs after 200 recursive minutes.
 // Approach: Maintain sparse depth-indexed grids with cross-level adjacency and excluded center.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <array>

@@ -3,7 +3,7 @@
 // Problem: Sum distances between sorted location lists.
 // Approach: Sort each column and sum paired absolute differences.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 import java.nio.file.*;
 import java.util.*;

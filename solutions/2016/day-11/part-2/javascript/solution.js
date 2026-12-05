@@ -3,7 +3,7 @@
 // Problem: Add two more element pairs.
 // Approach: Reuse canonical state search with additional pairs and an admissible transport heuristic.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

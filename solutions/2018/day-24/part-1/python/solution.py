@@ -3,7 +3,7 @@
 # Problem: Find winning army's remaining units.
 # Approach: Simulate target selection by effective power and initiative; attack in initiative order.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

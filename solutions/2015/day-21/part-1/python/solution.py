@@ -3,7 +3,7 @@
 # Problem: Find cheapest equipment set defeating boss.
 # Approach: Enumerate legal gear and compare turns to kill using max(1, attack-defense).
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from itertools import combinations
 from pathlib import Path

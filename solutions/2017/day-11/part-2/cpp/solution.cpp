@@ -3,7 +3,7 @@
 // Problem: Find furthest distance along path.
 // Approach: Update max cube distance after each move.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

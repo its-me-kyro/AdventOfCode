@@ -88,11 +88,11 @@
     "verifiedThreeLanguageParts": 23
   },
   "2026": {
-    "days": 4,
-    "computationalParts": 8,
-    "codeParts": 8,
-    "codeFiles": 24,
-    "threeLanguageParts": 8,
-    "verifiedThreeLanguageParts": 8
+    "days": 5,
+    "computationalParts": 10,
+    "codeParts": 10,
+    "codeFiles": 30,
+    "threeLanguageParts": 10,
+    "verifiedThreeLanguageParts": 10
   }
 }

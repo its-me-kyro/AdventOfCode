@@ -3,7 +3,7 @@
 // Problem: Use greater-than for cats/trees and less-than for pomeranians/goldfish.
 // Approach: Apply attribute-specific predicates.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <fstream>
 #include <iostream>

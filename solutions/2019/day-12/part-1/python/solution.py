@@ -3,7 +3,7 @@
 # Problem: Compute total energy after 1000 steps.
 # Approach: Apply pairwise gravity then position updates, sum potential*kinetic energy.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import re,sys,math

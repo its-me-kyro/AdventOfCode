@@ -3,7 +3,7 @@
 // Problem: Count active volume for full coordinates.
 // Approach: Subtract intersections by splitting each existing cuboid into disjoint slabs; add new on cuboids and sum inclusive volumes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

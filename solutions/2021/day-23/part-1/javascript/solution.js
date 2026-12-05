@@ -3,7 +3,7 @@
 // Problem: Find minimum energy to organize rooms.
 // Approach: Dijkstra on hallway and rooms; generate legal moves and cost distance*type weight.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('fs');
 const PART=1, lines=fs.readFileSync('input.txt','utf8').split(/\r?\n/);

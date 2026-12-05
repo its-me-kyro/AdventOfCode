@@ -3,7 +3,7 @@
 # Problem: Count shortcuts up to two steps saving threshold time.
 # Approach: BFS distances from start/end; enumerate endpoints within Manhattan radius and compare total cost.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import deque
 from pathlib import Path

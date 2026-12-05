@@ -3,7 +3,7 @@
 // Problem: Count stones after 25 blinks.
 // Approach: Apply 0→1, split even digit lengths, otherwise multiply by 2024 using frequency map.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync}=require('fs');
 const defaultSteps=1===1?25:75;

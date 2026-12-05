@@ -3,7 +3,7 @@
 # Problem: Include spelled-out digits and overlapping matches.
 # Approach: Scan every character position for digit or word starts, then take endpoints.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 words = {

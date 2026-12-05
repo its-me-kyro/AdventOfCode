@@ -3,7 +3,7 @@
 // Problem: Sum 2000th secret numbers.
 // Approach: Apply XOR/multiply/divide stages modulo 2^24 repeatedly.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cstdint>

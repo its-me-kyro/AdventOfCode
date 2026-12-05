@@ -3,7 +3,7 @@
 // Problem: Count distinct molecules after one substitution.
 // Approach: Find every occurrence of each rule's left side and collect replacements in a set.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <fstream>
 #include <iostream>

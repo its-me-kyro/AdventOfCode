@@ -3,7 +3,7 @@
 // Problem: Find oxygen and CO2 ratings.
 // Approach: Filter candidates column by column with prescribed majority/minority tie rules.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

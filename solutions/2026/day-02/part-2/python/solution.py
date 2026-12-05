@@ -3,7 +3,7 @@
 # Problem: Reorder instructions to maximize travel distance.
 # Approach: Group identical colors, then visit occupied colors in decreasing cyclic order from red; each repeat contributes six, transitions choose furthest available next color.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

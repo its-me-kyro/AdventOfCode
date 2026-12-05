@@ -3,7 +3,7 @@
 # Problem: Find shortest path after specified bytes fall.
 # Approach: BFS from origin to target avoiding first N blocked cells.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

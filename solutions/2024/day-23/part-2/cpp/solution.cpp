@@ -3,7 +3,7 @@
 // Problem: Find largest clique and output sorted names.
 // Approach: Use Bron-Kerbosch with pivoting and branch-and-bound.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

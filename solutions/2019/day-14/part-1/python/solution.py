@@ -3,7 +3,7 @@
 # Problem: Find ORE for one FUEL.
 # Approach: Expand chemical demand using ceil batches and surplus inventory until only ORE remains.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from collections import defaultdict

@@ -3,7 +3,7 @@
 // Problem: Compute root value.
 // Approach: Leaves sum metadata; parents use metadata as one-based child references.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

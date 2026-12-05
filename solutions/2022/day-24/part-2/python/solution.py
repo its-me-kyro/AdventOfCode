@@ -3,7 +3,7 @@
 # Problem: Travel there, back, then there again.
 # Approach: Chain three time-aware BFS trips using previous arrival time.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART=2
 from pathlib import Path

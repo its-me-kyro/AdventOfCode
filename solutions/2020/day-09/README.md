@@ -1,6 +1,6 @@
 # 2020 · Day 09: Encoding Error
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/9

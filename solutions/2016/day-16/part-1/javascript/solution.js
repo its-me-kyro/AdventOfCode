@@ -3,7 +3,7 @@
 // Problem: Generate disk data and checksum for size 272.
 // Approach: Expand with reverse complemented suffix; trim and reduce equal bit pairs until odd length.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("node:fs");
 const seed=fs.readFileSync("input.txt","utf8").trim();

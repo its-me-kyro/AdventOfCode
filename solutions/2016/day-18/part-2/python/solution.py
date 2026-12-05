@@ -3,7 +3,7 @@
 # Problem: Count safe tiles across 400000 rows.
 # Approach: Use integer bitsets and XOR shifted rows or rolling arrays.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from argparse import ArgumentParser
 from pathlib import Path

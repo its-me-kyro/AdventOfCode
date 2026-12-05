@@ -3,7 +3,7 @@
 # Problem: Find 200th vaporized asteroid.
 # Approach: Group by angle clockwise from up, sort by distance and remove nearest in rotations.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 LASER=True
 

@@ -3,7 +3,7 @@
 # Problem: Solve with four robots.
 # Approach: Transform center to four starts and extend state to four positions.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from collections import deque

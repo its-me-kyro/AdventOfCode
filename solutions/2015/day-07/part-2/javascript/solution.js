@@ -3,7 +3,7 @@
 // Problem: Recompute a after overriding b with the first answer.
 // Approach: Clear memoization, replace b, and evaluate again.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 "use strict";
 const fs = require("node:fs");

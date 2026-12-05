@@ -3,7 +3,7 @@
 // Problem: Include fuel's own fuel.
 // Approach: Repeat formula until nonpositive and accumulate positive values.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const lines = fs.readFileSync("input.txt", "utf8").trim().split("\n");

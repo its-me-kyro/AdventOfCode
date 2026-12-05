@@ -3,7 +3,7 @@
 // Problem: Run diagnostic Intcode with input one.
 // Approach: Implement parameter modes, input and output in VM.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require("node:fs");

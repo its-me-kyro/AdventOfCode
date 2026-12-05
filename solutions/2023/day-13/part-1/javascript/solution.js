@@ -3,7 +3,7 @@
 // Problem: Find reflection scores across rows or columns.
 // Approach: Compare mirrored row/column pairs at every split; accept zero mismatches.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const PART=1;

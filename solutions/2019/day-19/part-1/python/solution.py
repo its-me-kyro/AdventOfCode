@@ -3,7 +3,7 @@
 # Problem: Count affected points in 50x50 region.
 # Approach: Run fresh VM for each coordinate, count output one.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from collections import defaultdict

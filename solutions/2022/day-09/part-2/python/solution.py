@@ -3,7 +3,7 @@
 # Problem: Use ten knots.
 # Approach: Propagate same follower rule along chain and track last knot.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

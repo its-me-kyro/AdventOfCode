@@ -3,7 +3,7 @@
 # Problem: Recover last sound when rcv condition succeeds.
 # Approach: Interpret arithmetic and conditional jumps.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

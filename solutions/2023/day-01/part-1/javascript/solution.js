@@ -3,7 +3,7 @@
 // Problem: Sum two-digit calibration values from first and last numeric digit.
 // Approach: Extract digits per line and combine endpoints.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 let total = 0;

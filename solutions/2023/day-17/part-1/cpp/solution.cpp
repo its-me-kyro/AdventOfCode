@@ -3,7 +3,7 @@
 // Problem: Find minimum heat loss under straight-run limit three.
 // Approach: Dijkstra with position, direction, run length; disallow reverse and fourth straight step.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <algorithm>

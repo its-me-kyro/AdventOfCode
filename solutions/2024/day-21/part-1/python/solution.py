@@ -3,7 +3,7 @@
 # Problem: Find complexity of codes through nested robot keypads.
 # Approach: Enumerate shortest valid keypad paths avoiding gaps, recursively compute cost on next directional keypad.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from heapq import heappop, heappush

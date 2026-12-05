@@ -3,7 +3,7 @@
 # Problem: Require rectangle filled by red/green polygon tiles.
 # Approach: Coordinate-compress polygon boundaries and mark interior/exterior; test each candidate rectangle for no exterior cells with prefix sums.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

@@ -3,7 +3,7 @@
 // Problem: Find repeated NAT y value.
 // Approach: Track true network idleness, inject last NAT packet into node zero, compare consecutive injected y values.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <cstdint>

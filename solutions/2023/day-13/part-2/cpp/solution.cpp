@@ -3,7 +3,7 @@
 // Problem: Find new reflection with exactly one smudge.
 // Approach: Count total mismatches and select split with exactly one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <fstream>
 #include <iostream>

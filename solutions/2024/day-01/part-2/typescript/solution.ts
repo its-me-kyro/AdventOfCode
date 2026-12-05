@@ -3,7 +3,7 @@
 // Problem: Calculate similarity score.
 // Approach: Count right-column frequencies and sum each left value times its frequency.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 import { readFileSync } from "node:fs";
 const left: number[] = [];

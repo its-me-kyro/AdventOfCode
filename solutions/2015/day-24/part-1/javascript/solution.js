@@ -3,7 +3,7 @@
 // Problem: Find smallest first group and then least product in a three-way equal partition.
 // Approach: Enumerate target-sum subsets in increasing size/product and verify remaining groups recursively.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

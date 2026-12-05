@@ -3,7 +3,7 @@
 // Problem: Count paths from svr to out visiting dac and fft.
 // Approach: DP with two-bit visited mask; accept out only when both flags set.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const PART = 2;

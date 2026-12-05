@@ -3,7 +3,7 @@
 # Problem: Fill password positions specified by the sixth character.
 # Approach: Accept positions 0–7 once and take seventh character as value.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from hashlib import md5
 from itertools import count

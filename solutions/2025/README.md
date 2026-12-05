@@ -1,6 +1,6 @@
 # Advent of Code 2025
 
-26.5.1 · 2026-12-05
+26.6 · 2026-12-05
 
 12 released days; 23 computational parts with written approaches; 23 parts with runnable source files.
 

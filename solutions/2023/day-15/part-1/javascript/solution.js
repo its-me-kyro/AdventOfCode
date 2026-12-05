@@ -3,7 +3,7 @@
 // Problem: Sum hash values of comma-separated steps.
 // Approach: For each character update h=(h+ASCII)*17 mod 256.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const steps = require('fs').readFileSync('input.txt','utf8').replace(/[\r\n]/g,'').split(',');

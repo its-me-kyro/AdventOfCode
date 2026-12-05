@@ -3,7 +3,7 @@
 # Problem: Compute quadrant population product after 100 seconds.
 # Approach: Advance robots modulo width/height, exclude central axes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from math import prod,gcd,lcm

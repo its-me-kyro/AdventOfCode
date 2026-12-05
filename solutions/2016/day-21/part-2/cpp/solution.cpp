@@ -3,7 +3,7 @@
 // Problem: Recover original password from scrambled result.
 // Approach: Reverse instructions; invert each operation, enumerate rotations for position-based rotate.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

@@ -3,7 +3,7 @@
 // Problem: Find losing score times rolls of deterministic game.
 // Approach: Simulate cyclic die and board positions until score reaches 1000.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

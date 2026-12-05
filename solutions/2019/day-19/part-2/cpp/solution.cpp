@@ -3,7 +3,7 @@
 // Problem: Find top-left of 100x100 fitting square.
 // Approach: Track monotone beam edges by row; test opposite corner and validate fit.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <algorithm>

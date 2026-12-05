@@ -3,7 +3,7 @@
 // Problem: Include fuel's own fuel.
 // Approach: Repeat formula until nonpositive and accumulate positive values.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 use std::fs;
 fn total(mut mass: i64) -> i64 {

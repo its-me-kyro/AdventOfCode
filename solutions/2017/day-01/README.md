@@ -1,6 +1,6 @@
 # 2017 · Day 01: Inverse Captcha
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2017/day/1

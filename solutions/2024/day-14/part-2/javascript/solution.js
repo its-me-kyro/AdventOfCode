@@ -3,7 +3,7 @@
 // Problem: Find time of displayed tree pattern.
 // Approach: Search one lcm(width,height) period, score compactness/adjacency and inspect candidate rendering.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync}=require('fs');
 const part=2;

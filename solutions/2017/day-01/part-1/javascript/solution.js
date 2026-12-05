@@ -3,7 +3,7 @@
 // Problem: Sum circular digits matching their successor.
 // Approach: Compare each digit to index (i+1)%n.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const s = fs.readFileSync("input.txt", "utf8").trim();

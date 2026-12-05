@@ -3,7 +3,7 @@
 // Problem: Count after 75 blinks.
 // Approach: Memoize descendant counts by stone value and remaining steps or reuse frequency maps.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync}=require('fs');
 const defaultSteps=2===1?25:75;

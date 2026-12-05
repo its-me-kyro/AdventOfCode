@@ -3,7 +3,7 @@
 // Problem: Count steps along route.
 // Approach: Increment step count per traversed non-space cell.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const fs=require('node:fs'), grid=fs.readFileSync('input.txt','utf8').split(/\r?\n/);

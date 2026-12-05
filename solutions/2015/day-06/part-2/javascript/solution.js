@@ -3,7 +3,7 @@
 // Problem: Sum brightness under increment/decrement/toggle rules.
 // Approach: Use integer cells, clamp off to zero, and add two for toggle.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 "use strict";
 const fs = require("node:fs");

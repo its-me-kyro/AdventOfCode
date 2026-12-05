@@ -3,7 +3,7 @@
 // Problem: Compute severity of caught firewall layers.
 // Approach: Layer catches at t divisible by 2(range-1); sum depth*range.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require("node:fs");
 const layers=fs.readFileSync("input.txt","utf8").split(/\r?\n/).filter(s=>s.trim()).map(s=>s.split(":").map(BigInt));

@@ -3,7 +3,7 @@
 // Problem: Find North Pole storage sector.
 // Approach: Caesar-shift letters by sector ID modulo 26 and search decrypted names.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

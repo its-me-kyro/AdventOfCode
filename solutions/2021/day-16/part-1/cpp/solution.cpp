@@ -3,7 +3,7 @@
 // Problem: Sum version numbers in binary packet tree.
 // Approach: Convert hex to bits, recursively parse literal/operator packets by declared length or count.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cstdint>

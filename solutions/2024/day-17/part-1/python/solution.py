@@ -3,7 +3,7 @@
 # Problem: Run three-register program and output digits.
 # Approach: Implement combo operands, eight opcodes and instruction pointer exactly.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

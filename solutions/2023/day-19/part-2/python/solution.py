@@ -3,7 +3,7 @@
 # Problem: Count all accepted x/m/a/s values from 1 to 4000.
 # Approach: Recursively split hyperrectangles on thresholds, sum accepted volumes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

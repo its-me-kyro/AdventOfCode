@@ -3,7 +3,7 @@
 // Problem: Compute dense knot hash.
 // Approach: Append standard suffix to ASCII lengths, perform 64 rounds, XOR blocks of 16 and hex encode.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("node:fs");
 

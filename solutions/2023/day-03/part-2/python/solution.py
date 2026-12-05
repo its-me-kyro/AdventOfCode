@@ -3,7 +3,7 @@
 # Problem: Sum gear ratios for stars adjacent to exactly two numbers.
 # Approach: Map each star to distinct adjacent number IDs and multiply when count two.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

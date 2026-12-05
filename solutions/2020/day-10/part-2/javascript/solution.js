@@ -3,7 +3,7 @@
 // Problem: Count valid adapter arrangements.
 // Approach: DP ways[j]=sum ways[j-1..j-3] for available j.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

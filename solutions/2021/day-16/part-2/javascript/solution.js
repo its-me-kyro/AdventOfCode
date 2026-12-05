@@ -3,7 +3,7 @@
 // Problem: Evaluate packet expression.
 // Approach: Evaluate parsed tree using type-specific arithmetic and comparisons.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('fs');
 const PART = 2;

@@ -3,7 +3,7 @@
 # Problem: Require exactly one specified position to match.
 # Approach: XOR comparisons at one-based indices.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

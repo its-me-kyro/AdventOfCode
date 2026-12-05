@@ -3,7 +3,7 @@
 // Problem: Apply floating mask to addresses.
 // Approach: Expand floating bits into addresses; overwrite values and sum final memory.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

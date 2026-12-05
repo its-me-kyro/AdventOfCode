@@ -3,7 +3,7 @@
 // Problem: Ignore slopes.
 // Approach: Build undirected compressed graph and DFS with visited nodes and pruning.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

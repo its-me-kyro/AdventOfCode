@@ -3,7 +3,7 @@
 // Problem: Find product of the three least frequent IDs.
 // Approach: Sort same map ascending and multiply first three IDs; check ties against puzzle rules.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 

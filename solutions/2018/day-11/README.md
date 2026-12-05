@@ -1,6 +1,6 @@
 # 2018 · Day 11: Chronal Charge
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/11

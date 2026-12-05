@@ -3,7 +3,7 @@
 // Problem: Compute final Manhattan distance after turns and moves.
 // Approach: Update heading modulo four, then add vector times distance.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const steps = fs.readFileSync("input.txt", "utf8").trim().split(", ");

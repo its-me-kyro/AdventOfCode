@@ -3,7 +3,7 @@
 # Problem: Keep four corners always lit.
 # Approach: Force corners on initially and after each update.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import sys

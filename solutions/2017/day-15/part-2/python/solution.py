@@ -3,7 +3,7 @@
 # Problem: Use filtered generators and 5 million pairs.
 # Approach: Skip A values not divisible by 4 and B not divisible by 8 before comparing.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

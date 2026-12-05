@@ -3,7 +3,7 @@
 // Problem: Compute Santa's final floor from parentheses.
 // Approach: Sum +1 for opening and -1 for closing.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 import { readFileSync } from "node:fs";
 const data = readFileSync("input.txt", "utf8").trim();

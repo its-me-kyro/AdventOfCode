@@ -3,7 +3,7 @@
 # Problem: Find decompressed length without recursion.
 # Approach: Parse marker lengths and repetition counts; add A*B and skip consumed bytes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import re

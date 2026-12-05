@@ -3,7 +3,7 @@
 # Problem: Find sequence length after 40 look-and-say rounds.
 # Approach: Run-length encode each maximal group as count followed by digit.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from itertools import groupby
 from pathlib import Path

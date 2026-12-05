@@ -3,7 +3,7 @@
 # Problem: Decode a keypad code from movement lines.
 # Approach: Clamp moves to valid cells on the square keypad; record each line's final key.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

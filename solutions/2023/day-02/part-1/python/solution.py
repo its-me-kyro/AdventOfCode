@@ -3,7 +3,7 @@
 # Problem: Sum IDs of games possible with given cube limits.
 # Approach: Parse draws, compare maximum of each color to limits.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

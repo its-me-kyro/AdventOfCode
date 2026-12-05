@@ -3,7 +3,7 @@
 // Problem: Sum group counts of any yes answer.
 // Approach: Union character sets within each group.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

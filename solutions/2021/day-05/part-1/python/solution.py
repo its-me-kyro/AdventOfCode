@@ -3,7 +3,7 @@
 # Problem: Count overlaps of horizontal/vertical segments.
 # Approach: Enumerate inclusive integer points and count frequency.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from collections import Counter

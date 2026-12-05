@@ -3,7 +3,7 @@
 # Problem: Count XMAS occurrences in eight grid directions.
 # Approach: For each starting cell check four letters along each direction within bounds.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

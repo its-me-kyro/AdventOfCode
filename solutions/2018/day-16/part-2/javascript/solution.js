@@ -3,7 +3,7 @@
 // Problem: Deduce opcode mapping and run program.
 // Approach: Intersect candidate sets then solve one-to-one assignment and interpret.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 

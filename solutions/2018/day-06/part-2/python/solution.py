@@ -3,7 +3,7 @@
 # Problem: Count cells whose sum of distances is below threshold.
 # Approach: Scan expanded bounding box with margin threshold/point count.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import sys

@@ -3,7 +3,7 @@
 # Problem: Count all possible constructions.
 # Approach: Sum DP counts for each matching prefix rather than Boolean reachability.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

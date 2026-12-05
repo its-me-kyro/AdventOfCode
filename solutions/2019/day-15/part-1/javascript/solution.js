@@ -3,7 +3,7 @@
 // Problem: Find shortest path to oxygen system.
 // Approach: Explore maze by cloning VM state or DFS with reverse moves; BFS on mapped cells.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const part=1, source=require('fs').readFileSync('input.txt','utf8').trim().split(',').map(BigInt);

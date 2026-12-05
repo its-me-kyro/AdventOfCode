@@ -1,6 +1,6 @@
 # 2025 · Day 05: Cafeteria
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2025/day/5

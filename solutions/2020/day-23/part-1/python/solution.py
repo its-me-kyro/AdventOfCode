@@ -3,7 +3,7 @@
 # Problem: Find labels clockwise after cup one after 100 moves.
 # Approach: Maintain circular successor array and splice three removed cups after destination.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

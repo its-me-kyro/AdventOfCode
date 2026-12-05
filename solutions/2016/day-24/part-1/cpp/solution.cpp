@@ -3,7 +3,7 @@
 // Problem: Find shortest tour visiting all numbered points from zero.
 // Approach: BFS pairwise grid distances then subset DP or permutations.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

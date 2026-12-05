@@ -3,7 +3,7 @@
 # Problem: Find last winning board.
 # Approach: Remove winners from active set until final winner.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

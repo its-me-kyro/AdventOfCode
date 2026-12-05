@@ -1,6 +1,6 @@
 # 2022 · Day 01: Calorie Counting
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2022/day/1

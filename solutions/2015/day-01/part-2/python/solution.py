@@ -3,7 +3,7 @@
 # Problem: Find the first basement entry.
 # Approach: Scan prefix sums; return the first 1-based index with value -1.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 data = Path("input.txt").read_text().strip()

@@ -3,7 +3,7 @@
 # Problem: Count axis-aligned squares whose corners are trees.
 # Approach: For each top/bottom row pair, use row distance as side length and test four corners with sets.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

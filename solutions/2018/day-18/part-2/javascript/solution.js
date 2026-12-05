@@ -3,7 +3,7 @@
 // Problem: Find value after one billion minutes.
 // Approach: Detect repeated entire grid, jump by cycle length.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 

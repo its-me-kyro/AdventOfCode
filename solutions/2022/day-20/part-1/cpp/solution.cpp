@@ -3,7 +3,7 @@
 // Problem: Mix list then sum coordinates after zero.
 // Approach: Track original item identities and move each by value modulo n-1.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=1;
 #include <algorithm>

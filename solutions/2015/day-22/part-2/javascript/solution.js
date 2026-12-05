@@ -3,7 +3,7 @@
 // Problem: Hard mode loses one HP at each player turn start.
 // Approach: Add penalty before effects and run the same shortest-path search.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync} = require('node:fs');
 const boss = Object.fromEntries(readFileSync('input.txt','utf8').trim().split(/\r?\n/).map(line => {

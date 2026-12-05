@@ -1,6 +1,6 @@
 # 2021 · Day 19: Beacon Scanner
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2021/day/19

@@ -3,7 +3,7 @@
 // Problem: Find smallest valid number.
 // Approach: Choose lexicographically smallest digits satisfying constraints and verify z=0.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

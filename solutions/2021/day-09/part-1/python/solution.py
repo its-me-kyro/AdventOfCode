@@ -3,7 +3,7 @@
 # Problem: Sum low-point risk levels.
 # Approach: Compare each cell with orthogonal neighbors.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

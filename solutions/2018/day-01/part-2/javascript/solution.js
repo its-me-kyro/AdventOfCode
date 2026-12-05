@@ -3,7 +3,7 @@
 // Problem: Find first repeated cumulative frequency.
 // Approach: Cycle changes from zero and maintain a seen set.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const nums = fs.readFileSync("input.txt", "utf8").trim().split("\n").map(Number);

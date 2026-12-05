@@ -1,6 +1,6 @@
 # 2023 · Day 05: If You Give A Seed A Fertilizer
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/5

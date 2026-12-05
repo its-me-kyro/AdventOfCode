@@ -3,7 +3,7 @@
 // Problem: Optimize cookie score using 100 teaspoons.
 // Approach: Enumerate integer compositions of 100; clamp four property totals to zero then multiply.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Find sum of occupied pot indices after 20 generations.
 // Approach: Use sparse set and five-cell rules.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <fstream>
 #include <iostream>

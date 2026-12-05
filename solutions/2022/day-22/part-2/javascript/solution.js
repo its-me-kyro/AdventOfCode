@@ -3,7 +3,7 @@
 // Problem: Walk folded cube.
 // Approach: Infer face size/net orientations in 3D; map edge coordinates and headings to adjacent face, then simulate.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART=2;
 const fs=require('node:fs'),lines=fs.readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/), path=lines.pop().trim();

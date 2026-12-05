@@ -3,7 +3,7 @@
 # Problem: Count rooms at least 1000 doors away.
 # Approach: BFS from origin and count qualifying distances.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

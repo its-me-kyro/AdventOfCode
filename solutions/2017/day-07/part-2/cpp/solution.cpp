@@ -3,7 +3,7 @@
 // Problem: Find corrected weight of unbalanced node.
 // Approach: Postorder subtree sums; descend into odd-weight child and adjust its own weight.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <fstream>

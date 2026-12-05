@@ -3,7 +3,7 @@
 # Problem: Find first fourteen distinct characters.
 # Approach: Reuse window with length fourteen.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

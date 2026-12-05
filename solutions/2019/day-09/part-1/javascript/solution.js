@@ -3,7 +3,7 @@
 // Problem: Run relative-base Intcode with input one.
 // Approach: Implement sparse memory, relative mode and base adjustment opcode 9.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require("node:fs");

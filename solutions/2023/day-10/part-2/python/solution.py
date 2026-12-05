@@ -3,7 +3,7 @@
 # Problem: Count enclosed grid tiles.
 # Approach: Use shoelace/Pick theorem on loop centers or flood-fill an expanded grid.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 

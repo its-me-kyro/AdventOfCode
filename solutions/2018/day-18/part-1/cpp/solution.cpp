@@ -3,7 +3,7 @@
 // Problem: Find resource value after ten minutes.
 // Approach: Apply eight-neighbor state rules synchronously.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 

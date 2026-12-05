@@ -1,6 +1,6 @@
 # 2021 · Day 22: Reactor Reboot
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2021/day/22

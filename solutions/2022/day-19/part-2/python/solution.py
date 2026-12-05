@@ -3,7 +3,7 @@
 # Problem: Multiply geodes of first three blueprints at 32 minutes.
 # Approach: Reuse optimized branch-and-bound at longer horizon.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import argparse, math, re

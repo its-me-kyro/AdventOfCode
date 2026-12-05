@@ -3,7 +3,7 @@
 // Problem: Find top crates after individual moves.
 // Approach: Parse stack drawing, pop/push each crate individually.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=1;
 #include <algorithm>

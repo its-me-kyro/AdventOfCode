@@ -3,7 +3,7 @@
 // Problem: Count compatible lock/key profiles.
 // Approach: Convert schematics to column heights and count pairs whose sums fit interior height.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 function solve(raw) {

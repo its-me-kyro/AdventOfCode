@@ -3,7 +3,7 @@
 // Problem: Find last winning board.
 // Approach: Remove winners from active set until final winner.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <array>

@@ -3,7 +3,7 @@
 # Problem: Use million cups and ten million moves.
 # Approach: Use same O(1) successor updates and multiply two successors of one.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

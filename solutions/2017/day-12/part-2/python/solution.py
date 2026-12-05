@@ -3,7 +3,7 @@
 # Problem: Count all connected components.
 # Approach: Repeat BFS from every unvisited vertex.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from collections import defaultdict

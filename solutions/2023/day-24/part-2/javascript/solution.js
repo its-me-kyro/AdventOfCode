@@ -3,7 +3,7 @@
 // Problem: Find rock trajectory intersecting all hailstones.
 // Approach: Subtract cross-product equations for pairs to linearize six unknowns; solve exactly and verify all times.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 "use strict";
 const fs=require("node:fs"), PART=2;

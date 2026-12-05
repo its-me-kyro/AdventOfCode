@@ -3,7 +3,7 @@
 # Problem: Count constellations of 4D points.
 # Approach: Union pairs with Manhattan distance at most three, count roots.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

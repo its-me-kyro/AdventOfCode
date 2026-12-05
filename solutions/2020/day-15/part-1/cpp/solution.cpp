@@ -3,7 +3,7 @@
 // Problem: Find 2020th number of memory game.
 // Approach: Track last occurrence turns excluding current spoken number.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

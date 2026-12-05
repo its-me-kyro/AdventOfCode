@@ -3,7 +3,7 @@
 # Problem: Compute checksum of layer with fewest zeros.
 # Approach: Split layers of 25x6, multiply ones and twos in minimum-zero layer.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 DECODE=False
 GLYPHS={}

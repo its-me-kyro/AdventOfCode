@@ -3,7 +3,7 @@
 // Problem: Calculate wrapping paper for boxes.
 // Approach: Sum 2(lw+wh+hl) plus smallest face area.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

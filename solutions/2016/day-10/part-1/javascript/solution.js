@@ -3,7 +3,7 @@
 // Problem: Identify bot comparing chips 17 and 61.
 // Approach: Queue bots with two chips; distribute lower/higher to configured destinations.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

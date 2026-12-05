@@ -3,7 +3,7 @@
 # Problem: Count lit bulbs after rectangle commands.
 # Approach: Apply on/off/toggle to a 1000 by 1000 Boolean grid.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from array import array
 from pathlib import Path

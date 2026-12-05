@@ -3,7 +3,7 @@
 // Problem: Count assignments of unknown springs matching damaged group lengths.
 // Approach: Memoized DP over character index, group index and current run length.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

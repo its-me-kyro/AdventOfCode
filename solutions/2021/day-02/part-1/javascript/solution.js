@@ -3,7 +3,7 @@
 // Problem: Compute horizontal position times depth.
 // Approach: Apply forward/down/up updates.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 let h = 0, depth = 0;

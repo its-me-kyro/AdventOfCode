@@ -3,7 +3,7 @@
 // Problem: Find value after 2017 in circular buffer.
 // Approach: Insert each new value at (pos+step)%length+1.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <fstream>

@@ -3,7 +3,7 @@
 # Problem: Count obstacle placements causing loops.
 # Approach: Try visited path cells except start, simulate tracking (position,direction) repeats.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

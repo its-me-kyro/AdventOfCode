@@ -3,7 +3,7 @@
 // Problem: Count allowed 32-bit addresses.
 // Approach: Subtract merged inclusive interval lengths from 2^32.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("node:fs");
 const args = process.argv.slice(2), maxAddress = 4294967295;

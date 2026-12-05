@@ -3,7 +3,7 @@
 # Problem: Sum fuel per module mass.
 # Approach: Compute floor(m/3)-2 for each mass.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 def fuel(mass: int) -> int:

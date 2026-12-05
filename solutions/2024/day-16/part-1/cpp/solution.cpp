@@ -3,7 +3,7 @@
 // Problem: Find minimum score with turn cost 1000 and move cost one.
 // Approach: Dijkstra over position and heading starting east, separate rotation and forward edges.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <algorithm>

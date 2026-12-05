@@ -3,7 +3,7 @@
 // Problem: Find product of the three most frequent container IDs.
 // Approach: Build frequency map, sort IDs by descending frequency and multiply first three IDs.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

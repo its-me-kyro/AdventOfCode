@@ -95,6 +95,22 @@ with sync_playwright() as p:
     page.locator('[data-part="1"]').select_option(label='JavaScript')
     assert 'Christmas Code Express Core' in page.locator('#credit-1').inner_text()
     print('PASS credits navigation, year and search filtering, puzzle links, language-panel credit and mobile width')
+    attributed=page.evaluate('''AOC_DATA.records.flatMap(r => r.parts.flatMap(p => p.files
+        .map((f, i) => ({year:r.year, day:r.day, number:p.number, i, authors:f.contributors}))
+        .filter(f => f.authors.length)))''')
+    for entry in attributed:
+        go(f"#/{entry['year']}/{entry['day']}",f"#credit-{entry['number']}")
+        page.locator(f"[data-part='{entry['number']}']").select_option(str(entry['i']))
+        for author in entry['authors']:
+            assert page.locator(f"#credit-{entry['number']}").get_by_role('link',name=f'@{author}',exact=True).get_attribute('href')==f'https://github.com/{author}'
+    if attributed:
+        go('#/credits','#credits-query')
+        page.locator('#credits-year').select_option('')
+        first_author=attributed[0]['authors'][0]
+        page.locator('#credits-query').fill('@'+first_author)
+        assert page.locator('#credits-rows a.credit-puzzle').count()>=1
+        print(f'PASS named contributor links for {len(attributed)} implementations')
+
     go('#/coverage','#audit-rows');assert page.locator('#audit-rows tr').count()==page.evaluate('Object.values(AOC_DATA.counts).reduce((s,c)=>s+c.computationalParts,0)')
     page.locator('#audit-filter').select_option('complete');assert page.locator('#audit-rows tr').count()==page.evaluate('Object.values(AOC_DATA.counts).reduce((s,c)=>s+c.verifiedThreeLanguageParts,0)')
     # Audit every page and every language option against the exact in-memory catalog.

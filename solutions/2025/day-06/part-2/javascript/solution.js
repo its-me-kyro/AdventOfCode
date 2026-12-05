@@ -3,7 +3,7 @@
 // Problem: Read numbers vertically by individual character columns instead.
 // Approach: Preserve original spaces; split blocks at blank columns and extract digits top-down per column, apply block operator.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const PART = 2;

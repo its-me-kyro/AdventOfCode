@@ -3,7 +3,7 @@
 # Problem: Count antinodes from same-frequency antenna pairs.
 # Approach: For pair a,b add a-(b-a) and b+(b-a) within grid.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

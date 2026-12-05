@@ -3,7 +3,7 @@
 // Problem: Find product of component sizes after cutting three edges.
 // Approach: Use Stoer-Wagner global min-cut or repeated max-flow; verify cut size three.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 "use strict";
 const fs=require("node:fs");

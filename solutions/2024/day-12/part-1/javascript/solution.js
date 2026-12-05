@@ -3,7 +3,7 @@
 // Problem: Sum region area times perimeter.
 // Approach: Flood-fill same-letter regions; count edges to outside region.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync}=require('fs');
 const part=1,g=readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/);

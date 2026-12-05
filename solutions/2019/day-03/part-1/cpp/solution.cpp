@@ -3,7 +3,7 @@
 // Problem: Find nearest wire intersection.
 // Approach: Trace both wires from origin into coordinate sets, exclude origin.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

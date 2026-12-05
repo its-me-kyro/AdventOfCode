@@ -3,7 +3,7 @@
 // Problem: Find load after billion spin cycles.
 // Approach: Simulate N/W/S/E tilts, detect repeated grid and skip periods.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const PART=2;

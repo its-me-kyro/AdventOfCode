@@ -3,7 +3,7 @@
 // Problem: Find largest valid 14-digit model number.
 // Approach: Analyze repeated MONAD blocks as push/pop constraints on digit pairs; verify by interpreter.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

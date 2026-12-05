@@ -3,7 +3,7 @@
 // Problem: Count viable ordered pairs of storage nodes.
 // Approach: Compare nonzero used space to each other node's available space.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("node:fs");
 const nodes = [...fs.readFileSync("input.txt", "utf8").matchAll(

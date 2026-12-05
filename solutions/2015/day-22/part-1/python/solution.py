@@ -3,7 +3,7 @@
 # Problem: Find least mana winning a spell battle.
 # Approach: Dijkstra over HP, mana, boss HP, effect timers and turn; apply effects and spell legality exactly.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 """Cost-ordered search; queued states are immediately before a player turn."""
 from heapq import heappop, heappush

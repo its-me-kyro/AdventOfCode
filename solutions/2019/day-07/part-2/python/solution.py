@@ -3,7 +3,7 @@
 # Problem: Maximize feedback loop signal.
 # Approach: Use resumable VMs with queues, permute phases 5–9 until final halt.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from collections import defaultdict, deque
 from itertools import permutations

@@ -3,7 +3,7 @@
 # Problem: Decrement offsets at least three instead.
 # Approach: Apply conditional update before each jump.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

@@ -3,7 +3,7 @@
 // Problem: Find shortest ascending route from S to E.
 // Approach: BFS with height increase at most one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

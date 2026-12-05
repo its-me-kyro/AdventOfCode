@@ -3,7 +3,7 @@
 // Problem: Count sand resting before falling into abyss.
 // Approach: Parse rock segments; simulate down/down-left/down-right priority until abyss.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs=require('fs'),part=1;

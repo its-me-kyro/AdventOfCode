@@ -3,7 +3,7 @@
 // Problem: Sum distinct height-nine endpoints reachable from each zero.
 // Approach: DP from height nine down, union reachable endpoint sets via +1 edges.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <cstdint>

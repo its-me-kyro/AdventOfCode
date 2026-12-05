@@ -3,7 +3,7 @@
 // Problem: Count tiles on any optimal route.
 // Approach: Compute forward/reverse distances and union positions with distances summing to optimum.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <algorithm>

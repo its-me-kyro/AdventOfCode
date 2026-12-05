@@ -3,7 +3,7 @@
 // Problem: Find load after north tilt.
 // Approach: Compact round rocks within wall-separated column segments.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const PART=1;

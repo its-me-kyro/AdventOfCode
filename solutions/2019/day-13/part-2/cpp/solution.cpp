@@ -3,7 +3,7 @@
 // Problem: Win game automatically.
 // Approach: Set memory zero to two; feed sign(ballX-paddleX) when input requested and track score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

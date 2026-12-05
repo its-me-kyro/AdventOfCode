@@ -3,7 +3,7 @@
 // Problem: Multiply outputs 0, 1 and 2.
 // Approach: Continue event simulation and read those bins.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

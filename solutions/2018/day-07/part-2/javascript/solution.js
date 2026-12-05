@@ -3,7 +3,7 @@
 // Problem: Find completion time with multiple workers and letter-based durations.
 // Approach: Simulate completion events, releasing dependencies and assigning ready tasks.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

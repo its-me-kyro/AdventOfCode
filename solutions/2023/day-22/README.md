@@ -1,6 +1,6 @@
 # 2023 · Day 22: Sand Slabs
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/22

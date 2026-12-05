@@ -3,7 +3,7 @@
 # Problem: Count reachable garden positions after 64 steps.
 # Approach: Iterate frontier sets with exact step count.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 import sys

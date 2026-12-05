@@ -3,7 +3,7 @@
 # Problem: Count safe tiles in 40 rows.
 # Approach: Next traps occur when left and right differ; treat boundaries as safe.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from argparse import ArgumentParser
 from pathlib import Path

@@ -1,6 +1,6 @@
 # 2016 · Day 06: Signals and Noise
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/6

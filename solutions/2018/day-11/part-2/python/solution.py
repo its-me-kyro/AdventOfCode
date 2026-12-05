@@ -3,7 +3,7 @@
 # Problem: Find best square of any size.
 # Approach: Use constant-time rectangle sums for all sizes and positions.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 

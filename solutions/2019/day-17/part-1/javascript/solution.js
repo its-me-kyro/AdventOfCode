@@ -3,7 +3,7 @@
 // Problem: Sum scaffold intersection alignment parameters.
 // Approach: Run ASCII camera, parse grid and find four-neighbor scaffold intersections.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 1;
 const fs=require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Report time of alignment.
 // Approach: Return time associated with readable minimum.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

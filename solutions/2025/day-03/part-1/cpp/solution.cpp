@@ -3,7 +3,7 @@
 // Problem: Find maximum two-digit joltage from each battery bank in order.
 // Approach: Choose largest possible first digit with at least one following digit; choose max suffix digit.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

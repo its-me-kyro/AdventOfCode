@@ -3,7 +3,7 @@
 # Problem: Find canonical dangerous ingredient list.
 # Approach: Solve unique allergen-to-ingredient matching and sort by allergen.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

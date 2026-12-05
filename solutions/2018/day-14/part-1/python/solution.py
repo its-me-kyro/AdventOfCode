@@ -3,7 +3,7 @@
 # Problem: Find ten recipe scores after input count.
 # Approach: Append decimal digits of sum, update elf indices.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 

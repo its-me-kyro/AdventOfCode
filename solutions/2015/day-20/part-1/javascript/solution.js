@@ -3,7 +3,7 @@
 // Problem: Find first house receiving enough presents.
 // Approach: Sieve divisors: elf e contributes 10e to every multiple; find first threshold hit.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const {readFileSync} = require('node:fs');
 const target = Number(readFileSync('input.txt', 'utf8').trim());

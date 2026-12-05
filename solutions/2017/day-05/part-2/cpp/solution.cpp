@@ -3,7 +3,7 @@
 // Problem: Decrement offsets at least three instead.
 // Approach: Apply conditional update before each jump.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <fstream>

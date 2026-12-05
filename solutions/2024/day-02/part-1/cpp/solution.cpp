@@ -3,7 +3,7 @@
 // Problem: Count reports with monotonic differences of magnitude 1–3.
 // Approach: Compute consecutive differences and check all in 1..3 or -3..-1.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <bits/stdc++.h>
 using namespace std;

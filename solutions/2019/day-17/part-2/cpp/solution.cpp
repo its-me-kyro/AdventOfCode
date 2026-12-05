@@ -3,7 +3,7 @@
 // Problem: Collect dust after movement program.
 // Approach: Trace route, backtrack compression into main and A/B/C routines with length limits, feed VM.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <algorithm>

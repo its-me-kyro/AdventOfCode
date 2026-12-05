@@ -3,7 +3,7 @@
 # Problem: Find minimum immune boost that wins.
 # Approach: Try boosts, detect stalemates when no units die; return first winning boost.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

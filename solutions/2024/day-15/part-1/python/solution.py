@@ -3,7 +3,7 @@
 # Problem: Compute GPS sum after robot pushes boxes.
 # Approach: Simulate pushes of contiguous box chains if destination free.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

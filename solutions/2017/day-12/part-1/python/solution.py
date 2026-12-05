@@ -3,7 +3,7 @@
 # Problem: Find size of component containing zero.
 # Approach: Build adjacency and BFS from zero.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from collections import defaultdict

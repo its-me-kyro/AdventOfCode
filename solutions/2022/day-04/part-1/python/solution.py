@@ -3,7 +3,7 @@
 # Problem: Count fully contained assignment intervals.
 # Approach: Compare endpoints for either containment direction.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 import re

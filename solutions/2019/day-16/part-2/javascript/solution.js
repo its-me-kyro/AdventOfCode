@@ -3,7 +3,7 @@
 // Problem: Decode at large repeated-signal offset.
 // Approach: When offset lies in second half, use reverse cumulative sums modulo ten for each phase.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const part=2,base=Array.from(require('fs').readFileSync('input.txt','utf8').trim(),Number),a={};

@@ -3,7 +3,7 @@
 // Problem: Count covered positions on target row excluding known beacons.
 // Approach: Intersect each Manhattan diamond with row, merge intervals and subtract known beacon positions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 const argv = process.argv.slice(2);

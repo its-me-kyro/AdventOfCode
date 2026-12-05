@@ -1,6 +1,6 @@
 # 2019 · Day 16: Flawed Frequency Transmission
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/16

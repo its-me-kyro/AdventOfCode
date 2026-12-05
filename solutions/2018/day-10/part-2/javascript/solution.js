@@ -3,7 +3,7 @@
 // Problem: Report time of alignment.
 // Approach: Return time associated with readable minimum.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs'), PART=2;
 const FONT = {};

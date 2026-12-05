@@ -3,7 +3,7 @@
 // Problem: Decode at large repeated-signal offset.
 // Approach: When offset lies in second half, use reverse cumulative sums modulo ten for each phase.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <cstdlib>

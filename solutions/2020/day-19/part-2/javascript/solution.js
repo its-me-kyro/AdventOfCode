@@ -3,7 +3,7 @@
 // Problem: Use recursive rules 8 and 11.
 // Approach: Use bounded-by-message-length chart parsing or recursive matching with progress.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

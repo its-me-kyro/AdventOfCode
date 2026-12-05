@@ -3,7 +3,7 @@
 // Problem: Travel there, back, then there again.
 // Approach: Chain three time-aware BFS trips using previous arrival time.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART=2;
 const fs=require('node:fs'),g=fs.readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/);

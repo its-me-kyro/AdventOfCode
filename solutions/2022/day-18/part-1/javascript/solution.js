@@ -3,7 +3,7 @@
 // Problem: Count exposed lava cube faces.
 // Approach: For each cube count missing six neighbors.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs');
 const key=p=>p.join(',');

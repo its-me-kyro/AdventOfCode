@@ -3,7 +3,7 @@
 // Problem: Play with 100 times as many marbles.
 // Approach: Use same O(n) deque or linked list algorithm.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

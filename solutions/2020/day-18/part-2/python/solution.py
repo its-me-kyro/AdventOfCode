@@ -3,7 +3,7 @@
 # Problem: Addition has precedence over multiplication.
 # Approach: Parse additions before products or use precedence-aware shunting yard.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

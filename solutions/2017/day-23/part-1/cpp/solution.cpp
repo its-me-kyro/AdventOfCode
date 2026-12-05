@@ -3,7 +3,7 @@
 // Problem: Count mul instructions executed.
 // Approach: Interpret set sub mul jnz and count mul.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <charconv>

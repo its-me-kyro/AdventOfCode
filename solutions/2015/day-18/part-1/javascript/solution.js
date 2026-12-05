@@ -3,7 +3,7 @@
 // Problem: Simulate lights for 100 steps.
 // Approach: Apply eight-neighbor cellular automaton rules synchronously.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

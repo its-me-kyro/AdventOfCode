@@ -3,7 +3,7 @@
 // Problem: Sum area times number of straight sides.
 // Approach: Count convex and concave corners per region cell; total corners equals sides.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <array>
 #include <cstdint>

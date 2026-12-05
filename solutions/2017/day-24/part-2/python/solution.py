@@ -3,7 +3,7 @@
 # Problem: Find strongest among longest bridges.
 # Approach: Compare (length,strength) lexicographically during DFS.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from functools import lru_cache
 from pathlib import Path

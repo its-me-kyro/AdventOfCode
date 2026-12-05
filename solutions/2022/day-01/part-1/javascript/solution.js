@@ -3,7 +3,7 @@
 // Problem: Find highest elf calorie total.
 // Approach: Split groups at blank lines and sum each.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require("fs");
 const elves = fs.readFileSync("input.txt", "utf8").trim().split("\n\n")

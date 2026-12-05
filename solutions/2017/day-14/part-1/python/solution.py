@@ -3,7 +3,7 @@
 # Problem: Count used squares in 128 knot-hash rows.
 # Approach: Hash key-row, convert to 128 bits and sum popcounts.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from functools import reduce

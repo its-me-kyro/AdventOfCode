@@ -3,7 +3,7 @@
 # Problem: Find first value not sum of two distinct previous 25 entries.
 # Approach: Maintain window and test two-sum with multiplicities.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

@@ -3,7 +3,7 @@
 # Problem: Find earliest capsule release satisfying disc alignments.
 # Approach: Solve t+i+start congruent to zero modulo each disc size using incremental CRT.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from math import gcd

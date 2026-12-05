@@ -3,7 +3,7 @@
 // Problem: Require straight runs 4–10 before turns/stopping.
 // Approach: Use modified transition constraints and enforce minimum at goal.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 2;
 #include <algorithm>

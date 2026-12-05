@@ -3,7 +3,7 @@
 # Problem: Find hex-grid distance after path.
 # Approach: Track cube coordinates and use max absolute coordinate.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 steps = {"n":(0,1,-1),"ne":(1,0,-1),"se":(1,-1,0),"s":(0,-1,1),"sw":(-1,0,1),"nw":(-1,1,0)}

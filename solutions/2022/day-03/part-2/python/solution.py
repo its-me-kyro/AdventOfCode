@@ -3,7 +3,7 @@
 # Problem: Find shared badge per group of three.
 # Approach: Intersect all three sets and sum priorities.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 2

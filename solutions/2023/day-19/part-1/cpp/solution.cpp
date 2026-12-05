@@ -3,7 +3,7 @@
 // Problem: Sum ratings of parts accepted by workflows.
 // Approach: Evaluate ordered conditional rules from in to A/R.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <algorithm>

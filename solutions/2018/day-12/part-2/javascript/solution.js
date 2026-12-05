@@ -3,7 +3,7 @@
 // Problem: Evaluate 50 billion generations.
 // Approach: Detect normalized shape repetition and extrapolate displacement and score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs=require('node:fs'), PART=2;
 const lines=fs.readFileSync('input.txt','utf8').split(/\r?\n/);

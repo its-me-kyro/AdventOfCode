@@ -3,7 +3,7 @@
 // Problem: Find guard/minute with highest frequency overall.
 // Approach: Take maximum entry across all histograms.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

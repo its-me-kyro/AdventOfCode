@@ -3,7 +3,7 @@
 // Problem: Count X-shaped MAS patterns.
 // Approach: For each A check both diagonal endpoint pairs contain M and S.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const g=require('node:fs').readFileSync('input.txt','utf8').trim().split(/\r?\n/);

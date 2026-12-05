@@ -3,7 +3,7 @@
 # Problem: Maximize circular seating happiness.
 # Approach: Combine directed edge weights and enumerate permutations fixing one guest.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from itertools import permutations
 from pathlib import Path

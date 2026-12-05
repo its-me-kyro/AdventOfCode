@@ -3,7 +3,7 @@
 # Problem: Run simple Intcode after setting noun and verb.
 # Approach: Interpret positional add, multiply and halt.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 PART = 1

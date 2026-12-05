@@ -3,7 +3,7 @@
 # Problem: Find particle staying closest in long run.
 # Approach: Compare eventual Manhattan polynomial coefficients derived from acceleration, velocity and position.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 import re
 from itertools import combinations

@@ -1,6 +1,6 @@
 # 2019 · Day 08: Space Image Format
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/8

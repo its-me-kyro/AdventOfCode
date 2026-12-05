@@ -3,7 +3,7 @@
 // Problem: Count outputs with unique segment counts.
 // Approach: Count lengths 2,3,4,7.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART = 1;
 #include <algorithm>

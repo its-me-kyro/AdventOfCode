@@ -3,7 +3,7 @@
 # Problem: Count trees on slope right 3 down 1.
 # Approach: Walk rows with column modulo width.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

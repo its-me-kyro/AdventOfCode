@@ -3,7 +3,7 @@
 // Problem: Count bricks safely removable after settling.
 // Approach: Sort by bottom z, drop to highest overlapping support, build support graph.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <array>

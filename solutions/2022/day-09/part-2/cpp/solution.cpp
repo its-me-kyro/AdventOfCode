@@ -3,7 +3,7 @@
 // Problem: Use ten knots.
 // Approach: Propagate same follower rule along chain and track last knot.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 constexpr int PART=2;
 #include <algorithm>

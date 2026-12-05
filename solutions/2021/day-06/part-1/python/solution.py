@@ -3,7 +3,7 @@
 # Problem: Find population after 80 days.
 # Approach: Track counts by timer; shift buckets and add births to timers six and eight.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from pathlib import Path

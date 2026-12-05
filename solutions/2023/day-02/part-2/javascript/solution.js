@@ -3,7 +3,7 @@
 // Problem: Sum powers of minimum required sets.
 // Approach: Multiply per-game maxima of red, green and blue.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

@@ -3,7 +3,7 @@
 // Problem: Count lit pixels after two enhancements.
 // Approach: Track finite region plus infinite background bit, use 9-bit lookup and update background.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 #include <algorithm>
 #include <fstream>

@@ -3,7 +3,7 @@
 # Problem: Find first byte disconnecting target.
 # Approach: Binary search monotone reachable prefix length using BFS or reverse union-find.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 2
 from pathlib import Path

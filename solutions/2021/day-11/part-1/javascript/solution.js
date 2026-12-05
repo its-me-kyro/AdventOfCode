@@ -3,7 +3,7 @@
 // Problem: Count flashes in 100 steps.
 // Approach: Increment all, queue cells above nine, propagate once per cell then reset flashed cells.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const fs = require('node:fs');
 const part = 1;

@@ -3,7 +3,7 @@
 // Problem: Identify the matching aunt using exact known traits.
 // Approach: Parse each partial record and compare all supplied attributes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs = require('node:fs');

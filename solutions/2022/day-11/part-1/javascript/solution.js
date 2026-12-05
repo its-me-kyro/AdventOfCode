@@ -3,7 +3,7 @@
 // Problem: Find product of top two inspection counts after 20 rounds.
 // Approach: Simulate item queues, operation and divide-by-three relief, then route by divisibility.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const fs=require('fs'),part=1;

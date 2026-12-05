@@ -3,7 +3,7 @@
 # Problem: Find smallest a that outputs alternating zero and one indefinitely.
 # Approach: Interpret assembunny including out; reject wrong output and detect repeated machine state with alternating phase.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 from itertools import count

@@ -3,7 +3,7 @@
 # Problem: Second symbol specifies desired outcome.
 # Approach: Compute needed shape using opponent plus outcome offset, then score.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.5.1
+# Version: 26.6
 
 from pathlib import Path
 # X lose, Y draw, Z win. Shape points depend on what you must play.

@@ -1,6 +1,6 @@
 # 2023 · Day 16: The Floor Will Be Lava
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/16

@@ -3,7 +3,7 @@
 // Problem: Sum each row's evenly divisible pair quotient.
 // Approach: Test distinct pairs in descending magnitude and add the exact quotient.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

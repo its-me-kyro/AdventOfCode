@@ -3,7 +3,7 @@
 # Problem: Find shortest path through paired portals.
 # Approach: Parse portal labels and entrances, BFS with portal edges.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.5.1
+# Version: 26.6
 
 PART = 1
 from collections import defaultdict, deque

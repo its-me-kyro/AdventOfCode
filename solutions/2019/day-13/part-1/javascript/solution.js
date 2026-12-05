@@ -3,7 +3,7 @@
 // Problem: Count block tiles from arcade VM.
 // Approach: Interpret output triples and count tile ID 2 in final board.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.5.1
+// Version: 26.6
 
 'use strict';
 const part=1, source=require('fs').readFileSync('input.txt','utf8').trim().split(',').map(BigInt);

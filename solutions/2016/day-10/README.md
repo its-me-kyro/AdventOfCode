@@ -1,6 +1,6 @@
 # 2016 · Day 10: Balance Bots
 
-Release: 26.5.1
+Release: 26.6
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/10
