@@ -1,6 +1,6 @@
 # 2021 · Day 16: Packet Decoder
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2021/day/16

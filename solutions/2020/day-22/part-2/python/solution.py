@@ -3,7 +3,7 @@
 # Problem: Play recursive combat.
 # Approach: Track per-game repeated states, recurse on eligible subdecks, score winner.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

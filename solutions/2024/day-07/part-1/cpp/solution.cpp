@@ -3,7 +3,7 @@
 // Problem: Sum targets reachable with left-to-right addition/multiplication.
 // Approach: DFS or DP over index and accumulator, respecting order.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <cstdint>

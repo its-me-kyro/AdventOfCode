@@ -1,6 +1,6 @@
 # 2018 · Day 03: No Matter How You Slice It
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/3

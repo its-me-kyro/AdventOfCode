@@ -3,7 +3,7 @@
 # Problem: Evaluate self-modifying assembunny with a=7.
 # Approach: Implement tgl and invalid-instruction skipping along with base interpreter.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 from itertools import count

@@ -3,7 +3,7 @@
 // Problem: Sum extrapolated next sequence values.
 // Approach: Build finite difference rows until zero, sum last values upward.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <array>

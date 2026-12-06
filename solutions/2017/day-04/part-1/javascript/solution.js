@@ -3,7 +3,7 @@
 // Problem: Count passphrases with no duplicate words.
 // Approach: Compare list length to set size.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const lines = require('fs').readFileSync('input.txt', 'utf8').split(/\r?\n/);

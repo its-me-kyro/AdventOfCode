@@ -3,7 +3,7 @@
 # Problem: Find oxygen fill time.
 # Approach: BFS from oxygen and take maximum distance.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 from collections import deque

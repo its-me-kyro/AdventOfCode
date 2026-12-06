@@ -3,7 +3,7 @@
 // Problem: Count rooms at least 1000 doors away.
 // Approach: BFS from origin and count qualifying distances.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const text=require('node:fs').readFileSync('input.txt','utf8');

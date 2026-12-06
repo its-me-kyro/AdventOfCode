@@ -3,7 +3,7 @@
 // Problem: Find first value not sum of two distinct previous 25 entries.
 // Approach: Maintain window and test two-sum with multiplicities.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

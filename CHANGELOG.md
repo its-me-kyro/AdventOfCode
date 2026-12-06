@@ -1,5 +1,10 @@
 # Changelog
 
+## 26.7 — 2026-12-06
+
+- Added both parts of 2026 Day 6, Obscured Airfield, in Python, JavaScript and C++, with a walkthrough and reproducible examples.
+- Credited [@its-me-kyro](https://github.com/its-me-kyro) on all six Day 6 solutions.
+
 ## 26.6 — 2026-12-05
 
 - Added both parts of 2026 Day 5, Rhythmic Factory, with Python, JavaScript and C++ implementations, explanations, and reproducible examples.

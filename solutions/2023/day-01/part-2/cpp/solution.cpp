@@ -3,7 +3,7 @@
 // Problem: Include spelled-out digits and overlapping matches.
 // Approach: Scan every character position for digit or word starts, then take endpoints.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

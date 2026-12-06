@@ -3,7 +3,7 @@
 // Problem: Multiply outputs 0, 1 and 2.
 // Approach: Continue event simulation and read those bins.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const fs = require('node:fs');

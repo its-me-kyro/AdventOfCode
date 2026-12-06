@@ -3,7 +3,7 @@
 // Problem: Count strings with a repeated nonoverlapping pair and a letter repeated with one gap.
 // Approach: Track earliest pair indices and test s[i]==s[i+2].
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <fstream>
 #include <iostream>

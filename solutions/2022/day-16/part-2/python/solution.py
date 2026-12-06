@@ -3,7 +3,7 @@
 # Problem: Use two actors for 26 minutes.
 # Approach: Compute best score for each mask then maximize disjoint mask pair, using subset maxima.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import re

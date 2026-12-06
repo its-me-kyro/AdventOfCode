@@ -1,6 +1,6 @@
 # 2023 · Day 24: Never Tell Me The Odds
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/24

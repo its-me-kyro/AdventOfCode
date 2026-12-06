@@ -3,7 +3,7 @@
 # Problem: Use recursive levels.
 # Approach: BFS on position and level; inner increases, outer decreases, AA/ZZ only at zero.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 2
 from collections import defaultdict, deque

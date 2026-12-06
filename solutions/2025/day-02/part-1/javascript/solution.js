@@ -3,7 +3,7 @@
 // Problem: Sum invalid IDs made of a repeated half in given ranges.
 // Approach: Enumerate relevant decimal halves by length, concatenate each with itself and test range membership.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

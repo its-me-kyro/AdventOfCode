@@ -3,7 +3,7 @@
 // Problem: Count X-shaped MAS patterns.
 // Approach: For each A check both diagonal endpoint pairs contain M and S.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 2;
 #include <fstream>

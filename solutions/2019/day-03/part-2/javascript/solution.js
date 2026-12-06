@@ -3,7 +3,7 @@
 // Problem: Find intersection with smallest combined steps.
 // Approach: Store first visit step for each wire and minimize summed steps.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

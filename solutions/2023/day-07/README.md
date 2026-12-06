@@ -1,6 +1,6 @@
 # 2023 · Day 07: Camel Cards
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/7

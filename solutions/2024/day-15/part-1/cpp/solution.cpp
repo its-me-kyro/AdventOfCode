@@ -3,7 +3,7 @@
 // Problem: Compute GPS sum after robot pushes boxes.
 // Approach: Simulate pushes of contiguous box chains if destination free.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <fstream>

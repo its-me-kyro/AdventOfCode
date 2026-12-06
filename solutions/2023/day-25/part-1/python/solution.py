@@ -3,7 +3,7 @@
 # Problem: Find product of component sizes after cutting three edges.
 # Approach: Use Stoer-Wagner global min-cut or repeated max-flow; verify cut size three.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 """Compute the exact global cut with sparse Stoer-Wagner contractions."""
 from heapq import heappop, heappush

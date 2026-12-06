@@ -3,7 +3,7 @@
 // Problem: Sum fuel per module mass.
 // Approach: Compute floor(m/3)-2 for each mass.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 const lines = fs.readFileSync("input.txt", "utf8").trim().split("\n");

@@ -3,7 +3,7 @@
 // Problem: Find highest elf calorie total.
 // Approach: Split groups at blank lines and sum each.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.6
+// Version: 26.7
 
 use std::fs;
 fn main() {

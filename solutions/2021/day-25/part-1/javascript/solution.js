@@ -3,7 +3,7 @@
 // Problem: Find first step with no movement.
 // Approach: Simulate east moves synchronously then south moves, wrapping boundaries.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs=require('fs');
 let g=fs.readFileSync('input.txt','utf8').trim().split(/\r?\n/).map(s=>[...s]);

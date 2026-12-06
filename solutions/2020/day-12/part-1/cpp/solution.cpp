@@ -3,7 +3,7 @@
 // Problem: Find ship Manhattan distance with direct movement.
 // Approach: Track heading and position, rotate by quarter turns.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

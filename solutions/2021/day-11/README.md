@@ -1,6 +1,6 @@
 # 2021 · Day 11: Dumbo Octopus
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2021/day/11

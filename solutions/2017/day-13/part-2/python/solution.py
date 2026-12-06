@@ -3,7 +3,7 @@
 # Problem: Find smallest safe delay.
 # Approach: Test delay against modular forbidden residues; accelerate with residue sieving if needed.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import defaultdict
 from math import lcm

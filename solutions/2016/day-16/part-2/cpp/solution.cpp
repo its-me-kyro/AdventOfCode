@@ -3,7 +3,7 @@
 // Problem: Use size 35651584.
 // Approach: Use bytearrays or parity over power-of-two blocks to reduce memory.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <cstdint>
 #include <fstream>

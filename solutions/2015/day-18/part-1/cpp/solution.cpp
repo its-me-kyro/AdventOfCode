@@ -3,7 +3,7 @@
 // Problem: Simulate lights for 100 steps.
 // Approach: Apply eight-neighbor cellular automaton rules synchronously.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

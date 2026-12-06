@@ -3,7 +3,7 @@
 // Problem: Find remaining polymer length.
 // Approach: Use stack; annihilate adjacent same letter opposite case.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <array>

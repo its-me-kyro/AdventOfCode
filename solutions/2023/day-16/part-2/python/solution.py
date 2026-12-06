@@ -3,7 +3,7 @@
 # Problem: Maximize energized count over boundary starts.
 # Approach: Run traversal from all inward-facing border entries.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 2
 from pathlib import Path

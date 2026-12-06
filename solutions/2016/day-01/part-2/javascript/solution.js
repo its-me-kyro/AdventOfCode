@@ -3,7 +3,7 @@
 // Problem: Find first revisited block.
 // Approach: Walk one unit at a time and stop on first repeated coordinate.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 const steps = fs.readFileSync("input.txt", "utf8").trim().split(", ");

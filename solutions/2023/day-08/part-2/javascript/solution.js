@@ -3,7 +3,7 @@
 // Problem: Find simultaneous Z-ending visits from A-ending nodes.
 // Approach: Detect cycles of node/instruction states, combine valid residues via CRT; LCM only if structure permits.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const text=require("node:fs").readFileSync("input.txt","utf8");
 const PART=2;

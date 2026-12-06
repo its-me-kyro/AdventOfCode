@@ -1,6 +1,6 @@
 # 2015 · Day 16: Aunt Sue
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/16

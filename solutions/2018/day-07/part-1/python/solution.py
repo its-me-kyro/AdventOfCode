@@ -3,7 +3,7 @@
 # Problem: Find lexicographically first topological order.
 # Approach: Use min-heap of dependency-free tasks.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import sys

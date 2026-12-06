@@ -3,7 +3,7 @@
 // Problem: Find population after 80 days.
 // Approach: Track counts by timer; shift buckets and add births to timers six and eight.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <array>

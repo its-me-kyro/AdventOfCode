@@ -3,7 +3,7 @@
 // Problem: Find noun/verb producing target output.
 // Approach: Enumerate 0–99 pairs on fresh memory, return 100*noun+verb.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

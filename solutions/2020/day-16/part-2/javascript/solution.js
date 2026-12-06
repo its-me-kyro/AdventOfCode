@@ -3,7 +3,7 @@
 // Problem: Find product of departure fields on own ticket.
 // Approach: Filter valid tickets; intersect column candidates and solve bipartite assignment.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

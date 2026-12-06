@@ -3,7 +3,7 @@
 // Problem: Find canonical dangerous ingredient list.
 // Approach: Solve unique allergen-to-ingredient matching and sort by allergen.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

@@ -3,7 +3,7 @@
 // Problem: Repeat record and groups five times.
 // Approach: Expand pattern with question mark separators and reuse DP.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const PART=2;

@@ -3,7 +3,7 @@
 # Problem: Find top crates after individual moves.
 # Approach: Parse stack drawing, pop/push each crate individually.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 1
 import re

@@ -3,7 +3,7 @@
 # Problem: Multiply first two elements after one circular reversal round.
 # Approach: Reverse spans modulo 256 while updating position and skip.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 from functools import reduce

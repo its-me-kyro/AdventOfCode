@@ -3,7 +3,7 @@
 // Problem: Evaluate Boolean circuit output number.
 // Approach: Memoized gate evaluation and assemble z bits by numeric suffix.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <algorithm>

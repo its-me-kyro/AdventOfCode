@@ -3,7 +3,7 @@
 // Problem: Compute risk level in target rectangle.
 // Approach: Memoize erosion levels from geologic index and sum region types.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

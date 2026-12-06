@@ -42,7 +42,7 @@ d.text((47,83),'CHRISTMAS',font=f(50),fill='#F7F5E7',stroke_width=0)
 d.text((47,133),'CODE EXPRESS',font=f(50),fill='#F3B65D')
 d.text((50,200),'PYTHON  /  JAVASCRIPT  /  C++',font=f(14,'mono'),fill='#C7E5DD')
 d.line((51,227,394,227),fill='#375663',width=1)
-d.text((51,239),'267 DAYS   ·   523 PARTS   ·   OFFLINE ARCHIVE',font=f(11,'mono'),fill='#9DBBB6')
+d.text((51,239),'268 DAYS   ·   525 PARTS   ·   OFFLINE ARCHIVE',font=f(11,'mono'),fill='#9DBBB6')
 base=im
 def train(img, x, j):
     d=ImageDraw.Draw(img,'RGBA')

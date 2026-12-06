@@ -3,7 +3,7 @@
 // Problem: Find value after zero after 50 million insertions.
 // Approach: Track insertion position and only update result when position is one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const fs=require('node:fs'), s=Number(fs.readFileSync('input.txt','utf8'));

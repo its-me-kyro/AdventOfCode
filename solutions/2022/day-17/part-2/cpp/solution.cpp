@@ -3,7 +3,7 @@
 // Problem: Find height after trillion rocks.
 // Approach: Detect cycle of shape index, jet index and canonical reachable top contour; skip repeated periods.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

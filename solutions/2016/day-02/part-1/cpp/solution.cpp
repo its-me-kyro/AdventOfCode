@@ -3,7 +3,7 @@
 // Problem: Decode a keypad code from movement lines.
 // Approach: Clamp moves to valid cells on the square keypad; record each line's final key.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

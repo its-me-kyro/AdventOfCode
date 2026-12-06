@@ -3,7 +3,7 @@
 // Problem: Sum signal strengths at specified cycles.
 // Approach: Track X per cycle; addx takes two cycles then changes X.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const fs = require('fs');

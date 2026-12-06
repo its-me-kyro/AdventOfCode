@@ -3,7 +3,7 @@
 # Problem: Count future XY hail intersections within test bounds.
 # Approach: Solve 2D linear pair intersection using exact rationals and nonnegative times.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 """Use exact integer geometry and solve the rock with rational verification."""
 from argparse import ArgumentParser

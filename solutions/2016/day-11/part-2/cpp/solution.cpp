@@ -3,7 +3,7 @@
 // Problem: Add two more element pairs.
 // Approach: Reuse canonical state search with additional pairs and an admissible transport heuristic.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <array>

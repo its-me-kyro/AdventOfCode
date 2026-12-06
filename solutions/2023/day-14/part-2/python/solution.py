@@ -3,7 +3,7 @@
 # Problem: Find load after billion spin cycles.
 # Approach: Simulate N/W/S/E tilts, detect repeated grid and skip periods.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 

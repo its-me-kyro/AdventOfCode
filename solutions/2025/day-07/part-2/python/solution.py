@@ -3,7 +3,7 @@
 # Problem: Count quantum timelines.
 # Approach: Propagate integer multiplicities instead of sets; each splitter distributes its count to both successors.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 PART = 2

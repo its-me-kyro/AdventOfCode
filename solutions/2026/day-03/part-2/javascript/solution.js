@@ -3,7 +3,7 @@
 // Problem: Count squares including rotated ones.
 // Approach: Enumerate pairs of trees as diagonals, rotate half-difference about midpoint, check integer corners and divide total by two.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 

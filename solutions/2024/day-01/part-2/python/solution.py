@@ -3,7 +3,7 @@
 # Problem: Calculate similarity score.
 # Approach: Count right-column frequencies and sum each left value times its frequency.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.6
+# Version: 26.7
 
 from collections import Counter
 from pathlib import Path

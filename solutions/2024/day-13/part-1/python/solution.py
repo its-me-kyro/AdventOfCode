@@ -3,7 +3,7 @@
 # Problem: Find minimum token costs for button equations with press limits.
 # Approach: Solve 2x2 integer linear system; check nonnegative integer solutions and bounds, handle degenerate case.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import re

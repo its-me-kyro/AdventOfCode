@@ -1,6 +1,6 @@
 # 2018 · Day 06: Chronal Coordinates
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/6

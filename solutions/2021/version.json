@@ -1,7 +1,7 @@
 {
-  "display": "26.6",
-  "updated": "2026-12-05",
+  "display": "26.7",
+  "updated": "2026-12-06",
   "releaseYear": 2026,
-  "releaseDay": 5,
+  "releaseDay": 6,
   "versionScheme": "YY.sequence[.patch]"
 }

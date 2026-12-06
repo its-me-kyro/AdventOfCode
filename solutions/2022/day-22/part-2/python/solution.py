@@ -3,7 +3,7 @@
 # Problem: Walk folded cube.
 # Approach: Infer face size/net orientations in 3D; map edge coordinates and headings to adjacent face, then simulate.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART=2
 from pathlib import Path

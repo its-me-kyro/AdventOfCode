@@ -3,7 +3,7 @@
 // Problem: Sum frequency changes.
 // Approach: Sum signed integers.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

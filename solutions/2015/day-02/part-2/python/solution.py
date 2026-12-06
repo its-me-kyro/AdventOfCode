@@ -3,7 +3,7 @@
 # Problem: Calculate ribbon and bow lengths.
 # Approach: Sort dimensions; add twice the two smallest plus volume.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 total = 0

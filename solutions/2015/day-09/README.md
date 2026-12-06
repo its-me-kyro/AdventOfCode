@@ -1,6 +1,6 @@
 # 2015 · Day 09: All in a Single Night
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/9

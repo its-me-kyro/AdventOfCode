@@ -3,7 +3,7 @@
 # Problem: Find asteroid with most visible neighbors.
 # Approach: Normalize direction by gcd and count unique vectors per station.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 LASER=False
 

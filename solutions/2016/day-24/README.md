@@ -1,6 +1,6 @@
 # 2016 · Day 24: Air Duct Spelunking
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/24

@@ -1,6 +1,6 @@
 # 2015 · Day 06: Probably a Fire Hazard
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/6

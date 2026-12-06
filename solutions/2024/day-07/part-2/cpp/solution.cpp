@@ -3,7 +3,7 @@
 // Problem: Allow concatenation.
 // Approach: Add decimal concatenation transition and memoize states.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 2;
 #include <cstdint>

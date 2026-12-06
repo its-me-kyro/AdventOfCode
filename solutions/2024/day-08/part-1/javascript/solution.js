@@ -3,7 +3,7 @@
 // Problem: Count antinodes from same-frequency antenna pairs.
 // Approach: For pair a,b add a-(b-a) and b+(b-a) within grid.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const g=require('node:fs').readFileSync('input.txt','utf8').trim().split(/\r?\n/),h=g.length,w=g[0].length,groups=new Map();

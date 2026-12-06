@@ -3,7 +3,7 @@
 // Problem: Find smallest directory freeing enough space.
 // Approach: Compute required deletion from capacity and current usage, minimize qualifying size.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART=2;
 #include <fstream>

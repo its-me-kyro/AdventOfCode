@@ -3,7 +3,7 @@
 // Problem: Use four node states for 10 million bursts.
 // Approach: Cycle clean/weakened/infected/flagged with state-specific turn and count transitions to infected.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs=require('node:fs');
 const PART = 2;

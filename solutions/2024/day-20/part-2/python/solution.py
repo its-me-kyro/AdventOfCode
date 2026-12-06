@@ -3,7 +3,7 @@
 # Problem: Allow shortcuts up to 20 steps.
 # Approach: Enumerate radius-20 offsets for every reachable start cell and count qualifying ordered pairs.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import deque
 from pathlib import Path

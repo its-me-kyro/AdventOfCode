@@ -1,6 +1,6 @@
 # 2019 · Day 11: Space Police
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/11

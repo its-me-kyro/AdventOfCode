@@ -3,7 +3,7 @@
 // Problem: Sum scaffold intersection alignment parameters.
 // Approach: Run ASCII camera, parse grid and find four-neighbor scaffold intersections.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <algorithm>

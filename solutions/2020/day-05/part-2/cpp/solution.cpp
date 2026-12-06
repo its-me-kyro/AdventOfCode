@@ -3,7 +3,7 @@
 // Problem: Find missing seat with neighbors present.
 // Approach: Sort IDs and find gap of two.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

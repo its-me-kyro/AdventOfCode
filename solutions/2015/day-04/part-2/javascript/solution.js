@@ -3,7 +3,7 @@
 // Problem: Require six leading zero hex digits.
 // Approach: Repeat the same search with the stricter prefix.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 // Local Advent of Code hash-prefix puzzle.
 const {readFileSync} = require('node:fs');

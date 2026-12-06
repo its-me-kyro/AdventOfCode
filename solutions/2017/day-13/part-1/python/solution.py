@@ -3,7 +3,7 @@
 # Problem: Compute severity of caught firewall layers.
 # Approach: Layer catches at t divisible by 2(range-1); sum depth*range.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import defaultdict
 from math import lcm

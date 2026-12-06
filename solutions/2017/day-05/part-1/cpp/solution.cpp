@@ -3,7 +3,7 @@
 // Problem: Count jumps before exiting offset array.
 // Approach: Read offset, increment its cell, then jump by old value.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 #include <fstream>

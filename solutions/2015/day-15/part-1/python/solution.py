@@ -3,7 +3,7 @@
 # Problem: Optimize cookie score using 100 teaspoons.
 # Approach: Enumerate integer compositions of 100; clamp four property totals to zero then multiply.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from math import prod
 from pathlib import Path

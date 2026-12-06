@@ -3,7 +3,7 @@
 // Problem: Run three-register program and output digits.
 // Approach: Implement combo operands, eight opcodes and instruction pointer exactly.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const fs=require("node:fs"), text=fs.readFileSync("input.txt","utf8");

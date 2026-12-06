@@ -3,7 +3,7 @@
 // Problem: Maximize circular seating happiness.
 // Approach: Combine directed edge weights and enumerate permutations fixing one guest.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

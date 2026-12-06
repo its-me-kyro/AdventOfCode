@@ -3,7 +3,7 @@
 # Problem: Ignore slopes.
 # Approach: Build undirected compressed graph and DFS with visited nodes and pruning.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 """Find a longest simple hike after lossless corridor compression."""
 from pathlib import Path

@@ -3,7 +3,7 @@
 // Problem: Find North Pole storage sector.
 // Approach: Caesar-shift letters by sector ID modulo 26 and search decrypted names.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 "use strict";
 const fs = require("node:fs");

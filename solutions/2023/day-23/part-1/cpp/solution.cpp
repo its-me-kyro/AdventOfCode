@@ -3,7 +3,7 @@
 // Problem: Find longest simple hike with slopes.
 // Approach: Compress degree-two corridors into weighted graph respecting slope directions; DFS simple paths.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <array>

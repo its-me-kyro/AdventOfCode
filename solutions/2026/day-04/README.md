@@ -1,6 +1,6 @@
 # 2026 · Day 04: Perilous Pier
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2026/day/4

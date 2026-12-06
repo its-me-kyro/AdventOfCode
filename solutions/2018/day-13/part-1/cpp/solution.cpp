@@ -3,7 +3,7 @@
 // Problem: Find first cart collision.
 // Approach: Simulate reading-order turns, track occupied positions and curve/intersection direction.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

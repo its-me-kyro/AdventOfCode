@@ -3,7 +3,7 @@
 // Problem: Add 10^13 to prize coordinates without 100-press limit.
 // Approach: Use exact determinant arithmetic and minimize cost for degenerate solutions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <cstdint>

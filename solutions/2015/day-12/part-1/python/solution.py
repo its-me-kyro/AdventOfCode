@@ -3,7 +3,7 @@
 # Problem: Sum every number in JSON.
 # Approach: Parse JSON and recursively sum numeric leaves.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 import json
 from pathlib import Path

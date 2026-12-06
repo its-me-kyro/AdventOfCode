@@ -3,7 +3,7 @@
 # Problem: Identify the matching aunt using exact known traits.
 # Approach: Parse each partial record and compare all supplied attributes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import re

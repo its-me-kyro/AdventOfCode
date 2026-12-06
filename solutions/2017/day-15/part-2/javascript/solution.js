@@ -3,7 +3,7 @@
 // Problem: Use filtered generators and 5 million pairs.
 // Approach: Skip A values not divisible by 4 and B not divisible by 8 before comparing.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const fs=require('node:fs');

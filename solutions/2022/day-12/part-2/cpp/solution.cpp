@@ -3,7 +3,7 @@
 // Problem: Find shortest from any lowest-height cell.
 // Approach: Reverse BFS from E with reversed elevation constraint and minimize distance over height a.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

@@ -3,7 +3,7 @@
 # Problem: Require straight runs 4–10 before turns/stopping.
 # Approach: Use modified transition constraints and enforce minimum at goal.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 2
 from pathlib import Path

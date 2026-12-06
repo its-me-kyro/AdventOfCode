@@ -3,7 +3,7 @@
 # Problem: Compute robot travel along repeating roygbv waypoints.
 # Approach: Map each color to index and sum (next-current+6)%6 or 6, starting at red.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 PART = 1

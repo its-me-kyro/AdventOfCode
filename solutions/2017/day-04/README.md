@@ -1,6 +1,6 @@
 # 2017 · Day 04: High-Entropy Passphrases
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2017/day/4

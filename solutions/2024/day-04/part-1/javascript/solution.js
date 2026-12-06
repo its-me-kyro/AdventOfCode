@@ -3,7 +3,7 @@
 // Problem: Count XMAS occurrences in eight grid directions.
 // Approach: For each starting cell check four letters along each direction within bounds.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const g=require('node:fs').readFileSync('input.txt','utf8').trim().split(/\r?\n/);

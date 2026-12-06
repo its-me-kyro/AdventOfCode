@@ -3,7 +3,7 @@
 // Problem: Compute dense knot hash.
 // Approach: Append standard suffix to ASCII lengths, perform 64 rounds, XOR blocks of 16 and hex encode.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

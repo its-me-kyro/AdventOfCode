@@ -3,7 +3,7 @@
 // Problem: Find first four distinct consecutive characters.
 // Approach: Sliding window with frequency map; return ending index when unique count four.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART=1;
 #include <algorithm>

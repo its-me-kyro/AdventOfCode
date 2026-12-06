@@ -3,7 +3,7 @@
 // Problem: Score moves from strategy guide.
 // Approach: Map shapes to 0–2, compute outcome modulo three and add shape score.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 const shape = { X: 1, Y: 2, Z: 3 };

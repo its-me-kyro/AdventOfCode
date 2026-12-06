@@ -3,7 +3,7 @@
 # Problem: Repeatedly remove accessible rolls and count total removed.
 # Approach: Queue eligible rolls, delete one at a time and decrement neighboring counts, enqueue newly eligible rolls.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 PART = 2

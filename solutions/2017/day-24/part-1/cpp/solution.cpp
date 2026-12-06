@@ -3,7 +3,7 @@
 // Problem: Find strongest bridge from port zero.
 // Approach: DFS unused indexed components matching open port, accumulating strength.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>

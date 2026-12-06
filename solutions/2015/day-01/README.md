@@ -1,6 +1,6 @@
 # 2015 · Day 01: Not Quite Lisp
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/1

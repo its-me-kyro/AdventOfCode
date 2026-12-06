@@ -3,7 +3,7 @@
 // Problem: Count strings meeting vowel, double-letter and forbidden-pair rules.
 // Approach: Count vowels, scan adjacent pairs, reject ab cd pq xy.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <fstream>
 #include <iostream>

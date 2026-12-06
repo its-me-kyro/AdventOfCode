@@ -3,7 +3,7 @@
 // Problem: Include fuel's own fuel.
 // Approach: Repeat formula until nonpositive and accumulate positive values.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.6
+// Version: 26.7
 
 #include <fstream>
 #include <iostream>

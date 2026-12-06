@@ -3,7 +3,7 @@
 # Problem: Find most expensive losing set.
 # Approach: Filter the same combinations for losses and maximize cost.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from itertools import combinations
 from pathlib import Path

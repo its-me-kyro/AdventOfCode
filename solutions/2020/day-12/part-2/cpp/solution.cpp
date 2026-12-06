@@ -3,7 +3,7 @@
 // Problem: Use waypoint-relative movement.
 // Approach: Rotate waypoint vector for L/R and add multiples to ship for F.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

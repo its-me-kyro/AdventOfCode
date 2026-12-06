@@ -3,7 +3,7 @@
 // Problem: Find shortest pattern compatible with concatenated barcodes.
 // Approach: Join lines then apply same residue test; accelerate by marking all conflicting index distances and rejecting their divisors.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.6
+// Version: 26.7
 
 const fs = require('node:fs');
 const s = fs.readFileSync('input.txt','utf8').replace(/\s/g,'');

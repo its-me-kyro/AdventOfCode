@@ -3,7 +3,7 @@
 # Problem: Allow one small cave twice.
 # Approach: Add flag for used double visit and prohibit revisiting start/end.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import defaultdict, deque
 from pathlib import Path

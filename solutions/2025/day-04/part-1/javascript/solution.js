@@ -3,7 +3,7 @@
 // Problem: Count paper rolls accessible with fewer than four adjacent rolls.
 // Approach: Use grid and eight-neighbor counts at each roll.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 const PART = 1;

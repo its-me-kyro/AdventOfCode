@@ -3,7 +3,7 @@
 // Problem: Find last cart.
 // Approach: Remove both carts immediately on each collision and continue.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs=require('node:fs'), PART=2;
 const track=fs.readFileSync('input.txt','utf8').split(/\r?\n/).map(s=>[...s]);

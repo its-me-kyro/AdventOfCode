@@ -3,7 +3,7 @@
 # Problem: Sum tree metadata.
 # Approach: Recursively parse child count and metadata count with shared cursor.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import sys

@@ -3,7 +3,7 @@
 // Problem: Count on infinite repeated tile after huge step count.
 // Approach: Sample counts at target residue modulo tile period, verify stable quadratic differences before extrapolating.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <array>

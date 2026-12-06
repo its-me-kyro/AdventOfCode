@@ -3,7 +3,7 @@
 // Problem: Find minimum location from individual seeds.
 // Approach: Apply first matching range translation per map stage, identity otherwise.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const text=require("node:fs").readFileSync("input.txt","utf8");
 const PART=1;

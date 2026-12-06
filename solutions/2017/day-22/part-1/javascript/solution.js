@@ -3,7 +3,7 @@
 // Problem: Count infections in 10000 bursts.
 // Approach: Use sparse infected set, turn left/right by state, flip and move.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs=require('node:fs');
 const PART = 1;

@@ -3,7 +3,7 @@
 # Problem: Repair one jmp/nop to terminate.
 # Approach: Try each swap or use reverse reachability to exit; simulate repaired program.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

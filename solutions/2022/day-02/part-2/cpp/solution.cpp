@@ -3,7 +3,7 @@
 // Problem: Second symbol specifies desired outcome.
 // Approach: Compute needed shape using opponent plus outcome offset, then score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

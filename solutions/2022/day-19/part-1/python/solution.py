@@ -3,7 +3,7 @@
 # Problem: Sum blueprint quality at 24 minutes.
 # Approach: DFS resource/robot states with capped resources, optimistic geode bounds and memoization.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 import argparse, math, re

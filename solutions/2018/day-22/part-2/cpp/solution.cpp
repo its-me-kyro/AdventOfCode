@@ -3,7 +3,7 @@
 // Problem: Find shortest rescue time using equipment restrictions.
 // Approach: Dijkstra/A* on coordinate and tool, switch cost seven and movement cost one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

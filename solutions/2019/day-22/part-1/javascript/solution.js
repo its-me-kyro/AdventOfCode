@@ -3,7 +3,7 @@
 // Problem: Find position of card 2019.
 // Approach: Compose affine position transforms modulo deck size for reverse/cut/increment.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 'use strict';

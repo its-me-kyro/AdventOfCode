@@ -3,7 +3,7 @@
 # Problem: Find longest successful route length.
 # Approach: DFS all reachable path states, stopping at goal and tracking maximum.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import deque
 from hashlib import md5

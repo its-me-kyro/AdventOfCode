@@ -3,7 +3,7 @@
 # Problem: Elves contribute 11e to only first 50 houses.
 # Approach: Limit each sieve loop to 50 multiples and increase search bound if necessary.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 """Find the first house meeting the gift threshold."""
 from array import array

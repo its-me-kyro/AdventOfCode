@@ -3,7 +3,7 @@
 // Problem: Sum version numbers in binary packet tree.
 // Approach: Convert hex to bits, recursively parse literal/operator packets by declared length or count.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs = require('fs');
 const PART = 1;

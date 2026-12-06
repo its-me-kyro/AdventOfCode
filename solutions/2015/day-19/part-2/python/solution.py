@@ -3,7 +3,7 @@
 # Problem: Find fewest substitutions from e to target.
 # Approach: Search reverse rules using A* with an admissible length bound; exploit grammar structure only if verified.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import defaultdict, deque
 from pathlib import Path

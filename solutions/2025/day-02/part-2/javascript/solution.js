@@ -3,7 +3,7 @@
 // Problem: Include any repeated shorter digit sequence at least twice.
 // Approach: Generate repetitions of all feasible base lengths, exclude leading zero and deduplicate invalid IDs before summing.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

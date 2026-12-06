@@ -3,7 +3,7 @@
 # Problem: Move all generators and chips to top floor safely.
 # Approach: BFS or A* on canonical sorted generator/chip floor pairs and elevator position; reject unsafe states.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from collections import deque
 from itertools import combinations

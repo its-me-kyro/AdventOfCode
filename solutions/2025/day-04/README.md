@@ -1,6 +1,6 @@
 # 2025 · Day 04: Printing Department
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2025/day/4

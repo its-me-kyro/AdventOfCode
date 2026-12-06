@@ -3,7 +3,7 @@
 // Problem: Return to zero after visiting all points.
 // Approach: Add final distance back to starting point.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs=require("node:fs");
 const grid=fs.readFileSync("input.txt","utf8").trimEnd().split(/\r?\n/);

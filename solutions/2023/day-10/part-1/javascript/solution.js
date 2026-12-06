@@ -3,7 +3,7 @@
 // Problem: Find maximum distance on closed pipe loop.
 // Approach: Determine start connections and trace loop; distance is half loop length.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const PART = 1;

@@ -3,7 +3,7 @@
 # Problem: Remove elf opposite instead.
 # Approach: Use power-of-three piecewise formula or two deques.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 

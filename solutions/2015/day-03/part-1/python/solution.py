@@ -3,7 +3,7 @@
 # Problem: Count houses visited by Santa.
 # Approach: Walk grid from origin and insert positions in a set.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 moves = Path("input.txt").read_text().strip()

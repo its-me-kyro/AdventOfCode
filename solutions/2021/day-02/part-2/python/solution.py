@@ -3,7 +3,7 @@
 # Problem: Track aim and change depth when moving forward.
 # Approach: Update aim on down/up and depth += aim*forward distance.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 h = depth = aim = 0

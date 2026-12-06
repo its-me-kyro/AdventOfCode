@@ -3,7 +3,7 @@
 // Problem: Evaluate root expression.
 // Approach: Memoized expression DAG evaluation.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART=1;
 #include <fstream>

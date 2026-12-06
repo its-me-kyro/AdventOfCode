@@ -3,7 +3,7 @@
 # Problem: Find biodiversity of first repeated bug grid.
 # Approach: Simulate cellular rules using bitmask, detect repeat and return mask.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 1
 from pathlib import Path

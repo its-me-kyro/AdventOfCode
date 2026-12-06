@@ -3,7 +3,7 @@
 // Problem: Start a at one.
 // Approach: Repeat the interpreter with changed initial state.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const fs = require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Count samples consistent with at least three opcodes.
 // Approach: Evaluate each of 16 operation semantics on samples.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 constexpr int PART = 1;
 

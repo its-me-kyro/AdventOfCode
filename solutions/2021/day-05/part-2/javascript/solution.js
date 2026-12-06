@@ -3,7 +3,7 @@
 // Problem: Include 45-degree diagonals.
 // Approach: Step both coordinates by their signs for each segment.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const fs = require("node:fs"), points = new Map();

@@ -3,7 +3,7 @@
 # Problem: Count any overlap.
 # Approach: Check max starts <= min ends.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 PART = 2
 import re

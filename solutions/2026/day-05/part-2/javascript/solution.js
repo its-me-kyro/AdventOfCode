@@ -4,7 +4,7 @@
 // Approach: Run breadth-first search over display values 0 through 9999. Ignore transitions that would overflow and enqueue each reachable value only once.
 // Provenance: Project contribution; see contribution credit
 // Contribution credit: @its-me-kyro
-// Version: 26.6
+// Version: 26.7
 
 const { readFileSync } = require("node:fs");
 

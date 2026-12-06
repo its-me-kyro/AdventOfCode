@@ -3,7 +3,7 @@
 // Problem: Find minimum presses to satisfy joltage counters.
 // Approach: Solve nonnegative integer linear equations minimizing sum of button counts via branch-and-bound or ILP; verify exact solution.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const fs = require("fs");
 const PART = 2;

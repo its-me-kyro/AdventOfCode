@@ -3,7 +3,7 @@
 // Problem: Maximize fuel for trillion ORE.
 // Approach: Binary search monotone ore-cost function.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const part=2, rules=new Map();

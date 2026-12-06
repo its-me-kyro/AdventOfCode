@@ -1,6 +1,6 @@
 # 2022 · Day 25: Full of Hot Air
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2022/day/25

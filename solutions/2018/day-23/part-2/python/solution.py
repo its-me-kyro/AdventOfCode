@@ -3,7 +3,7 @@
 # Problem: Find point in most ranges nearest origin.
 # Approach: Branch-and-bound cubes prioritized by possible bot count, minimum origin distance and size.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 PART = 2

@@ -1,6 +1,6 @@
 # 2020 · Day 20: Jurassic Jigsaw
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/20

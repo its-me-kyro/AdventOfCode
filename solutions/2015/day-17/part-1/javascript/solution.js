@@ -3,7 +3,7 @@
 // Problem: Count container subsets totaling 150 liters.
 // Approach: Enumerate index subsets or subset-sum DP counting ways.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 'use strict';
 const fs = require('node:fs');

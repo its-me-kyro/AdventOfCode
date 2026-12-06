@@ -3,7 +3,7 @@
 // Problem: Solve humn so root children are equal.
 // Approach: Use symbolic linear/rational equations or invert operations along unique unknown path, verify equality.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART=2;
 const fs=require('node:fs'),n=new Map();

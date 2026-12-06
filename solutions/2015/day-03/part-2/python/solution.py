@@ -3,7 +3,7 @@
 # Problem: Count houses visited by Santa and Robo-Santa alternating moves.
 # Approach: Maintain two positions and one shared visited set.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 moves = Path("input.txt").read_text().strip()

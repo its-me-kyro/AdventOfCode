@@ -3,7 +3,7 @@
 # Problem: Count overlapping fabric squares.
 # Approach: Increment grid coverage for each rectangle.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 PART = 1

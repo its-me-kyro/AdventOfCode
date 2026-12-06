@@ -3,7 +3,7 @@
 # Problem: Find occupied seats at equilibrium.
 # Approach: Simulate simultaneous changes using immediate neighbors and threshold four.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

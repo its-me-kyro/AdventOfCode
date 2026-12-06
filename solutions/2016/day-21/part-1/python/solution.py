@@ -3,7 +3,7 @@
 # Problem: Scramble a password with listed operations.
 # Approach: Implement swap, rotate, reverse and move operations in order.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.6
+# Version: 26.7
 
 from argparse import ArgumentParser
 from pathlib import Path

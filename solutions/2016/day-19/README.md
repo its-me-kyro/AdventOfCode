@@ -1,6 +1,6 @@
 # 2016 · Day 19: An Elephant Named Joseph
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/19

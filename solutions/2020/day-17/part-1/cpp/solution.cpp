@@ -3,7 +3,7 @@
 // Problem: Count active cells after six 3D cycles.
 // Approach: Count sparse neighbor frequencies and apply survival/birth rules.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <bits/stdc++.h>
 using namespace std;

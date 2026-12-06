@@ -1,6 +1,6 @@
 # 2019 · Day 02: 1202 Program Alarm
 
-Release: 26.6
+Release: 26.7
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/2

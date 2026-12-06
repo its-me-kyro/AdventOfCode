@@ -3,7 +3,7 @@
 // Problem: Find minimum heat loss under straight-run limit three.
 // Approach: Dijkstra with position, direction, run length; disallow reverse and fourth straight step.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 1;
 const g=require('fs').readFileSync('input.txt','utf8').trim().split(/\r?\n/);

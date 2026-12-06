@@ -2913,5 +2913,16 @@
       "1": "Start with 0 in both the frontier and the visited set. Each breadth-first layer adds one button press. For each display in a layer, evaluate the controls for appending digits, multiplying, floor-dividing, replacing digits in the decimal display, reading its octal representation as decimal digits, or deleting the last digit. Only unseen results go into the next layer. A state previously discovered with fewer presses never needs re-expansion: every following button works the same regardless of how the state was reached. Stop after three layers and sum the visited set, including the initial zero.",
       "2": "Treat each display value from 0 through 9,999 as a vertex. Each available button is a directed edge to the value it produces, but an overflowing result is not a legal intermediate state, even if another button could later shrink it. Use a queue and a visited set, starting at zero. Enqueue only valid new values. Every state in the queue is reachable, and when it is exhausted there is no edge from a reached state to another legal unseen state. There are at most 10,000 states; each is expanded at most once, so the number of button evaluations is bounded by 10,000 times the number of controls."
     }
+  },
+  "2026-6": {
+    "story": "Storms have closed an airfield the train passes. Its staff need help untangling the wires for their new runway lighting grid.",
+    "examples": {
+      "1": "The organizer’s 3-by-3 example has light 6 in the center. Independently generated grids also verify that wire order and repeated entries do not matter.",
+      "2": "A generated 51-by-51 layout with the puzzle’s three reference coordinates places light 2026 at (35, 40), so the program prints 35,40. This is a custom test, not the organizer’s sample or a personalized answer."
+    },
+    "explanations": {
+      "1": "Read each wire in both directions and store neighbors in sets. A corner has exactly two neighbors. Start one breadth-first search from all four corners at once, assigning each light its distance to its nearest corner. For a light at (x,y) in a square with side m+1, that distance is min(x,m−x) + min(y,m−y). Both terms reach their unique maximum in the middle of an odd-sized square. Return the one light in the last BFS layer. Time and space are linear in the size of the wiring graph.",
+      "2": "Use two adjacent corners as (0,0) and (m,0), where m is the side length minus one. The wire distances a and b from those corners satisfy a = x+y and b = m−x+y, so x = (a−b+m)/2 and y = a−x. There are eight choices for which way the axes point: keep or exchange x and y, and choose a sign for each. Translate each candidate so light 1 matches its reference position. Discard candidates that disagree with either of the other two references, then apply the remaining mapping to light 2026. The program prints its coordinates with a comma between them. Two BFS runs give linear time and space."
+    }
   }
 }

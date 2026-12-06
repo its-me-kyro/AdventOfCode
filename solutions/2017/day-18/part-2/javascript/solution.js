@@ -3,7 +3,7 @@
 // Problem: Count sends by program 1 in two communicating programs.
 // Approach: Run two register machines with queues until both blocked or terminated.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 const PART = 2;
 const fs=require('node:fs');

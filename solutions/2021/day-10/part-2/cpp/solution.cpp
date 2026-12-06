@@ -3,7 +3,7 @@
 // Problem: Find median completion score for incomplete lines.
 // Approach: For uncorrupted incomplete stack, fold missing closers with score*5+value.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.6
+// Version: 26.7
 
 #include <algorithm>
 #include <fstream>
