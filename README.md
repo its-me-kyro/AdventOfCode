@@ -61,7 +61,10 @@ python -m http.server 8000
 
 ### Run a solution
 
-Download **one** implementation and put your own puzzle input in `input.txt` beside it. Open a terminal in that folder and choose the matching command:
+1. In VS Code's **Explorer**, expand `solutions/`, the year, the day, and the part you want to run. For example: `solutions/2026/day-05/part-1/`.
+2. Open the language folder, such as `javascript/`. Save your personal puzzle input as `input.txt` in that folder, next to `solution.js`. Keep the input out of the source file and do not commit it.
+3. Right-click the **language folder** in Explorer (not the solution file or the parent `part-1` folder), then choose **Open in Integrated Terminal**. This opens a terminal in the folder that contains the solution and `input.txt`.
+4. If you chose JavaScript, type `node solution.js` in that terminal and press **Enter**. For another language, use the matching command below:
 
 | Language | Command |
 | :--- | :--- |
