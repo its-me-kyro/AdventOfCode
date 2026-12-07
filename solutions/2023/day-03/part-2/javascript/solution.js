@@ -3,7 +3,7 @@
 // Problem: Sum gear ratios for stars adjacent to exactly two numbers.
 // Approach: Map each star to distinct adjacent number IDs and multiply when count two.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

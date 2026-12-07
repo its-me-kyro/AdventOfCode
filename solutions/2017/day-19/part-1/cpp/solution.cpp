@@ -3,7 +3,7 @@
 // Problem: Collect letters along diagram path.
 // Approach: Follow straight until plus junction, then choose valid perpendicular path.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 1;
 #include <cctype>

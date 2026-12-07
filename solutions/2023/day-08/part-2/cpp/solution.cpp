@@ -3,7 +3,7 @@
 // Problem: Find simultaneous Z-ending visits from A-ending nodes.
 // Approach: Detect cycles of node/instruction states, combine valid residues via CRT; LCM only if structure permits.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

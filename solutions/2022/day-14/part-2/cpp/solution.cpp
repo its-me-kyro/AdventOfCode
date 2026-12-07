@@ -3,7 +3,7 @@
 // Problem: Count sand with infinite floor.
 // Approach: Block floor at max rock y+2 and simulate until source blocked.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

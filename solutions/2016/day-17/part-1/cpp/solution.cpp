@@ -3,7 +3,7 @@
 // Problem: Find shortest route through vault doors controlled by MD5 of passcode plus path.
 // Approach: BFS on position and complete path; door state depends on path, not only coordinates.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 // MD5 routine adapted from the MIT-licensed Code Express 2015 Day 4 solution,
 // based on the digest construction in RFC 1321. Only used for this local puzzle.

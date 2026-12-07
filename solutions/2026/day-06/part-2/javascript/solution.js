@@ -4,7 +4,7 @@
 // Approach: Use distances from two neighboring corners to assign local grid coordinates. Test the eight orientations and translate to match the known positions.
 // Provenance: Project contribution; see contribution credit
 // Contribution credit: @its-me-kyro
-// Version: 26.7
+// Version: 26.8
 
 const fs = require('node:fs');
 

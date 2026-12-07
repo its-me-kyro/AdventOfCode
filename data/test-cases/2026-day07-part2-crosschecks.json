@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2026,
+    "day": 7,
+    "part": 2,
+    "input": "X is between A and B\nA is at 10,10\nB is +6,-8 from X\nU is +4,-8 from V\n",
+    "expected": "16,2",
+    "label": "Reverse midpoint and offset in a cyclic set of rules"
+  },
+  {
+    "year": 2026,
+    "day": 7,
+    "part": 2,
+    "input": "P is between X and A\nP is -3,+7 from K\nK is at 26,9\nA is at 14,8\n",
+    "expected": "32,24",
+    "label": "Two definitions of one place jointly fix the target"
+  },
+  {
+    "year": 2026,
+    "day": 7,
+    "part": 2,
+    "input": "B is at 5,-3\nX is between C and E\nC is between B and D\nD is at 8,2\nE is between B and F\nF is at 2,0\n",
+    "expected": "5,-1",
+    "label": "A midpoint at half units still produces an integer target"
+  },
+  {
+    "year": 2026,
+    "day": 7,
+    "part": 2,
+    "input": "A is at 999999999999999999999999999900,-123450000000000000000000000000\nX is between A and B\nB is +123,+500 from X\n",
+    "expected": "1000000000000000000000000000023,-123449999999999999999999999500",
+    "label": "Arbitrary-precision signed coordinates with backward deductions"
+  },
+  {
+    "year": 2026,
+    "day": 7,
+    "part": 2,
+    "input": "QER is between QEQ and QES\nQCQ is between QCP and QCR\nQEV is between QEU and QEW\nQFX is between QFW and QFY\nQBJ is between QBI and QBK\nQBY is between QBX and QBZ\nQDT is between QDS and QDU\nQDC is between QDB and QDD\nQCT is between QCS and QCU\nQDD is between QDC and QDE\nQEC is between QEB and QED\nQAA is at -200,1000\nQGR is between QGQ and QGS\nQDU is between QDT and QDV\nQEF is between QEE and QEG\nQEM is between QEL and QEN\nQAB is between QAA and QAC\nQCS is between QCR and QCT\nQAJ is between QAI and QAK\nQEX is between QEW and QEY\nQEO is between QEN and QEP\nQGW is between QGV and QGX\nQDI is between QDH and QDJ\nQGD is between QGC and QGE\nQAY is between QAX and QAZ\nQEQ is between QEP and QER\nQGQ is between QGP and QGR\nQDG is between QDF and QDH\nQBG is between QBF and QBH\nQCO is between QCN and QCP\nQEK is between QEJ and QEL\nQCF is between QCE and QCG\nQCI is between QCH and QCJ\nQBK is between QBJ and QBL\nQBX is between QBW and QBY\nQEA is between QDZ and QEB\nQBB is between QBA and QBC\nQDP is between QDO and QDQ\nQAO is between QAN and QAP\nQDJ is between QDI and QDK\nQFF is between QFE and QFG\nQFD is between QFC and QFE\nQDM is between X and QDN\nQFH is between QFG and QFI\nQDF is between QDE and QDG\nQGV is between QGU and QGW\nQCU is between QCT and QCV\nX is between QDK and QDM\nQEG is between QEF and QEH\nQDE is between QDD and QDF\nQGX is between QGW and QGY\nQBZ is between QBY and QCA\nQDA is between QCZ and QDB\nQBC is between QBB and QBD\nQBI is between QBH and QBJ\nQCX is between QCW and QCY\nQBW is between QBV and QBX\nQBL is between QBK and QBM\nQAK is between QAJ and QAL\nQCW is between QCV and QCX\nQFJ is between QFI and QFK\nQGJ is between QGI and QGK\nQDV is between QDU and QDW\nQFN is between QFM and QFO\nQCK is between QCJ and QCL\nQFV is between QFU and QFW\nQAS is between QAR and QAT\nQDW is between QDV and QDX\nQEE is between QED and QEF\nQAP is between QAO and QAQ\nQCH is between QCG and QCI\nQDN is between QDM and QDO\nQES is between QER and QET\nQBP is between QBO and QBQ\nQFQ is between QFP and QFR\nQAD is between QAC and QAE\nQAV is between QAU and QAW\nQGG is between QGF and QGH\nQAE is between QAD and QAF\nQCZ is between QCY and QDA\nQAZ is between QAY and QBA\nQAN is between QAM and QAO\nQCY is between QCX and QCZ\nQGM is between QGL and QGN\nQCB is between QCA and QCC\nQFK is between QFJ and QFL\nQCA is between QBZ and QCB\nQFC is between QFB and QFD\nQGT is between QGS and QGU\nQEJ is between QEI and QEK\nQFM is between QFL and QFN\nQEN is between QEM and QEO\nQGN is between QGM and QGO\nQDK is between QDJ and X\nQGY is at 1060,-980\nQEI is between QEH and QEJ\nQAC is between QAB and QAD\nQEP is between QEO and QEQ\nQBV is between QBU and QBW\nQBM is between QBL and QBN\nQBD is between QBC and QBE\nQEY is between QEX and QEZ\nQGB is between QGA and QGC\nQCJ is between QCI and QCK\nQFP is between QFO and QFQ\nQGE is between QGD and QGF\nQCD is between QCC and QCE\nQAX is between QAW and QAY\nQAG is between QAF and QAH\nQBF is between QBE and QBG\nQFY is between QFX and QFZ\nQAW is between QAV and QAX\nQGO is between QGN and QGP\nQFR is between QFQ and QFS\nQAF is between QAE and QAG\nQDB is between QDA and QDC\nQFO is between QFN and QFP\nQEW is between QEV and QEX\nQBS is between QBR and QBT\nQBN is between QBM and QBO\nQFU is between QFT and QFV\nQDR is between QDQ and QDS\nQBH is between QBG and QBI\nQEZ is between QEY and QFA\nQEB is between QEA and QEC\nQCN is between QCM and QCO\nQFA is between QEZ and QFB\nQEU is between QET and QEV\nQDY is between QDX and QDZ\nQBQ is between QBP and QBR\nQDS is between QDR and QDT\nQDZ is between QDY and QEA\nQFW is between QFV and QFX\nQBO is between QBN and QBP\nQFG is between QFF and QFH\nQCM is between QCL and QCN\nQFS is between QFR and QFT\nQDX is between QDW and QDY\nQBA is between QAZ and QBB\nQFI is between QFH and QFJ\nQGK is between QGJ and QGL\nQFE is between QFD and QFF\nQGS is between QGR and QGT\nQFT is between QFS and QFU\nQGU is between QGT and QGV\nQCG is between QCF and QCH\nQCE is between QCD and QCF\nQED is between QEC and QEE\nQGH is between QGG and QGI\nQET is between QES and QEU\nQFB is between QFA and QFC\nQBT is between QBS and QBU\nQDH is between QDG and QDI\nQCR is between QCQ and QCS\nQCL is between QCK and QCM\nQAR is between QAQ and QAS\nQAQ is between QAP and QAR\nQGL is between QGK and QGM\nQGC is between QGB and QGD\nQCV is between QCU and QCW\nQAL is between QAK and QAM\nQEL is between QEK and QEM\nQFZ is between QFY and QGA\nQAH is between QAG and QAI\nQGP is between QGO and QGQ\nQGF is between QGE and QGG\nQAM is between QAL and QAN\nQBE is between QBD and QBF\nQFL is between QFK and QFM\nQEH is between QEG and QEI\nQAI is between QAH and QAJ\nQCC is between QCB and QCD\nQDQ is between QDP and QDR\nQBU is between QBT and QBV\nQCP is between QCO and QCQ\nQAU is between QAT and QAV\nQAT is between QAS and QAU\nQDO is between QDN and QDP\nQGA is between QFZ and QGB\nQBR is between QBQ and QBS\nQGI is between QGH and QGJ\n",
+    "expected": "423,21",
+    "label": "Shuffled 181-point interpolation with fixed endpoints"
+  }
+]

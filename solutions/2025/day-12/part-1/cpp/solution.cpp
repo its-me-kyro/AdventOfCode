@@ -3,7 +3,7 @@
 // Problem: Count regions that can pack requested quantities of polyomino presents.
 // Approach: Generate rotations/reflections and legal placements, solve nonoverlap packing by backtracking; use area bounds and sufficient block packing where valid.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

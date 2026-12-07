@@ -1,6 +1,6 @@
 # 2015 · Day 13: Knights of the Dinner Table
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/13

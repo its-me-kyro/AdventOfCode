@@ -1,6 +1,6 @@
 # 2024 · Day 22: Monkey Market
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/22

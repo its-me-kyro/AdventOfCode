@@ -3,7 +3,7 @@
 // Problem: Include 45-degree diagonals.
 // Approach: Step both coordinates by their signs for each segment.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <algorithm>

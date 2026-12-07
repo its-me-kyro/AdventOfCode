@@ -3,7 +3,7 @@
 // Problem: Find occupied seats at equilibrium.
 // Approach: Simulate simultaneous changes using immediate neighbors and threshold four.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

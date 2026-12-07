@@ -3,7 +3,7 @@
 // Problem: Find maximum seat ID.
 // Approach: Translate F/L to zero and B/R to one, parse binary.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

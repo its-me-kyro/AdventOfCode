@@ -3,7 +3,7 @@
 // Problem: Find 3x3 square with greatest power.
 // Approach: Compute cell power and summed-area table, scan squares.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <fstream>
 #include <iostream>

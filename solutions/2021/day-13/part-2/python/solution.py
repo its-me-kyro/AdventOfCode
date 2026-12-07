@@ -3,7 +3,7 @@
 # Problem: Read final code.
 # Approach: Apply remaining folds and render set of points.
 # Provenance: third-party data from Benjamin Soyka (MIT); https://github.com/bsoyka/advent-of-code-ocr/tree/a64eb666f9ebdb2235533d96e65f77b07406775a @ a64eb666f9ebdb2235533d96e65f77b07406775a; license notice in source
-# Version: 26.7
+# Version: 26.8
 
 # Glyph data only: Benjamin Soyka, advent-of-code-ocr
 # https://github.com/bsoyka/advent-of-code-ocr/tree/a64eb666f9ebdb2235533d96e65f77b07406775a

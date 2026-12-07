@@ -3,7 +3,7 @@
 // Problem: Find least mana winning a spell battle.
 // Approach: Dijkstra over HP, mana, boss HP, effect timers and turn; apply effects and spell legality exactly.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const {readFileSync} = require('node:fs');
 const boss = Object.fromEntries(readFileSync('input.txt','utf8').trim().split(/\r?\n/).map(line => {

@@ -3,7 +3,7 @@
 // Problem: Count XMAS occurrences in eight grid directions.
 // Approach: For each starting cell check four letters along each direction within bounds.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 1;
 #include <fstream>

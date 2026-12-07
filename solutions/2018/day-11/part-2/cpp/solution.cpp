@@ -3,7 +3,7 @@
 // Problem: Find best square of any size.
 // Approach: Use constant-time rectangle sums for all sizes and positions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <fstream>
 #include <iostream>

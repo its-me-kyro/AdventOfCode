@@ -1,6 +1,6 @@
 # 2024 · Day 18: RAM Run
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/18

@@ -3,7 +3,7 @@
 // Problem: Find first four distinct consecutive characters.
 // Approach: Sliding window with frequency map; return ending index when unique count four.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART=1;
 const fs=require('node:fs');

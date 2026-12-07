@@ -3,7 +3,7 @@
 # Problem: Interpret triangles vertically in groups of three rows.
 # Approach: Transpose each three-row block and apply the triangle test.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 2

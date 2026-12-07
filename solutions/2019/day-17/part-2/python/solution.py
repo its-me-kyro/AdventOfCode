@@ -3,7 +3,7 @@
 # Problem: Collect dust after movement program.
 # Approach: Trace route, backtrack compression into main and A/B/C routines with length limits, feed VM.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 2
 from collections import defaultdict

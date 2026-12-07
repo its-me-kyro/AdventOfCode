@@ -3,7 +3,7 @@
 # Problem: Find last cart.
 # Approach: Remove both carts immediately on each collision and continue.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 

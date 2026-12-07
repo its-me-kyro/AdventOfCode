@@ -3,7 +3,7 @@
 // Problem: Track aim and change depth when moving forward.
 // Approach: Update aim on down/up and depth += aim*forward distance.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("fs");
 let h = 0, depth = 0, aim = 0;

@@ -3,7 +3,7 @@
 # Problem: Find checksum after moving individual blocks left.
 # Approach: Expand disk runs, two pointers swap rightmost file block into leftmost gap.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

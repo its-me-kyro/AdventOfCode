@@ -3,7 +3,7 @@
 // Problem: Count axis-aligned squares whose corners are trees.
 // Approach: For each top/bottom row pair, use row distance as side length and test four corners with sets.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

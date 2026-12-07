@@ -3,7 +3,7 @@
 // Problem: Compute robot travel along repeating roygbv waypoints.
 // Approach: Map each color to index and sum (next-current+6)%6 or 6, starting at red.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.7
+// Version: 26.8
 
 const fs = require('node:fs');
 const colors = 'roygbv';

@@ -3,7 +3,7 @@
 // Problem: Find smallest A reproducing program output.
 // Approach: Analyze loop's base-eight output structure; build A from suffix matches and verify full execution.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const fs=require("node:fs"), text=fs.readFileSync("input.txt","utf8");

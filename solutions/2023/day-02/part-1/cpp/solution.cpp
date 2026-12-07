@@ -3,7 +3,7 @@
 // Problem: Sum IDs of games possible with given cube limits.
 // Approach: Parse draws, compare maximum of each color to limits.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

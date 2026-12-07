@@ -1,6 +1,6 @@
 # 2026 · Day 02: Fulminating Farmland
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2026/day/2

@@ -3,7 +3,7 @@
 // Problem: Find score of first winning bingo board.
 // Approach: Mark called numbers, detect complete rows/columns, multiply unmarked sum by call.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 1;
 #include <array>

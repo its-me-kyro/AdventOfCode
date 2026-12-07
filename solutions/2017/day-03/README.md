@@ -1,6 +1,6 @@
 # 2017 · Day 03: Spiral Memory
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2017/day/3

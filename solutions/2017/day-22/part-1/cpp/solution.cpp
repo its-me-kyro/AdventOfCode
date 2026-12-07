@@ -3,7 +3,7 @@
 // Problem: Count infections in 10000 bursts.
 // Approach: Use sparse infected set, turn left/right by state, flip and move.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <array>
 #include <fstream>

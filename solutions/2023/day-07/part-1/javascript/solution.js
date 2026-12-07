@@ -3,7 +3,7 @@
 // Problem: Rank hands and sum rank times bid.
 // Approach: Classify by sorted multiplicities then compare original card ranks.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const text=require("node:fs").readFileSync("input.txt","utf8");
 const PART=1;

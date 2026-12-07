@@ -3,7 +3,7 @@
 // Problem: Find shortest after removing one unit type.
 // Approach: Filter each letter case-insensitively and rerun stack.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

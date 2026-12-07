@@ -3,7 +3,7 @@
 // Problem: Match halfway-around digit instead.
 // Approach: Use offset n/2 in the same circular comparison.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("fs");
 const s = fs.readFileSync("input.txt", "utf8").trim();

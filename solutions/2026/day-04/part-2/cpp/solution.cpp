@@ -3,7 +3,7 @@
 // Problem: Find shortest pattern compatible with concatenated barcodes.
 // Approach: Join lines then apply same residue test; accelerate by marking all conflicting index distances and rejecting their divisors.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

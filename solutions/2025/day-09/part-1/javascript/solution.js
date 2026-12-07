@@ -3,7 +3,7 @@
 // Problem: Find largest rectangle area using two red tiles as corners.
 // Approach: Try pairs and compute inclusive area (abs(dx)+1)*(abs(dy)+1).
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("fs");
 const PART = 1;

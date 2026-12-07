@@ -3,7 +3,7 @@
 # Problem: Count bugs after 200 recursive minutes.
 # Approach: Maintain sparse depth-indexed grids with cross-level adjacency and excluded center.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 2
 from pathlib import Path

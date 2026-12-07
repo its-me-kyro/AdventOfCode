@@ -3,7 +3,7 @@
 // Problem: Find index of 64th valid key.
 // Approach: Cache MD5 strings; test first triplet against matching quintuple within next 1000 hashes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 // MD5 routine adapted from the MIT-licensed Code Express 2015 Day 4 solution,
 // based on the digest construction in RFC 1321. Only used for this local puzzle.

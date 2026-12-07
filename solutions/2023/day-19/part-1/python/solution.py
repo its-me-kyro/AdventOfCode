@@ -3,7 +3,7 @@
 # Problem: Sum ratings of parts accepted by workflows.
 # Approach: Evaluate ordered conditional rules from in to A/R.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

@@ -3,7 +3,7 @@
 // Problem: Run forty steps.
 // Approach: Use same pair-count model with large integers.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('node:fs');
 const part=2;

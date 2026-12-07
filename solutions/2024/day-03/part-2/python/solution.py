@@ -3,7 +3,7 @@
 # Problem: Respect do() and don't() toggles.
 # Approach: Scan instruction tokens in order with enabled Boolean state.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 2

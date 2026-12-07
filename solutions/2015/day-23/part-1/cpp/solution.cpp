@@ -3,7 +3,7 @@
 // Problem: Run a two-register assembly program starting at zero.
 // Approach: Interpret hlf tpl inc jmp jie jio with a program counter and return b.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <cstdint>

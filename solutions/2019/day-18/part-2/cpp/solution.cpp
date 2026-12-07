@@ -3,7 +3,7 @@
 // Problem: Solve with four robots.
 // Approach: Transform center to four starts and extend state to four positions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <algorithm>

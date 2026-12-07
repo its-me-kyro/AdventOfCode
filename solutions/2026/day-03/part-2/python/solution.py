@@ -3,7 +3,7 @@
 # Problem: Count squares including rotated ones.
 # Approach: Enumerate pairs of trees as diagonals, rotate half-difference about midpoint, check integer corners and divide total by two.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 2

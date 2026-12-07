@@ -3,7 +3,7 @@
 // Problem: Derive shared encryption key.
 // Approach: Find discrete logarithm of public key base seven mod 20201227, then modular exponentiate other key.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

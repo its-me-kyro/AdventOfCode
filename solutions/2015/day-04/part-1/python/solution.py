@@ -3,7 +3,7 @@
 # Problem: Find the first integer whose MD5 digest with the secret starts with five zero hex digits.
 # Approach: Enumerate nonnegative integers in order and hash secret plus decimal index.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 """Local Advent of Code hash-prefix puzzle."""
 from hashlib import md5

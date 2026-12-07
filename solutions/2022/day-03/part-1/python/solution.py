@@ -3,7 +3,7 @@
 # Problem: Sum priority of common item between halves.
 # Approach: Intersect character sets of each half and map a–z/A–Z to 1–52.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 1

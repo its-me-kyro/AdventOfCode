@@ -3,7 +3,7 @@
 // Problem: Pass security checkpoint to obtain code.
 // Approach: Explore text adventure with VM snapshots, collect safe items, test inventory subsets at checkpoint.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <cstdint>
 #include <fstream>

@@ -1,6 +1,6 @@
 # 2015 · Day 04: The Ideal Stocking Stuffer
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/4

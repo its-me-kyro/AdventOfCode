@@ -3,7 +3,7 @@
 // Problem: Count solutions using the fewest containers.
 // Approach: Track counts by number chosen and return the first nonzero bucket.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Win game automatically.
 // Approach: Set memory zero to two; feed sign(ballX-paddleX) when input requested and track score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const part=2, source=require('fs').readFileSync('input.txt','utf8').trim().split(',').map(BigInt);

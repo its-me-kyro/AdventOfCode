@@ -3,7 +3,7 @@
 // Problem: Sum indices of correctly ordered packet pairs.
 // Approach: Recursive comparator for ints/lists, promoting int to singleton when needed.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <cctype>

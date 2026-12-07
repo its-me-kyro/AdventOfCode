@@ -3,7 +3,7 @@
 # Problem: Find largest final register after conditional updates.
 # Approach: Parse instructions, default registers to zero, execute predicates and inc/dec.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

@@ -3,7 +3,7 @@
 # Problem: Count increases of three-value sliding sums.
 # Approach: Compare value i with i-3, since other terms cancel.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 nums = [int(line) for line in Path("input.txt").read_text().splitlines() if line.strip()]

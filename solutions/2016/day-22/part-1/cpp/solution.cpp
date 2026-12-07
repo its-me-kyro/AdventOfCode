@@ -3,7 +3,7 @@
 // Problem: Count viable ordered pairs of storage nodes.
 // Approach: Compare nonzero used space to each other node's available space.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

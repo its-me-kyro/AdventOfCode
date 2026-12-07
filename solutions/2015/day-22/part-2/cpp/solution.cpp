@@ -3,7 +3,7 @@
 // Problem: Hard mode loses one HP at each player turn start.
 // Approach: Add penalty before effects and run the same shortest-path search.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

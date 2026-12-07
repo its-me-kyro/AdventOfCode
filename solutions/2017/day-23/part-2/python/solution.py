@@ -3,7 +3,7 @@
 # Problem: Find h with a=1.
 # Approach: Analyze assembly as counting composites in arithmetic progression; verify constants from input.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from math import isqrt
 from pathlib import Path

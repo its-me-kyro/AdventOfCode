@@ -3,7 +3,7 @@
 // Problem: Find shortest tour visiting all numbered points from zero.
 // Approach: BFS pairwise grid distances then subset DP or permutations.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require("node:fs");
 const grid=fs.readFileSync("input.txt","utf8").trimEnd().split(/\r?\n/);

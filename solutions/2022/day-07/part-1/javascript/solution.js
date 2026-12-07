@@ -3,7 +3,7 @@
 // Problem: Sum sizes of directories at most 100000.
 // Approach: Interpret cd/ls and accumulate file sizes into ancestors.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART=1;
 const fs=require('node:fs');

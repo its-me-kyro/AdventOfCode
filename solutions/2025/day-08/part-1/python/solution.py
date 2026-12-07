@@ -3,7 +3,7 @@
 # Problem: Connect nearest junction-box pairs and multiply three largest circuit sizes.
 # Approach: Sort all pairwise squared Euclidean distances, process first required number of pairs using union-find (including redundant pairs).
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 1

@@ -3,7 +3,7 @@
 // Problem: Find maximum height of trajectory hitting target.
 // Approach: Enumerate bounded velocities or use triangular height for negative target y.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

@@ -3,7 +3,7 @@
 // Problem: Count valid initial velocities.
 // Approach: Simulate each candidate with drag/gravity and stop when target becomes unreachable.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

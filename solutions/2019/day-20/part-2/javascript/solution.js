@@ -3,7 +3,7 @@
 // Problem: Use recursive levels.
 // Approach: BFS on position and level; inner increases, outer decreases, AA/ZZ only at zero.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const rows=require('node:fs').readFileSync('input.txt','utf8').replace(/\r/g,'').trimEnd().split('\n');

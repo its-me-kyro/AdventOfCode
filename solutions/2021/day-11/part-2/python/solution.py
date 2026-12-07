@@ -3,7 +3,7 @@
 # Problem: Find first synchronized flash.
 # Approach: Continue until flash count equals grid size.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from collections import deque
 from pathlib import Path

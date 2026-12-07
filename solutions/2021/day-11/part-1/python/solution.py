@@ -3,7 +3,7 @@
 # Problem: Count flashes in 100 steps.
 # Approach: Increment all, queue cells above nine, propagate once per cell then reset flashed cells.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from collections import deque
 from pathlib import Path

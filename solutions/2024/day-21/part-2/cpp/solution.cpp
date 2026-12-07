@@ -3,7 +3,7 @@
 // Problem: Use 25 directional robots.
 // Approach: Memoize transition cost by keypad, from/to key and depth; multiply minimal length by numeric code.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <array>
 #include <fstream>

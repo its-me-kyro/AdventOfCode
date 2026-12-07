@@ -3,7 +3,7 @@
 // Problem: Validate field formats and ranges.
 // Approach: Apply exact year, height, hair, eye and ID predicates.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

@@ -3,7 +3,7 @@
 # Problem: Find farthest room distance from regex route.
 # Approach: Parse branches using stack of start/end position sets, add undirected doors.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 1

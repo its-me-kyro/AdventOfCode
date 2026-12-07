@@ -3,7 +3,7 @@
 // Problem: Find greatest register value ever held.
 // Approach: Track running maximum during execution.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const compare = { '<': (a,b) => a < b, '>': (a,b) => a > b, '<=': (a,b) => a <= b,

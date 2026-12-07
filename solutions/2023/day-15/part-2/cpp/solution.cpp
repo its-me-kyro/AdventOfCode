@@ -3,7 +3,7 @@
 // Problem: Compute lens focusing power.
 // Approach: Maintain 256 ordered boxes; remove or update/append by label, sum indexed focal powers.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <algorithm>

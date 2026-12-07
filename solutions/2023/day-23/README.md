@@ -1,6 +1,6 @@
 # 2023 · Day 23: A Long Walk
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/23

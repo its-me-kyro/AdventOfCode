@@ -3,7 +3,7 @@
 // Problem: Find shortest path after specified bytes fall.
 // Approach: BFS from origin to target avoiding first N blocked cells.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const fs=require("node:fs");

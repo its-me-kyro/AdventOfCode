@@ -3,7 +3,7 @@
 # Problem: Start a at one.
 # Approach: Repeat the interpreter with changed initial state.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 

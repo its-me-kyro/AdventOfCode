@@ -2924,5 +2924,16 @@
       "1": "Read each wire in both directions and store neighbors in sets. A corner has exactly two neighbors. Start one breadth-first search from all four corners at once, assigning each light its distance to its nearest corner. For a light at (x,y) in a square with side m+1, that distance is min(x,m−x) + min(y,m−y). Both terms reach their unique maximum in the middle of an odd-sized square. Return the one light in the last BFS layer. Time and space are linear in the size of the wiring graph.",
       "2": "Use two adjacent corners as (0,0) and (m,0), where m is the side length minus one. The wire distances a and b from those corners satisfy a = x+y and b = m−x+y, so x = (a−b+m)/2 and y = a−x. There are eight choices for which way the axes point: keep or exchange x and y, and choose a sign for each. Translate each candidate so light 1 matches its reference position. Discard candidates that disagree with either of the other two references, then apply the remaining mapping to light 2026. The program prints its coordinates with a comma between them. Two BFS runs give linear time and space."
     }
+  },
+  "2026-7": {
+    "story": "The train stops below a volcano. The Elves need to locate a spare shovel using a set of clues about named positions.",
+    "examples": {
+      "1": "The organizer's public example gives the answer 10185,13797. The test suite also checks original examples, including a midpoint with an unrelated unknown location.",
+      "2": "In a custom test, X is halfway between a point at (10, 10) and a point 6 units east and 8 units south of X (using positive y for north). Working backward gives X=(16, 2), so the program prints 16,2. This is not an organizer sample."
+    },
+    "explanations": {
+      "1": "Translate each instruction into a linear equation. A fixed position gives one variable, an offset gives a difference, and a midpoint Z of A and B gives 2Z−A−B=0. The coefficients are the same for both axes; only their right-hand sides differ. Keep only equations connected to SHOVEL, then cancel the leading variable of each row using a saved row with the same leading variable. Put SHOVEL last in the variable order, so its pivot row contains no other unknowns. Divide both right-hand sides by that row's coefficient and print x,y.",
+      "2": "Use the same equations with X as the target. One name can occur in multiple rules, and you may have to use a midpoint or offset backward. Keeping all equations in X's component captures these independent constraints instead of letting a new rule overwrite an old one. Cross-multiplication cancels variables without rounding. After each step, divide the row and its right-hand sides by their greatest common divisor to limit number growth. The sparse representation stores only nonzero terms; worst-case elimination takes cubic arithmetic operations in the number of variables for a square system."
+    }
   }
 }

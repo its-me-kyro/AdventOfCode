@@ -3,7 +3,7 @@
 # Problem: Find first repeat of initial system.
 # Approach: Find independent axis periods and take LCM.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 import re,sys,math

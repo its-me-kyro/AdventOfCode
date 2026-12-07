@@ -3,7 +3,7 @@
 // Problem: Find longest such route.
 // Approach: Use maximum instead of minimum in the same DP.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 "use strict";
 const fs = require("node:fs");

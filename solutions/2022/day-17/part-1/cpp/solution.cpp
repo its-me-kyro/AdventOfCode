@@ -3,7 +3,7 @@
 // Problem: Find tower height after 2022 rocks.
 // Approach: Simulate falling shapes with cyclic jets and collision checks.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

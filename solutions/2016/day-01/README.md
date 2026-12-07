@@ -1,6 +1,6 @@
 # 2016 · Day 01: No Time for a Taxicab
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/1

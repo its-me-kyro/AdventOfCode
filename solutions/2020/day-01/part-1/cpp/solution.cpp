@@ -3,7 +3,7 @@
 // Problem: Find two entries totaling 2020 and multiply.
 // Approach: Scan values using complement hash set.
 // Provenance: Corrected implementation; original retained in source-original
-// Version: 26.7
+// Version: 26.8
 
 #include <fstream>
 #include <iostream>

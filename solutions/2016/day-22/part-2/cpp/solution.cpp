@@ -3,7 +3,7 @@
 // Problem: Move goal data to origin.
 // Approach: Search empty-node/goal positions when capacity invariants justify reduction; otherwise track full storage states.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

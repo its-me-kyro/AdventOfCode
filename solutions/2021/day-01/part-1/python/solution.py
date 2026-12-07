@@ -3,7 +3,7 @@
 # Problem: Count increases in depth readings.
 # Approach: Compare adjacent values.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 nums = [int(line) for line in Path("input.txt").read_text().splitlines() if line.strip()]

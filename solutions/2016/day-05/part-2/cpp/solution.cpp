@@ -3,7 +3,7 @@
 // Problem: Fill password positions specified by the sixth character.
 // Approach: Accept positions 0–7 once and take seventh character as value.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 // MD5 routine adapted from the MIT-licensed Code Express 2015 Day 4 solution,
 // based on the digest construction in RFC 1321. Only used for this local puzzle.

@@ -3,7 +3,7 @@
 // Problem: Count messages matching grammar rule zero.
 // Approach: Memoized parser returning reachable end offsets for rule and start.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

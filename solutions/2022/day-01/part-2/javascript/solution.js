@@ -3,7 +3,7 @@
 // Problem: Sum three highest totals.
 // Approach: Sort totals or keep a size-three heap.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("fs");
 const elves = fs.readFileSync("input.txt", "utf8").trim().split("\n\n")

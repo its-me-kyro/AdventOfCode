@@ -3,7 +3,7 @@
 // Problem: Partition into four groups.
 // Approach: Use total/4 and the same feasibility check.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Find smallest valid number.
 // Approach: Choose lexicographically smallest digits satisfying constraints and verify z=0.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('fs'), PART=2, R=['w','x','y','z'];
 const template=`inp w

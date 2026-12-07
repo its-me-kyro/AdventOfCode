@@ -3,7 +3,7 @@
 // Problem: Count outputs with unique segment counts.
 // Approach: Count lengths 2,3,4,7.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const fs=require("node:fs");

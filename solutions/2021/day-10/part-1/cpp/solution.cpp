@@ -3,7 +3,7 @@
 // Problem: Sum scores of corrupted bracket lines.
 // Approach: Use stack, detect first mismatching closer.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <fstream>

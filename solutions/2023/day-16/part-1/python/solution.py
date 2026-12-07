@@ -3,7 +3,7 @@
 # Problem: Count energized cells from starting beam.
 # Approach: Traverse states (cell,direction), split/reflect per tile, stop repeats.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

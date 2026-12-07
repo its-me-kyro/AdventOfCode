@@ -3,7 +3,7 @@
 // Problem: Sum points from matching numbers.
 // Approach: Intersect winning/owned sets; score 2^(matches-1) for positive matches.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const text=require("node:fs").readFileSync("input.txt","utf8");
 const PART=1;

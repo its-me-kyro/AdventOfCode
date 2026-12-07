@@ -1,6 +1,6 @@
 # 2024 · Day 08: Resonant Collinearity
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/8

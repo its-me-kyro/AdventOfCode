@@ -4,7 +4,7 @@
 # Approach: Find the four degree-two corners and use multi-source breadth-first search. The center is the only vertex farthest from its nearest corner.
 # Provenance: Project contribution; see contribution credit
 # Contribution credit: @its-me-kyro
-# Version: 26.7
+# Version: 26.8
 
 from collections import deque
 from pathlib import Path

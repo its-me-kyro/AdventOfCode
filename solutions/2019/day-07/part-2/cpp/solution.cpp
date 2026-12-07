@@ -3,7 +3,7 @@
 // Problem: Maximize feedback loop signal.
 // Approach: Use resumable VMs with queues, permute phases 5–9 until final halt.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

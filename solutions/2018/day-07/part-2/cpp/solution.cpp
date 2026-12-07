@@ -3,7 +3,7 @@
 // Problem: Find completion time with multiple workers and letter-based durations.
 // Approach: Simulate completion events, releasing dependencies and assigning ready tasks.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

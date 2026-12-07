@@ -3,7 +3,7 @@
 // Problem: Sum group counts of any yes answer.
 // Approach: Union character sets within each group.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

@@ -3,7 +3,7 @@
 # Problem: Find first round with no movement.
 # Approach: Continue same simulation until no elf changes position.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART=2
 from pathlib import Path

@@ -3,7 +3,7 @@
 // Problem: Find population after 256 days.
 // Approach: Run same constant-size bucket model longer.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const fs = require("node:fs");

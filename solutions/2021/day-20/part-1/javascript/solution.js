@@ -3,7 +3,7 @@
 // Problem: Count lit pixels after two enhancements.
 // Approach: Track finite region plus infinite background bit, use 9-bit lookup and update background.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

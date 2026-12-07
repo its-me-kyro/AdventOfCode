@@ -3,7 +3,7 @@
 # Problem: Find intersection with smallest combined steps.
 # Approach: Store first visit step for each wire and minimize summed steps.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 2

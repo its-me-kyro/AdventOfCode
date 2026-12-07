@@ -3,7 +3,7 @@
 // Problem: Count lit bulbs after rectangle commands.
 // Approach: Apply on/off/toggle to a 1000 by 1000 Boolean grid.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 "use strict";
 const fs = require("node:fs");

@@ -3,7 +3,7 @@
 # Problem: Find maximum distance after 2503 seconds.
 # Approach: Compute full fly/rest cycles plus remaining flying seconds.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 import re

@@ -3,7 +3,7 @@
 // Problem: Count allowed 32-bit addresses.
 // Approach: Subtract merged inclusive interval lengths from 2^32.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <cstdint>

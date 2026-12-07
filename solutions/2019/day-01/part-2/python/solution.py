@@ -3,7 +3,7 @@
 # Problem: Include fuel's own fuel.
 # Approach: Repeat formula until nonpositive and accumulate positive values.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 def total(mass: int) -> int:

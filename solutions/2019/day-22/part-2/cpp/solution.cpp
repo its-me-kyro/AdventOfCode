@@ -3,7 +3,7 @@
 // Problem: Find card at position 2020 after many shuffles.
 // Approach: Exponentiate affine transform via binary composition and invert modulo large prime.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <cstdint>

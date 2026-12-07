@@ -3,7 +3,7 @@
 // Problem: Count paths from you to out.
 // Approach: Memoized DFS on directed acyclic graph with out returning one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

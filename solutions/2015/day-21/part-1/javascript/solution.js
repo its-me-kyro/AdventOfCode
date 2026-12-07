@@ -3,7 +3,7 @@
 // Problem: Find cheapest equipment set defeating boss.
 // Approach: Enumerate legal gear and compare turns to kill using max(1, attack-defense).
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const {readFileSync} = require('node:fs');
 const boss = Object.fromEntries(readFileSync('input.txt','utf8').trim().split(/\r?\n/).map(line => {

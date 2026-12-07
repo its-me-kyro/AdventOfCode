@@ -3,7 +3,7 @@
 # Problem: Find earliest arrival through moving hazards.
 # Approach: Precompute blocked sets modulo lcm(interior width,height); BFS on location and time phase including wait.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART=1
 from pathlib import Path

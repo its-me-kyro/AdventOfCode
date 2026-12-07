@@ -3,7 +3,7 @@
 // Problem: Reject anagram duplicates.
 // Approach: Canonicalize each word by sorted letters before set comparison.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <algorithm>

@@ -3,7 +3,7 @@
 // Problem: Find shortest route visiting every location exactly once.
 // Approach: Enumerate permutations or use subset DP keyed by visited set and last city.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 "use strict";
 const fs = require("node:fs");

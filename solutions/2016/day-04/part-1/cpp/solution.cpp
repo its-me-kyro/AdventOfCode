@@ -3,7 +3,7 @@
 // Problem: Sum sector IDs of real rooms.
 // Approach: Sort letter frequencies descending then alphabetically; compare checksum.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

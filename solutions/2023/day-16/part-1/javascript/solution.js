@@ -3,7 +3,7 @@
 // Problem: Count energized cells from starting beam.
 // Approach: Traverse states (cell,direction), split/reflect per tile, stop repeats.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const g=require('fs').readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/);

@@ -4,7 +4,7 @@
 // Approach: Track newly discovered values one press at a time. Apply every button to each current value and add each display value only once.
 // Provenance: Project contribution; see contribution credit
 // Contribution credit: @its-me-kyro
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

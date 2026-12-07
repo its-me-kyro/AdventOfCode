@@ -1,6 +1,6 @@
 # 2022 · Day 04: Camp Cleanup
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2022/day/4

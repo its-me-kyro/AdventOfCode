@@ -1,6 +1,6 @@
 # 2024 · Day 03: Mull It Over
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/3

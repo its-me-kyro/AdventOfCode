@@ -3,7 +3,7 @@
 // Problem: Find minimum risk path.
 // Approach: Dijkstra on grid with entering-cell cost, exclude start risk.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs = require('fs');
 const PART = 1;

@@ -3,7 +3,7 @@
 // Problem: Find three entries totaling 2020.
 // Approach: Fix one value and run two-sum on remaining values.
 // Provenance: Corrected implementation; original retained in source-original
-// Version: 26.7
+// Version: 26.8
 
 const fs = require('node:fs');
 const nums = fs.readFileSync('input.txt','utf8').trim().split(/\s+/).map(Number);

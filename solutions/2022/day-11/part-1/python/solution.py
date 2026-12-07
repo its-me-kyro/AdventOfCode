@@ -3,7 +3,7 @@
 # Problem: Find product of top two inspection counts after 20 rounds.
 # Approach: Simulate item queues, operation and divide-by-three relief, then route by divisibility.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from collections import deque
 import argparse

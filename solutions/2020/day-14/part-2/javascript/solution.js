@@ -3,7 +3,7 @@
 // Problem: Apply floating mask to addresses.
 // Approach: Expand floating bits into addresses; overwrite values and sum final memory.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

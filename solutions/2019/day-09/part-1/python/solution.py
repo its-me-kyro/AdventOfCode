@@ -3,7 +3,7 @@
 # Problem: Run relative-base Intcode with input one.
 # Approach: Implement sparse memory, relative mode and base adjustment opcode 9.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from collections import defaultdict, deque
 from itertools import permutations

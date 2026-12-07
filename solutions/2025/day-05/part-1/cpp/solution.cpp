@@ -3,7 +3,7 @@
 // Problem: Count available ingredient IDs falling in fresh ranges.
 // Approach: Merge inclusive intervals and check each queried ID.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

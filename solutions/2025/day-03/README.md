@@ -1,6 +1,6 @@
 # 2025 · Day 03: Lobby
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2025/day/3

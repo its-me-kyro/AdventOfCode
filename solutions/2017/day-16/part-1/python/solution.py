@@ -3,7 +3,7 @@
 # Problem: Dance once using spin, exchange and partner moves.
 # Approach: Represent arrangement as list and apply instructions.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

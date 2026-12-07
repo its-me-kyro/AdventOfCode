@@ -3,7 +3,7 @@
 # Problem: Evaluate column-oriented arithmetic problems and sum results.
 # Approach: Parse vertically aligned numbers and operator row by whitespace-separated problem columns.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 1

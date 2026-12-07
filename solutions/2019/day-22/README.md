@@ -1,6 +1,6 @@
 # 2019 · Day 22: Slam Shuffle
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/22

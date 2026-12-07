@@ -3,7 +3,7 @@
 // Problem: Find smallest a that outputs alternating zero and one indefinitely.
 // Approach: Interpret assembunny including out; reject wrong output and detect repeated machine state with alternating phase.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("node:fs");
 const source=fs.readFileSync("input.txt","utf8").trim().split(/\r?\n/)

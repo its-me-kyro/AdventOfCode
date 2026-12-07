@@ -3,7 +3,7 @@
 // Problem: Find guard/minute with highest frequency overall.
 // Approach: Take maximum entry across all histograms.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

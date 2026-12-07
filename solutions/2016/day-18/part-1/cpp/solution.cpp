@@ -3,7 +3,7 @@
 // Problem: Count safe tiles in 40 rows.
 // Approach: Next traps occur when left and right differ; treat boundaries as safe.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <cstdint>

@@ -3,7 +3,7 @@
 // Problem: Multiply geodes of first three blueprints at 32 minutes.
 // Approach: Reuse optimized branch-and-bound at longer horizon.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

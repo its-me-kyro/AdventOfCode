@@ -3,7 +3,7 @@
 # Problem: Compute final password walking flat map.
 # Approach: Parse turns/steps, wrap across nonvoid row/column extents, stop at walls.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART=1
 from pathlib import Path

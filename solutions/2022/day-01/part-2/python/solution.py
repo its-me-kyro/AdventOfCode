@@ -3,7 +3,7 @@
 # Problem: Sum three highest totals.
 # Approach: Sort totals or keep a size-three heap.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 blocks = Path("input.txt").read_text().strip().split("\n\n")

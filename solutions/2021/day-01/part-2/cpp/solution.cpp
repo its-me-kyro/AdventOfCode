@@ -3,7 +3,7 @@
 // Problem: Count increases of three-value sliding sums.
 // Approach: Compare value i with i-3, since other terms cancel.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

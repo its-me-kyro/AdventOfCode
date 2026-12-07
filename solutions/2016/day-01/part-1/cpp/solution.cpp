@@ -3,7 +3,7 @@
 // Problem: Compute final Manhattan distance after turns and moves.
 // Approach: Update heading modulo four, then add vector times distance.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

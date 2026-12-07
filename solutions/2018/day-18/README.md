@@ -1,6 +1,6 @@
 # 2018 · Day 18: Settlers of The North Pole
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/18

@@ -3,7 +3,7 @@
 // Problem: Use recursive rules 8 and 11.
 // Approach: Use bounded-by-message-length chart parsing or recursive matching with progress.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

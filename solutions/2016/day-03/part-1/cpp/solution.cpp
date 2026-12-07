@@ -3,7 +3,7 @@
 // Problem: Count valid horizontal triangles.
 // Approach: Sort each triple and check smallest two sum greater than largest.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

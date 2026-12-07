@@ -3,7 +3,7 @@
 // Problem: Count all possible constructions.
 // Approach: Sum DP counts for each matching prefix rather than Boolean reachability.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const fs=require("node:fs");

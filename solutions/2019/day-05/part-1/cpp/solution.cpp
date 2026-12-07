@@ -3,7 +3,7 @@
 // Problem: Run diagnostic Intcode with input one.
 // Approach: Implement parameter modes, input and output in VM.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

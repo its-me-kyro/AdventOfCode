@@ -3,7 +3,7 @@
 # Problem: Find shortest route collecting all keys.
 # Approach: Precompute reachable key paths with door requirements, Dijkstra on positions and key bitmask.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from collections import deque

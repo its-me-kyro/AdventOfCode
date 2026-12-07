@@ -3,7 +3,7 @@
 # Problem: Award each second's leaders a point.
 # Approach: Simulate times, award all tied leaders, and take maximum score.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 import re

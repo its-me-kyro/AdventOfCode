@@ -3,7 +3,7 @@
 // Problem: Move goal data to origin.
 // Approach: Search empty-node/goal positions when capacity invariants justify reduction; otherwise track full storage states.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("node:fs");
 const nodes = [...fs.readFileSync("input.txt", "utf8").matchAll(

@@ -3,7 +3,7 @@
 // Problem: Solve expanded rooms of depth four.
 // Approach: Use same state search with added rows and optional admissible heuristic.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <array>
 #include <cstdlib>

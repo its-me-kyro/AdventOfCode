@@ -3,7 +3,7 @@
 # Problem: Find unique uncovered coordinate in bounded region.
 # Approach: Intersect radius+1 perimeter lines and boundary edges, validate candidates against every sensor.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 import re, argparse

@@ -3,7 +3,7 @@
 // Problem: Sum valid mul(a,b) operations in corrupted text.
 // Approach: Regex match exact syntax with 1–3 digit operands and multiply.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

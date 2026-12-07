@@ -3,7 +3,7 @@
 # Problem: Count panels painted by Intcode robot.
 # Approach: Feed current panel color, consume paint/turn output pairs, track visited panels.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 # Glyph data only: Benjamin Soyka, advent-of-code-ocr
 # https://github.com/bsoyka/advent-of-code-ocr/tree/a64eb666f9ebdb2235533d96e65f77b07406775a

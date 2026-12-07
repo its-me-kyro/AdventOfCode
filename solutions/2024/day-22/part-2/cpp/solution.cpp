@@ -3,7 +3,7 @@
 // Problem: Find four-change sequence maximizing bananas.
 // Approach: Track price differences, add each buyer's first occurrence sale price per four-tuple, maximize totals.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <cstdint>

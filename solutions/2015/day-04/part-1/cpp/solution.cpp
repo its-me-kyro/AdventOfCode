@@ -3,7 +3,7 @@
 // Problem: Find the first integer whose MD5 digest with the secret starts with five zero hex digits.
 // Approach: Enumerate nonnegative integers in order and hash secret plus decimal index.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 // Standalone MD5 for the local puzzle, based on the RFC 1321 algorithm.
 #include <array>

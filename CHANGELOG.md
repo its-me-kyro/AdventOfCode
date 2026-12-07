@@ -1,5 +1,9 @@
 # Changelog
 
+## 26.8 — 2026-12-07
+
+- Added both parts of 2026 Day 7, Lava Flows, in Python, JavaScript, and C++, with independent explanations and reproducible fixtures.
+
 ## 26.7 — 2026-12-06
 
 - Added both parts of 2026 Day 6, Obscured Airfield, in Python, JavaScript and C++, with a walkthrough and reproducible examples.

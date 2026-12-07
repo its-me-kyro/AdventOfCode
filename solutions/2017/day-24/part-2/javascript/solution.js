@@ -3,7 +3,7 @@
 // Problem: Find strongest among longest bridges.
 // Approach: Compare (length,strength) lexicographically during DFS.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('node:fs');
 const PART = 2;

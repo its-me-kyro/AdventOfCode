@@ -3,7 +3,7 @@
 // Problem: Count trees on slope right 3 down 1.
 // Approach: Walk rows with column modulo width.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <bits/stdc++.h>
 using namespace std;

@@ -1,6 +1,6 @@
 # 2016 · Day 15: Timing is Everything
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/15

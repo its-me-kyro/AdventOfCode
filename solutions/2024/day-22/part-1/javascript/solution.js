@@ -3,7 +3,7 @@
 // Problem: Sum 2000th secret numbers.
 // Approach: Apply XOR/multiply/divide stages modulo 2^24 repeatedly.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('node:fs');
 const PART=1, flag=process.argv.indexOf('--rounds');

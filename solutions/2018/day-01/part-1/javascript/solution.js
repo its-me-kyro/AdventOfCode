@@ -3,7 +3,7 @@
 // Problem: Sum frequency changes.
 // Approach: Sum signed integers.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.7
+// Version: 26.8
 
 const fs = require("fs");
 const nums = fs.readFileSync("input.txt", "utf8").trim().split("\n").map(Number);

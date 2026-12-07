@@ -3,7 +3,7 @@
 // Problem: Find magnitude of sum of nested pair numbers.
 // Approach: Represent leaves with depth; add by increasing depth, repeatedly explode leftmost deep pair then split, reduce magnitude.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('fs');
 const PART=1;

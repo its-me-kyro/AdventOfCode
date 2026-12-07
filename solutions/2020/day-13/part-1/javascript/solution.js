@@ -3,7 +3,7 @@
 // Problem: Find earliest bus and wait product.
 // Approach: Compute wait=(-timestamp) mod bus ID and minimize.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

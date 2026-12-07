@@ -3,7 +3,7 @@
 # Problem: Find first packet sent to address 255.
 # Approach: Schedule 50 resumable VMs and deliver output triples to queues.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

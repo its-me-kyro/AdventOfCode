@@ -3,7 +3,7 @@
 // Problem: Count dots after first fold.
 // Approach: Reflect points beyond fold coordinate and deduplicate.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const fs=require('node:fs');
 const part=1, glyphs={};

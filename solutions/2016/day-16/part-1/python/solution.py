@@ -3,7 +3,7 @@
 # Problem: Generate disk data and checksum for size 272.
 # Approach: Expand with reverse complemented suffix; trim and reduce equal bit pairs until odd length.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 import argparse

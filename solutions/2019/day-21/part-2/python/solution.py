@@ -3,7 +3,7 @@
 # Problem: Handle longer terrain with RUN.
 # Approach: Add continuation condition E or H to avoid dead-end landings, translate to instructions.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 2
 from collections import defaultdict

@@ -3,7 +3,7 @@
 # Problem: Find maximum two-digit joltage from each battery bank in order.
 # Approach: Choose largest possible first digit with at least one following digit; choose max suffix digit.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 PART = 1

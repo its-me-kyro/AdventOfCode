@@ -3,7 +3,7 @@
 // Problem: Count uncanceled garbage characters.
 // Approach: Increment count only inside garbage excluding terminators and canceled characters.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 constexpr int PART = 2;
 #include <fstream>

@@ -3,7 +3,7 @@
 // Problem: Select twelve ordered digits instead.
 // Approach: Greedy choose largest available digit within window leaving enough digits for remaining selections; earliest ties preserve options.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

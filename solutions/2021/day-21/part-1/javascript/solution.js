@@ -3,7 +3,7 @@
 // Problem: Find losing score times rolls of deterministic game.
 // Approach: Simulate cyclic die and board positions until score reaches 1000.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const fs = require('node:fs');

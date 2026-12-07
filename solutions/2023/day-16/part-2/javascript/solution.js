@@ -3,7 +3,7 @@
 // Problem: Maximize energized count over boundary starts.
 // Approach: Run traversal from all inward-facing border entries.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const g=require('fs').readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/);

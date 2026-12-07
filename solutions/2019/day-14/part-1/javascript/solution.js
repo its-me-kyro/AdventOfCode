@@ -3,7 +3,7 @@
 // Problem: Find ORE for one FUEL.
 // Approach: Expand chemical demand using ceil batches and surplus inventory until only ORE remains.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 'use strict';
 const part=1, rules=new Map();

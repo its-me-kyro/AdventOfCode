@@ -3,7 +3,7 @@
 // Problem: Find maximum universe wins with quantum dice.
 // Approach: Memoized recursion on positions/scores/turn, weight sums of three dice by multiplicity.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

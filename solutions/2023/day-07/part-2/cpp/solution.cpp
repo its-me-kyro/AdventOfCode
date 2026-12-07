@@ -3,7 +3,7 @@
 // Problem: Treat J as joker for category and lowest rank for tie breaks.
 // Approach: Add joker count to largest other group (all jokers special) then classify.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 #include <algorithm>
 #include <array>

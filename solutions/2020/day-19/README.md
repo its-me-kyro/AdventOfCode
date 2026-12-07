@@ -1,6 +1,6 @@
 # 2020 · Day 19: Monster Messages
 
-Release: 26.7
+Release: 26.8
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/19

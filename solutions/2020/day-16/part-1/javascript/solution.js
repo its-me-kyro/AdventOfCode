@@ -3,7 +3,7 @@
 // Problem: Sum invalid values in nearby tickets.
 // Approach: Parse ranges and reject numbers matching no field.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

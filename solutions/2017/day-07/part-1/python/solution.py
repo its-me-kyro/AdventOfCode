@@ -3,7 +3,7 @@
 # Problem: Identify root of weighted tree.
 # Approach: Subtract all children from set of node names.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.7
+# Version: 26.8
 
 PART = 1
 from pathlib import Path

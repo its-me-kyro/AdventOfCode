@@ -3,7 +3,7 @@
 // Problem: Require six leading zero hex digits.
 // Approach: Repeat the same search with the stricter prefix.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 // Standalone MD5 for the local puzzle, based on the RFC 1321 algorithm.
 #include <array>

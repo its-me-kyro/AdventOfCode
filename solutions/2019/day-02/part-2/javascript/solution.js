@@ -3,7 +3,7 @@
 // Problem: Find noun/verb producing target output.
 // Approach: Enumerate 0–99 pairs on fresh memory, return 100*noun+verb.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.7
+// Version: 26.8
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

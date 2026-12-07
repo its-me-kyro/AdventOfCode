@@ -3,7 +3,7 @@
 # Problem: Compute Santa's final floor from parentheses.
 # Approach: Sum +1 for opening and -1 for closing.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 data = Path("input.txt").read_text().strip()

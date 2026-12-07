@@ -3,7 +3,7 @@
 # Problem: Sum circular digits matching their successor.
 # Approach: Compare each digit to index (i+1)%n.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.7
+# Version: 26.8
 
 from pathlib import Path
 s = Path("input.txt").read_text().strip()
