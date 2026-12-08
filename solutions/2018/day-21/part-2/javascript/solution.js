@@ -3,7 +3,7 @@
 // Problem: Find initial r0 giving longest run before halt.
 // Approach: Collect comparison values until repeat; return last unique, optimizing verified loops.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 2;
 const text=require('node:fs').readFileSync('input.txt','utf8');

@@ -1,6 +1,6 @@
 # 2016 · Day 04: Security Through Obscurity
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/4

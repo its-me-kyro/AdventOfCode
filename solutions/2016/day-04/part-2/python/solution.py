@@ -3,7 +3,7 @@
 # Problem: Find North Pole storage sector.
 # Approach: Caesar-shift letters by sector ID modulo 26 and search decrypted names.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from collections import Counter
 from pathlib import Path

@@ -4,7 +4,7 @@
 // Approach: Write each clue as a linear equation and use sparse elimination on the equations connected to SHOVEL.
 // Provenance: Project contribution; see contribution credit
 // Contribution credit: @its-me-kyro
-// Version: 26.8
+// Version: 26.9
 
 "use strict";
 

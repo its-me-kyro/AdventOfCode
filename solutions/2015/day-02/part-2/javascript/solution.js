@@ -3,7 +3,7 @@
 // Problem: Calculate ribbon and bow lengths.
 // Approach: Sort dimensions; add twice the two smallest plus volume.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 let total = 0;

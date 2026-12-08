@@ -3,7 +3,7 @@
 # Problem: Find largest clique and output sorted names.
 # Approach: Use Bron-Kerbosch with pivoting and branch-and-bound.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 

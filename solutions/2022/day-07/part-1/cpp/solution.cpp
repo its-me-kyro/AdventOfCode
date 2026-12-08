@@ -3,7 +3,7 @@
 // Problem: Sum sizes of directories at most 100000.
 // Approach: Interpret cd/ls and accumulate file sizes into ancestors.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART=1;
 #include <fstream>

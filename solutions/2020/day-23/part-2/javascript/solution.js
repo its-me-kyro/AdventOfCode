@@ -3,7 +3,7 @@
 // Problem: Use million cups and ten million moves.
 // Approach: Use same O(1) successor updates and multiply two successors of one.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 2;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

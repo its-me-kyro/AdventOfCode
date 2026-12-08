@@ -3,7 +3,7 @@
 # Problem: Match halfway-around digit instead.
 # Approach: Use offset n/2 in the same circular comparison.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 s = Path("input.txt").read_text().strip()

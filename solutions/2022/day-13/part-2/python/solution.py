@@ -3,7 +3,7 @@
 # Problem: Find product of divider packet indices after sorting.
 # Approach: Sort all packets with same comparator and locate inserted dividers by identity.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from functools import cmp_to_key
 from pathlib import Path

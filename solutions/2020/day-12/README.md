@@ -1,6 +1,6 @@
 # 2020 · Day 12: Rain Risk
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/12

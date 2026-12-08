@@ -1,6 +1,6 @@
 # 2022 · Day 15: Beacon Exclusion Zone
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2022/day/15

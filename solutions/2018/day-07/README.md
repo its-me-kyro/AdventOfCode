@@ -1,6 +1,6 @@
 # 2018 · Day 07: The Sum of Its Parts
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/7

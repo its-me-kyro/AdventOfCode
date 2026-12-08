@@ -8,9 +8,9 @@
   A train-themed, offline-first Advent of Code study archive maintained by <strong>Kyro</strong>.
 </p>
 <p align="center">
-  <a href="./version.json"><img alt="Version 26.8" src="https://img.shields.io/badge/release-v26.8-F0B35A?style=for-the-badge"></a>
-  <a href="./VALIDATION.md"><img alt="527 of 527 computational parts covered" src="https://img.shields.io/badge/parts-527%2F527-21745D?style=for-the-badge"></a>
-  <a href="./VALIDATION.md"><img alt="6,540 fixture runs passed for v26.8" src="https://img.shields.io/badge/fixture_runs-6%2C540_passed-21745D?style=for-the-badge"></a>
+  <a href="./version.json"><img alt="Version 26.9" src="https://img.shields.io/badge/release-v26.9-F0B35A?style=for-the-badge"></a>
+  <a href="./VALIDATION.md"><img alt="529 of 529 computational parts covered" src="https://img.shields.io/badge/parts-529%2F529-21745D?style=for-the-badge"></a>
+  <a href="./VALIDATION.md"><img alt="6,570 fixture runs passed for v26.9" src="https://img.shields.io/badge/fixture_runs-6%2C570_passed-21745D?style=for-the-badge"></a>
   <a href="./LICENSE"><img alt="Project license: MIT" src="https://img.shields.io/badge/project_license-MIT-7957C7?style=for-the-badge"></a>
 </p>
 <p align="center">
@@ -31,12 +31,12 @@
 
 ## What's in the archive
 
-| v26.8 · puzzle snapshot through December 7, 2026 | Coverage |
+| v26.9 · puzzle snapshot through December 8, 2026 | Coverage |
 | :--- | :--- |
-| Puzzle days | **269**, from 2015 through [2026 Day 7](https://adventofcode.com/2026/day/7) |
-| Computational parts | **527**, each with Python, JavaScript, and C++ |
+| Puzzle days | **270**, from 2015 through [2026 Day 8](https://adventofcode.com/2026/day/8) |
+| Computational parts | **529**, each with Python, JavaScript, and C++ |
 | Preserved extra implementations | **30** across Java, Rust, and TypeScript |
-| Runtime verification | **1,611** source files, **6,540** passing example and edge-case runs |
+| Runtime verification | **1,617** source files, **6,570** passing example and edge-case runs |
 
 - **Explore the archive:** Browse the railway timeline, search by topic, or switch between light and dark themes.
 - **Learn the approach:** Each puzzle links to its original story and includes an independent summary, plain-language problem explanation, and tested examples.
@@ -109,7 +109,7 @@ On Windows, use `py` if that is your Python launcher. For C++, name the output `
 
 ## Verification
 
-The badges reflect the **v26.8 release**, not a live CI workflow. Every shipped implementation passed its recorded fixtures, and the site was checked in Chromium for code copying, source downloads, all puzzle pages, mobile layout, and single-year, selected-year, and all-year ZIPs. See [VALIDATION.md](./VALIDATION.md) for the results.
+The badges reflect the **v26.9 release**, not a live CI workflow. Every shipped implementation passed its recorded fixtures, and the site was checked in Chromium for code copying, source downloads, all puzzle pages, mobile layout, and single-year, selected-year, and all-year ZIPs. See [VALIDATION.md](./VALIDATION.md) for the results.
 
 To rebuild and check a changed version, install Node.js 24, Python 3, and a C++17 compiler. For a strict run covering the preserved extra languages, also install Java and Rust:
 
@@ -137,7 +137,7 @@ The repository includes issue forms, a pull request checklist, validation on pus
 
 ## Contributors
 
-**Kyro** maintains the project. **Christmas Code Express Core** is the group credit for the founding archive. New contributions are credited by puzzle, part, and language. Both parts of [2026 Day 5](https://adventofcode.com/2026/day/5), [Day 6](https://adventofcode.com/2026/day/6), and [Day 7](https://adventofcode.com/2026/day/7) credit [@its-me-kyro](https://github.com/its-me-kyro) in all three languages. Open **Credits** on the site to see the complete breakdown, or read [CONTRIBUTORS.md](./CONTRIBUTORS.md) to add your name in the same PR as your contribution.
+**Kyro** maintains the project. **Christmas Code Express Core** is the group credit for the founding archive. New contributions are credited by puzzle, part, and language. Both parts of [2026 Day 5](https://adventofcode.com/2026/day/5), [Day 6](https://adventofcode.com/2026/day/6), [Day 7](https://adventofcode.com/2026/day/7), and [Day 8](https://adventofcode.com/2026/day/8) credit [@its-me-kyro](https://github.com/its-me-kyro) in all three languages. Open **Credits** on the site to see the complete breakdown, or read [CONTRIBUTORS.md](./CONTRIBUTORS.md) to add your name in the same PR as your contribution.
 
 New to GitHub? The [step-by-step contribution guide](./CONTRIBUTING.md) covers your first fork, code change, test, and pull request. Bug reports, clearer explanations, and tested fixes are welcome.
 

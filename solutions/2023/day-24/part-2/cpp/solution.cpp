@@ -3,7 +3,7 @@
 // Problem: Find rock trajectory intersecting all hailstones.
 // Approach: Subtract cross-product equations for pairs to linearize six unknowns; solve exactly and verify all times.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <array>

@@ -3,7 +3,7 @@
 // Problem: Respect do() and don't() toggles.
 // Approach: Scan instruction tokens in order with enabled Boolean state.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

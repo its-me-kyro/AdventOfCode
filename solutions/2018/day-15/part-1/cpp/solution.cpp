@@ -3,7 +3,7 @@
 // Problem: Compute battle outcome.
 // Approach: Simulate rounds in reading order; BFS move by distance and reading-order ties; attack lowest HP with ties.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 

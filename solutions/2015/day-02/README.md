@@ -1,6 +1,6 @@
 # 2015 · Day 02: I Was Told There Would Be No Math
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/2

@@ -3,7 +3,7 @@
 # Problem: Use four node states for 10 million bursts.
 # Approach: Cycle clean/weakened/infected/flagged with state-specific turn and count transitions to infected.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 import argparse
 from pathlib import Path

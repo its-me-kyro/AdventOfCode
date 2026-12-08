@@ -3,7 +3,7 @@
 // Problem: Use recursive levels.
 // Approach: BFS on position and level; inner increases, outer decreases, AA/ZZ only at zero.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 2;
 #include <algorithm>

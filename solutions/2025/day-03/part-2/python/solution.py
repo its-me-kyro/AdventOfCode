@@ -3,7 +3,7 @@
 # Problem: Select twelve ordered digits instead.
 # Approach: Greedy choose largest available digit within window leaving enough digits for remaining selections; earliest ties preserve options.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 PART = 2

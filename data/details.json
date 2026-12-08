@@ -2935,5 +2935,16 @@
       "1": "Translate each instruction into a linear equation. A fixed position gives one variable, an offset gives a difference, and a midpoint Z of A and B gives 2Z−A−B=0. The coefficients are the same for both axes; only their right-hand sides differ. Keep only equations connected to SHOVEL, then cancel the leading variable of each row using a saved row with the same leading variable. Put SHOVEL last in the variable order, so its pivot row contains no other unknowns. Divide both right-hand sides by that row's coefficient and print x,y.",
       "2": "Use the same equations with X as the target. One name can occur in multiple rules, and you may have to use a midpoint or offset backward. Keeping all equations in X's component captures these independent constraints instead of letting a new rule overwrite an old one. Cross-multiplication cancels variables without rounding. After each step, divide the row and its right-hand sides by their greatest common divisor to limit number growth. The sparse representation stores only nonzero terms; worst-case elimination takes cubic arithmetic operations in the number of variables for a square system."
     }
+  },
+  "2026-8": {
+    "story": "The train stops at a mountain pass. To enter an underground science facility, the Elves need a password generated from a short seed.",
+    "examples": {
+      "1": "The organizer’s example gives dceacbed for the seed abcde, starting at position 60 and reading eight letters. Independently expanded strings also check the first letter and append boundaries.",
+      "2": "For a custom check, any eight-letter segment generated from the uniform seed qqq is qqqqqqqq, even after the position shift. Nonuniform seeds and positions at very large append boundaries are also tested."
+    },
+    "explanations": {
+      "1": "Number the letters from zero internally. Step n appends n letters, so the number of added letters after that step is T(n)=n(n+1)/2. For an index past the seed, subtract the seed length and locate the first triangular number strictly above the result. The offset within that step is the difference from T(n−1). Because the copied range was reversed, an offset of zero came from the last source index, 2n−2. Subtract the offset, then repeat until the index lands inside the seed.",
+      "2": "Add 100,000,000,000,000 to the one-based starting position before tracing each character. Building the entire prefix would be impractical. Each backward jump shrinks a large index to about its square root, so only a few jumps are needed. Python inverts the triangular formula with an integer square root; JavaScript and C++ find the boundary by binary search. No floating-point rounding or huge expanded string is needed."
+    }
   }
 }

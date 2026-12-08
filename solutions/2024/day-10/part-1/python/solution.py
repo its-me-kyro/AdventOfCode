@@ -3,7 +3,7 @@
 # Problem: Sum distinct height-nine endpoints reachable from each zero.
 # Approach: DP from height nine down, union reachable endpoint sets via +1 edges.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 from functools import cache

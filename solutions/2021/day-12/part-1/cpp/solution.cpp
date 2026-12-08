@@ -3,7 +3,7 @@
 // Problem: Count start-to-end paths visiting small caves at most once.
 // Approach: DFS with small-cave visited mask; memoize states if graph has finite paths.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <fstream>

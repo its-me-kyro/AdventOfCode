@@ -3,7 +3,7 @@
 // Problem: Sum scores of corrupted bracket lines.
 // Approach: Use stack, detect first mismatching closer.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require('node:fs');
 const part = 1;

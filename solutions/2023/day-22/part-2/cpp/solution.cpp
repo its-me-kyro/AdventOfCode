@@ -3,7 +3,7 @@
 // Problem: Sum cascading falls after removing each brick.
 // Approach: For each removal propagate when all supports are gone.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <array>

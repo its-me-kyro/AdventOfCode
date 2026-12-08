@@ -3,7 +3,7 @@
 # Problem: Sum frequency changes.
 # Approach: Sum signed integers.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 nums = [int(line) for line in Path("input.txt").read_text().splitlines() if line.strip()]

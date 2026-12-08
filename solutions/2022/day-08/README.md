@@ -1,6 +1,6 @@
 # 2022 · Day 08: Treetop Tree House
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2022/day/8

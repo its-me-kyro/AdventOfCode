@@ -3,7 +3,7 @@
 # Problem: Use 2017 total hash rounds.
 # Approach: Memoize stretched hashes and keep the same lookahead test.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from argparse import ArgumentParser
 from hashlib import md5

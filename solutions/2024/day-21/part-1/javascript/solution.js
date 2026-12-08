@@ -3,7 +3,7 @@
 // Problem: Find complexity of codes through nested robot keypads.
 // Approach: Enumerate shortest valid keypad paths avoiding gaps, recursively compute cost on next directional keypad.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs=require('node:fs');
 const PART=1, flag=process.argv.indexOf('--layers');

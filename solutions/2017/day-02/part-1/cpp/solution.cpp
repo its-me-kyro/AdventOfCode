@@ -3,7 +3,7 @@
 // Problem: Sum row max-minus-min.
 // Approach: Parse integer rows and subtract extrema.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

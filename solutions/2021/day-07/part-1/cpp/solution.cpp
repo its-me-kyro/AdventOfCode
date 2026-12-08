@@ -3,7 +3,7 @@
 // Problem: Minimize linear alignment fuel.
 // Approach: Use median of positions and sum absolute distances.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 #include <algorithm>

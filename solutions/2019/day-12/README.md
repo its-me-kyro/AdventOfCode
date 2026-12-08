@@ -1,6 +1,6 @@
 # 2019 · Day 12: The N-Body Problem
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/12

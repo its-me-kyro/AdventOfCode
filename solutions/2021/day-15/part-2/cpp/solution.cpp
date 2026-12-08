@@ -3,7 +3,7 @@
 // Problem: Find risk in 5x tiled grid.
 // Approach: Compute wrapped risk from base cell and tile offsets, reuse Dijkstra.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <functional>
 #include <fstream>

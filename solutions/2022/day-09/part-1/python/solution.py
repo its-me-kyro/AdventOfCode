@@ -3,7 +3,7 @@
 # Problem: Count tail positions of two-knot rope.
 # Approach: Move head then adjust tail by sign of each delta when Chebyshev distance exceeds one.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 1
 from pathlib import Path

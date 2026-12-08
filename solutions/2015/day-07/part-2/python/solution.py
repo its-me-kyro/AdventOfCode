@@ -3,7 +3,7 @@
 # Problem: Recompute a after overriding b with the first answer.
 # Approach: Clear memoization, replace b, and evaluate again.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from functools import lru_cache
 from pathlib import Path

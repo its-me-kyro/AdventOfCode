@@ -3,7 +3,7 @@
 // Problem: Program robot to jump safely over holes.
 // Approach: Construct Boolean logic for landing D and hole in A/B/C; translate to SpringScript and run WALK.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 #include <algorithm>

@@ -1,5 +1,5 @@
 {
-  "verifiedAsOf": "2026-12-07",
+  "verifiedAsOf": "2026-12-08",
   "source": "https://adventofcode.com/2026/events",
   "years": {
     "2015": 25,
@@ -13,7 +13,7 @@
     "2023": 25,
     "2024": 25,
     "2025": 12,
-    "2026": 7
+    "2026": 8
   },
   "ceremonialParts": [
     "2015/25/2",

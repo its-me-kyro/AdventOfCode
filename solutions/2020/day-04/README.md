@@ -1,6 +1,6 @@
 # 2020 · Day 04: Passport Processing
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2020/day/4

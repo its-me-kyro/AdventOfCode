@@ -1,6 +1,6 @@
 # 2026 · Day 01: Dusty Shed
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2026/day/1

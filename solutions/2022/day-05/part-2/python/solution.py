@@ -3,7 +3,7 @@
 # Problem: Move groups without reversing order.
 # Approach: Slice top block and extend destination with original order.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 2
 import re

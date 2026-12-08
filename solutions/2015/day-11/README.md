@@ -1,6 +1,6 @@
 # 2015 · Day 11: Corporate Policy
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/11

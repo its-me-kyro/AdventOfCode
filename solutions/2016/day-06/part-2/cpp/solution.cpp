@@ -3,7 +3,7 @@
 // Problem: Recover least common letter per column.
 // Approach: Choose minimum positive frequency in each column.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <fstream>
 #include <iostream>

@@ -1,6 +1,6 @@
 # 2019 · Day 05: Sunny with a Chance of Asteroids
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2019/day/5

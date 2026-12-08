@@ -1,6 +1,6 @@
 # 2015 · Day 25: Let It Snow
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/25

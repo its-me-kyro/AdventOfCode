@@ -3,7 +3,7 @@
 // Problem: Sum balanced base-five SNAFU numbers.
 // Approach: Decode digits 2,1,0,-1,-2; encode sum by repeated division with carry for remainders 3/4.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <fstream>

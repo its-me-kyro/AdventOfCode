@@ -3,7 +3,7 @@
 // Problem: Count water reached within clay y-range.
 // Approach: Flow downward until blocked, spread sideways; fill rows only if bounded, recurse on spills.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 1;
 

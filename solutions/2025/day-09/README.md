@@ -1,6 +1,6 @@
 # 2025 · Day 09: Movie Theater
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2025/day/9

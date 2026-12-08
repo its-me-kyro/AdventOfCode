@@ -3,7 +3,7 @@
 # Problem: Multiply corner tile IDs.
 # Approach: Canonicalize borders under reversal; corners have two unmatched sides.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

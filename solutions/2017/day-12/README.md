@@ -1,6 +1,6 @@
 # 2017 · Day 12: Digital Plumber
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2017/day/12

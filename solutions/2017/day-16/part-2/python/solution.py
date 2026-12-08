@@ -3,7 +3,7 @@
 # Problem: Dance one billion times.
 # Approach: Detect arrangement cycle or exponentiate commuting position and label permutations.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 2
 from pathlib import Path

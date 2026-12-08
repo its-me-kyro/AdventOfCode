@@ -3,7 +3,7 @@
 // Problem: Run 10000 rounds without relief.
 // Approach: Reduce worry values modulo LCM of divisors, preserving tests.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 'use strict';
 const fs=require('fs'),part=2;

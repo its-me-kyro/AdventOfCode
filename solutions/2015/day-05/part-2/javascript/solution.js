@@ -3,7 +3,7 @@
 // Problem: Count strings with a repeated nonoverlapping pair and a letter repeated with one gap.
 // Approach: Track earliest pair indices and test s[i]==s[i+2].
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 "use strict";
 const fs = require("node:fs");

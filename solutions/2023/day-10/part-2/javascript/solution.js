@@ -3,7 +3,7 @@
 // Problem: Count enclosed grid tiles.
 // Approach: Use shoelace/Pick theorem on loop centers or flood-fill an expanded grid.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 'use strict';
 const PART = 2;

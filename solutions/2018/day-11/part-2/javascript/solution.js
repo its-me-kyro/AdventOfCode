@@ -3,7 +3,7 @@
 // Problem: Find best square of any size.
 // Approach: Use constant-time rectangle sums for all sizes and positions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require('node:fs');
 const PART = 2;

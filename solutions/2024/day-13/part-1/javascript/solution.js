@@ -3,7 +3,7 @@
 // Problem: Find minimum token costs for button equations with press limits.
 // Approach: Solve 2x2 integer linear system; check nonnegative integer solutions and bounds, handle degenerate case.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const {readFileSync}=require('fs');
 const part=1, cap=part===1?100n:null, offset=part===1?0n:10000000000000n;

@@ -3,7 +3,7 @@
 # Problem: Find score of first winning bingo board.
 # Approach: Mark called numbers, detect complete rows/columns, multiply unmarked sum by call.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 1
 from pathlib import Path

@@ -1,6 +1,6 @@
 # 2026 · Day 05: Rhythmic Factory
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2026/day/5

@@ -3,7 +3,7 @@
 // Problem: Count direct and indirect orbits.
 // Approach: Build child-to-parent map and memoize depth from COM.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const TRANSFER=false;
 

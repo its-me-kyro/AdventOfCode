@@ -3,7 +3,7 @@
 // Problem: Find Manhattan distance of an integer in square spiral.
 // Approach: Find enclosing odd-square ring and distance to nearest side midpoint.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 1;
 const text = require("node:fs").readFileSync("input.txt", "utf8").trim();

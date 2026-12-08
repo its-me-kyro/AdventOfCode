@@ -3,7 +3,7 @@
 // Problem: Count beam splits through tachyon manifold.
 // Approach: Track reachable beam columns row by row; at splitter branch left/right and count split once per reached splitter.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 const PART = 1;

@@ -3,7 +3,7 @@
 # Problem: Maximize signal through five amplifiers.
 # Approach: Try phase permutations 0–4 and run VM sequentially.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from collections import defaultdict, deque
 from itertools import permutations

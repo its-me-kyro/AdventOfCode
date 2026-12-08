@@ -3,7 +3,7 @@
 // Problem: Compute quadrant population product after 100 seconds.
 // Approach: Advance robots modulo width/height, exclude central axes.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <array>
 #include <cstdint>

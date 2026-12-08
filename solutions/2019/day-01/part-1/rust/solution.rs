@@ -3,7 +3,7 @@
 // Problem: Sum fuel per module mass.
 // Approach: Compute floor(m/3)-2 for each mass.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.8
+// Version: 26.9
 
 use std::fs;
 fn main() {

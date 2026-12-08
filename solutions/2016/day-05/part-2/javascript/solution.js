@@ -3,7 +3,7 @@
 // Problem: Fill password positions specified by the sixth character.
 // Approach: Accept positions 0–7 once and take seventh character as value.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs=require("node:fs");
 const crypto=require("node:crypto");

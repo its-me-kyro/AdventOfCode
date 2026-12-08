@@ -3,7 +3,7 @@
 // Problem: Count all cards including copies.
 // Approach: Propagate each card's multiplicity forward to next match-count cards.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <array>

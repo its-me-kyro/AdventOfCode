@@ -3,7 +3,7 @@
 // Problem: Derive door password from MD5 hashes.
 // Approach: Iterate indices, accept digest prefix 00000 and collect sixth hex characters.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs=require("node:fs");
 const crypto=require("node:crypto");

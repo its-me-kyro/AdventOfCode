@@ -3,7 +3,7 @@
 // Problem: Track aim and change depth when moving forward.
 // Approach: Update aim on down/up and depth += aim*forward distance.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

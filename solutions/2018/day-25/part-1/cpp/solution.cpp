@@ -3,7 +3,7 @@
 // Problem: Count constellations of 4D points.
 // Approach: Union pairs with Manhattan distance at most three, count roots.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

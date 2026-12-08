@@ -3,7 +3,7 @@
 # Problem: Count redistributions before a bank configuration repeats.
 # Approach: Track tuple states; redistribute max bank to following positions with lowest-index tie break.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 1
 from pathlib import Path

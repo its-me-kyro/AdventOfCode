@@ -3,7 +3,7 @@
 // Problem: Repair one jmp/nop to terminate.
 // Approach: Try each swap or use reverse reachability to exit; simulate repaired program.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

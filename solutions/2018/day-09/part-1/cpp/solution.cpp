@@ -3,7 +3,7 @@
 // Problem: Find high score in marble game.
 // Approach: Use deque rotations for normal insertion and special multiple-of-23 removal.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <array>

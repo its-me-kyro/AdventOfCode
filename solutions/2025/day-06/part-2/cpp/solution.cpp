@@ -3,7 +3,7 @@
 // Problem: Read numbers vertically by individual character columns instead.
 // Approach: Preserve original spaces; split blocks at blank columns and extract digits top-down per column, apply block operator.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

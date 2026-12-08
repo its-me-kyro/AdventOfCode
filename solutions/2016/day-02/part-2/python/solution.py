@@ -3,7 +3,7 @@
 # Problem: Decode on the diamond keypad.
 # Approach: Use a coordinate map of valid diamond keys with identical movement logic.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 PART = 2

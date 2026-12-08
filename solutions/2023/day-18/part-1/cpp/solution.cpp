@@ -3,7 +3,7 @@
 // Problem: Find area dug including boundary.
 // Approach: Trace polygon, calculate shoelace area and boundary length; Pick gives area+B/2+1.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 #include <algorithm>

@@ -3,7 +3,7 @@
 // Problem: Sum three highest totals.
 // Approach: Sort totals or keep a size-three heap.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

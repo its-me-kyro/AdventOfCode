@@ -3,7 +3,7 @@
 # Problem: Find first revisited block.
 # Approach: Walk one unit at a time and stop on first repeated coordinate.
 # Provenance: Preserved from uploaded React archive
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 steps = Path("input.txt").read_text().strip().split(", ")

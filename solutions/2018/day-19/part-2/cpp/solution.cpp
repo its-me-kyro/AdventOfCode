@@ -3,7 +3,7 @@
 // Problem: Run with register zero initialized to one.
 // Approach: Recognize divisor-summing loop, verify target initialization and sum divisors in O(sqrt n).
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 2;
 

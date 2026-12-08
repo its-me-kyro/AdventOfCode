@@ -3,7 +3,7 @@
 # Problem: Count particles remaining after collisions.
 # Approach: Solve integer collision times pairwise; process simultaneous collision groups chronologically.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 import re
 from itertools import combinations

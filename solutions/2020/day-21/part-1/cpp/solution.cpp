@@ -3,7 +3,7 @@
 // Problem: Count safe ingredient occurrences.
 // Approach: Intersect ingredient sets across foods naming each allergen; exclude union of candidates.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

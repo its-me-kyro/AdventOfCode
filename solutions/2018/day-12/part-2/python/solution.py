@@ -3,7 +3,7 @@
 # Problem: Evaluate 50 billion generations.
 # Approach: Detect normalized shape repetition and extrapolate displacement and score.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 import sys

@@ -3,7 +3,7 @@
 # Problem: Find smallest first group and then least product in a three-way equal partition.
 # Approach: Enumerate target-sum subsets in increasing size/product and verify remaining groups recursively.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from functools import lru_cache
 from pathlib import Path

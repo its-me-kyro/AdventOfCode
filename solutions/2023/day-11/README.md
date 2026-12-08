@@ -1,6 +1,6 @@
 # 2023 · Day 11: Cosmic Expansion
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/11

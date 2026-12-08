@@ -3,7 +3,7 @@
 // Problem: Move whole files in descending ID order.
 // Approach: Track file and free spans, move to earliest fitting earlier gap, update intervals.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 2;
 const digits=[...require('node:fs').readFileSync('input.txt','utf8').trim()].map(Number);

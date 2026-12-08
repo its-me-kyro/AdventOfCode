@@ -1,6 +1,6 @@
 # 2017 · Day 13: Packet Scanners
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2017/day/13

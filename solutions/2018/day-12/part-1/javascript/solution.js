@@ -3,7 +3,7 @@
 // Problem: Find sum of occupied pot indices after 20 generations.
 // Approach: Use sparse set and five-cell rules.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs=require('node:fs'), PART=1;
 const lines=fs.readFileSync('input.txt','utf8').split(/\r?\n/);

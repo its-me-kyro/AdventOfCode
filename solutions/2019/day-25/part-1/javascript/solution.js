@@ -3,7 +3,7 @@
 // Problem: Pass security checkpoint to obtain code.
 // Approach: Explore text adventure with VM snapshots, collect safe items, test inventory subsets at checkpoint.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 'use strict';
 const fs = require('node:fs');

@@ -3,7 +3,7 @@
 // Problem: Find earliest capsule release satisfying disc alignments.
 // Approach: Solve t+i+start congruent to zero modulo each disc size using incremental CRT.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("node:fs");
 const discs = fs.readFileSync("input.txt", "utf8").trim().split(/\r?\n/).filter(line=>line.trim()).map(line=>{

@@ -1,6 +1,6 @@
 # 2024 · Day 15: Warehouse Woes
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2024/day/15

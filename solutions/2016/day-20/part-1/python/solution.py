@@ -3,7 +3,7 @@
 # Problem: Find lowest IP not covered by blocked intervals.
 # Approach: Sort and merge overlapping/adjacent ranges, then find first gap.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from argparse import ArgumentParser
 from pathlib import Path

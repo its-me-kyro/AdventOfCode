@@ -3,7 +3,7 @@
 // Problem: Find survivor when removing next elf in circle.
 // Approach: Use Josephus formula 2(n-largest power of 2)+1.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("node:fs");
 const n = BigInt(fs.readFileSync("input.txt", "utf8").trim());

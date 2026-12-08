@@ -3,7 +3,7 @@
 // Problem: Find first step with no movement.
 // Approach: Simulate east moves synchronously then south moves, wrapping boundaries.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <fstream>
 #include <iostream>

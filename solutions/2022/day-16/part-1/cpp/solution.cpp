@@ -3,7 +3,7 @@
 // Problem: Maximize pressure released in 30 minutes.
 // Approach: Compute shortest paths between useful valves and use bitmask DP over time/location/opened valves.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <fstream>

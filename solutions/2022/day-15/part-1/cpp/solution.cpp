@@ -3,7 +3,7 @@
 // Problem: Count covered positions on target row excluding known beacons.
 // Approach: Intersect each Manhattan diamond with row, merge intervals and subtract known beacon positions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <cstdlib>

@@ -3,7 +3,7 @@
 # Problem: Multiply number of winning charge times per race.
 # Approach: Solve integer inequality h*(T-h)>D with binary search boundaries.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 PART=1

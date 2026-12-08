@@ -3,7 +3,7 @@
 # Problem: Find readable message of moving points.
 # Approach: Evaluate bounding box area across time, locate minimum and render points.
 # Provenance: third-party data from Justin Le (mstksg) (BSD-3-Clause); https://github.com/mstksg/advent-of-code-ocr/tree/e6bd7d3f02a6c7497c4947107effda93d9fd051b @ e6bd7d3f02a6c7497c4947107effda93d9fd051b; license notice in source
-# Version: 26.8
+# Version: 26.9
 
 # 6x10 OCR bitmap data adapted from Justin Le's advent-of-code-ocr, BSD-3-Clause.
 # Pinned source: https://github.com/mstksg/advent-of-code-ocr/blob/e6bd7d3f02a6c7497c4947107effda93d9fd051b/src/Advent/OCR/LetterMap.hs

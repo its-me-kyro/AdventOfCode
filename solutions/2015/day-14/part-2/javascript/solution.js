@@ -3,7 +3,7 @@
 // Problem: Award each second's leaders a point.
 // Approach: Simulate times, award all tied leaders, and take maximum score.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs = require('node:fs');
 const duration = process.argv[2] === '--seconds' ? Number(process.argv[3]) : 2503;

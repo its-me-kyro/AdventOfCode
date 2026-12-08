@@ -1,6 +1,6 @@
 # 2023 · Day 08: Haunted Wasteland
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2023/day/8

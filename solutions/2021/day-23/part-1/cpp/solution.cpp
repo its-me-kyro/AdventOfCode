@@ -3,7 +3,7 @@
 // Problem: Find minimum energy to organize rooms.
 // Approach: Dijkstra on hallway and rooms; generate legal moves and cost distance*type weight.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <array>
 #include <cstdlib>

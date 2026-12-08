@@ -3,7 +3,7 @@
 # Problem: Count uncanceled garbage characters.
 # Approach: Increment count only inside garbage excluding terminators and canceled characters.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 2
 from pathlib import Path

@@ -3,7 +3,7 @@
 // Problem: Keep four corners always lit.
 // Approach: Force corners on initially and after each update.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 'use strict';
 const fs = require('node:fs');

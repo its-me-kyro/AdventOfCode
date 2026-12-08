@@ -3,7 +3,7 @@
 # Problem: Find largest finite Manhattan Voronoi area.
 # Approach: Assign unique nearest point in bounding rectangle; discard owners touching boundary.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 import sys

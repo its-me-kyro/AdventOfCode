@@ -3,7 +3,7 @@
 # Problem: Assemble image and count roughness after monsters.
 # Approach: Backtrack tile orientations matching edges, strip borders, scan all image orientations for pattern and subtract covered pixels.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 text = Path("input.txt").read_text().strip()

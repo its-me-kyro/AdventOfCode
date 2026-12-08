@@ -3,7 +3,7 @@
 // Problem: Add another disc.
 // Approach: Append its congruence and solve again.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <fstream>
 #include <iostream>

@@ -1,6 +1,6 @@
 # 2018 · Day 08: Memory Maneuver
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2018/day/8

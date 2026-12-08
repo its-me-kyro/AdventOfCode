@@ -3,7 +3,7 @@
 // Problem: Sum distances between sorted location lists.
 // Approach: Sort each column and sum paired absolute differences.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 const left = [], right = [];

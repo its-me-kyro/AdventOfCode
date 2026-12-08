@@ -3,7 +3,7 @@
 // Problem: Sum middle pages of correctly ordered updates.
 // Approach: Check applicable precedence pairs using position map.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 #include <fstream>

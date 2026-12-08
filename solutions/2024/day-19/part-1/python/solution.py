@@ -3,7 +3,7 @@
 # Problem: Count designs constructible from available towels.
 # Approach: DP over suffix positions matching towel prefixes.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 1
 from pathlib import Path

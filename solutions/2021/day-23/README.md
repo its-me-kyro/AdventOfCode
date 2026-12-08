@@ -1,6 +1,6 @@
 # 2021 · Day 23: Amphipod
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2021/day/23

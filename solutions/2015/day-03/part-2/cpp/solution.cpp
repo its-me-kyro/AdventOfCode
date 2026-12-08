@@ -3,7 +3,7 @@
 // Problem: Count houses visited by Santa and Robo-Santa alternating moves.
 // Approach: Maintain two positions and one shared visited set.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

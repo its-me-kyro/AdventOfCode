@@ -3,7 +3,7 @@
 // Problem: Find largest final register after conditional updates.
 // Approach: Parse instructions, default registers to zero, execute predicates and inc/dec.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const PART = 1;
 const compare = { '<': (a,b) => a < b, '>': (a,b) => a > b, '<=': (a,b) => a <= b,

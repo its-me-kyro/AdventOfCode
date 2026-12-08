@@ -3,7 +3,7 @@
 // Problem: Run three-register program and output digits.
 // Approach: Implement combo operands, eight opcodes and instruction pointer exactly.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 1;
 #include <algorithm>

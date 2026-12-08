@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 1,
+    "input": "Seed: hello\nPassword start: 1\nPassword length: 5\n",
+    "expected": "hello",
+    "label": "Entire seed starting from the first letter"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 1,
+    "input": "Seed: castle\nPassword start: 5\nPassword length: 15\n",
+    "expected": "lecsaltsceltasc",
+    "label": "Cross the seed and several append boundaries"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 1,
+    "input": "Seed: qqq\nPassword start: 40\nPassword length: 8\n",
+    "expected": "qqqqqqqq",
+    "label": "Uniform seed"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 1,
+    "input": "Seed: unequal\nPassword start: 1440\nPassword length: 120\n",
+    "expected": "lauuneulelauqeulauuneqelauqeulauuuqelauqeulanuqelauqeqeulauuneulelauqeulauuneqelauqeulauuuqelauqeulanuqelauqauqeulauuneu",
+    "label": "Cross several reverse-copy steps"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 1,
+    "input": "Seed: abcd\nPassword start: 6515\nPassword length: 28\n",
+    "expected": "abcabcdabcacbcdabdabcabcdabc",
+    "label": "Multi-step backward lookup"
+  }
+]

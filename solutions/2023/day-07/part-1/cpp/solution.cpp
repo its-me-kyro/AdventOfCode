@@ -3,7 +3,7 @@
 // Problem: Rank hands and sum rank times bid.
 // Approach: Classify by sorted multiplicities then compare original card ranks.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <array>

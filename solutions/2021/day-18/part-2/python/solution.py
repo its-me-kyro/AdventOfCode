@@ -3,7 +3,7 @@
 # Problem: Find largest magnitude of any ordered distinct pair.
 # Approach: Try all ordered pairs with independent copies and reduction.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from pathlib import Path
 import json

@@ -3,7 +3,7 @@
 // Problem: Find product of departure fields on own ticket.
 // Approach: Filter valid tickets; intersect column candidates and solve bipartite assignment.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

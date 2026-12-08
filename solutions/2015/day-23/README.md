@@ -1,6 +1,6 @@
 # 2015 · Day 23: Opening the Turing Lock
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2015/day/23

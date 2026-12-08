@@ -3,7 +3,7 @@
 // Problem: Count orthogonal regions.
 // Approach: Flood-fill connected used cells.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <fstream>

@@ -3,7 +3,7 @@
 // Problem: Add 10^13 to prize coordinates without 100-press limit.
 // Approach: Use exact determinant arithmetic and minimize cost for degenerate solutions.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const {readFileSync}=require('fs');
 const part=2, cap=part===1?100n:null, offset=part===1?0n:10000000000000n;

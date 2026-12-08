@@ -3,7 +3,7 @@
 // Problem: Count resonant antinodes along pair harmonics.
 // Approach: Reduce the pair difference by the gcd to obtain the integer line step. Visit in-bounds points in both directions, including antennas, and deduplicate.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 constexpr int PART = 2;
 #include <fstream>

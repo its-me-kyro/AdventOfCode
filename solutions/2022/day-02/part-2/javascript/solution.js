@@ -3,7 +3,7 @@
 // Problem: Second symbol specifies desired outcome.
 // Approach: Compute needed shape using opponent plus outcome offset, then score.
 // Provenance: Preserved from uploaded React archive
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 const play = { "A X": 3, "A Y": 1, "A Z": 2, "B X": 1, "B Y": 2, "B Z": 3, "C X": 2, "C Y": 3, "C Z": 1 };

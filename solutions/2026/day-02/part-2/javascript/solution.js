@@ -3,7 +3,7 @@
 // Problem: Reorder instructions to maximize travel distance.
 // Approach: Group identical colors, then visit occupied colors in decreasing cyclic order from red; each repeat contributes six, transitions choose furthest available next color.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 

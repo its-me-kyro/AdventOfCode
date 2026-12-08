@@ -3,7 +3,7 @@
 # Problem: Count after 75 blinks.
 # Approach: Memoize descendant counts by stone value and remaining steps or reuse frequency maps.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from functools import cache
 from pathlib import Path

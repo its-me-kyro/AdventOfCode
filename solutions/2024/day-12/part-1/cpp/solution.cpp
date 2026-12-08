@@ -3,7 +3,7 @@
 // Problem: Sum region area times perimeter.
 // Approach: Flood-fill same-letter regions; count edges to outside region.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <array>
 #include <cstdint>

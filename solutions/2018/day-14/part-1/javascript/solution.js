@@ -3,7 +3,7 @@
 // Problem: Find ten recipe scores after input count.
 // Approach: Append decimal digits of sum, update elf indices.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const fs=require('node:fs'), PART=1;
 const text=fs.readFileSync('input.txt','utf8').trim();

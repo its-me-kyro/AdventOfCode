@@ -3,7 +3,7 @@
 # Problem: Count six-digit nondecreasing passwords with adjacent equal digits.
 # Approach: Enumerate range and inspect digit runs.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 EXACT=False
 

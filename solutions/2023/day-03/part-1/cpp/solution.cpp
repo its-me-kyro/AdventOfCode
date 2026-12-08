@@ -3,7 +3,7 @@
 // Problem: Sum numbers adjacent to any symbol.
 // Approach: Parse number spans and inspect their surrounding bounding rectangles.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <bits/stdc++.h>
 using namespace std;

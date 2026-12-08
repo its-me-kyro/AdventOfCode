@@ -3,7 +3,7 @@
 # Problem: Find minimum risk path.
 # Approach: Dijkstra on grid with entering-cell cost, exclude start risk.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from heapq import heappush, heappop
 from pathlib import Path

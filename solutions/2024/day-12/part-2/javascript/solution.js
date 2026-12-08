@@ -3,7 +3,7 @@
 // Problem: Sum area times number of straight sides.
 // Approach: Count convex and concave corners per region cell; total corners equals sides.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 const {readFileSync}=require('fs');
 const part=2,g=readFileSync('input.txt','utf8').trimEnd().split(/\r?\n/);

@@ -3,7 +3,7 @@
 // Problem: Sum pairwise distances after empty rows/cols expand.
 // Approach: Transform coordinates by prefix count of empty rows/columns, sum Manhattan distances.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 #include <algorithm>
 #include <cstdint>

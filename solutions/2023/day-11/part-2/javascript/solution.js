@@ -3,7 +3,7 @@
 // Problem: Use expansion factor one million.
 // Approach: Parameterize factor and use sorted coordinate prefix sums for efficiency.
 // Provenance: New AI-authored implementation; see validation notes
-// Version: 26.8
+// Version: 26.9
 
 'use strict';
 const PART=2;

@@ -3,7 +3,7 @@
 // Problem: Sum shortest repeating patterns compatible with damaged barcodes.
 // Approach: For each length k, check known characters in each residue class modulo k agree; return first valid k per barcode and sum.
 // Provenance: Corrected from uploaded static archive
-// Version: 26.8
+// Version: 26.9
 
 const fs = require("fs");
 

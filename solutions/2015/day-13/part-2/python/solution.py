@@ -3,7 +3,7 @@
 # Problem: Include a neutral extra guest.
 # Approach: Add zero-weight edges to self and repeat.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 from itertools import permutations
 from pathlib import Path

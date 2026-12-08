@@ -3,7 +3,7 @@
 # Problem: Find maximum scenic score.
 # Approach: Compute viewing distance in each direction to first equal-or-higher tree; multiply.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 2
 from pathlib import Path

@@ -3,7 +3,7 @@
 # Problem: Calculate nested group score.
 # Approach: Scan characters with garbage and cancellation state, add depth at group opens.
 # Provenance: New AI-authored implementation; see validation notes
-# Version: 26.8
+# Version: 26.9
 
 PART = 1
 from pathlib import Path

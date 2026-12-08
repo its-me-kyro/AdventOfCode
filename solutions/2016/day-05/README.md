@@ -1,6 +1,6 @@
 # 2016 · Day 05: How About a Nice Game of Chess?
 
-Release: 26.8
+Release: 26.9
 
 ## Original story and official problem
 https://adventofcode.com/2016/day/5

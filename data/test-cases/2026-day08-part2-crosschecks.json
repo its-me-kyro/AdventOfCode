@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 2,
+    "input": "Seed: qqq\nPassword start: 42\nPassword length: 8\n",
+    "expected": "qqqqqqqq",
+    "label": "Uniform seed after the 100-trillion shift"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 2,
+    "input": "Seed: mountain\nPassword start: 1\nPassword length: 20\n",
+    "expected": "umntnmniatiunoumnian",
+    "label": "First shifted position with a nonuniform seed"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 2,
+    "input": "Seed: nonuniform\nPassword start: 76103\nPassword length: 64\n",
+    "expected": "nmfinurofinnmrofionnfinurofinnmrofiunfifionnmrofunonnrofinnmrofi",
+    "label": "Nonuniform seed with multiple backward steps"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 2,
+    "input": "Seed: edge\nPassword start: 28000008000002\nPassword length: 8\n",
+    "expected": "eedeeegd",
+    "label": "Cross a large triangular append boundary"
+  },
+  {
+    "year": 2026,
+    "day": 8,
+    "part": 2,
+    "input": "Seed: overflow\nPassword start: 18446644073709551613\nPassword length: 4\n",
+    "expected": "erfv",
+    "label": "Last requested index equals the 64-bit maximum"
+  }
+]
